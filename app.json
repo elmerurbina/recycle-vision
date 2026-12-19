@@ -36,7 +36,13 @@
       "expo-asset",
       "expo-localization",
       "expo-font",
-      "expo-notifications",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#1B7A3D"
+        }
+      ],
       [
         "expo-camera",
         {
@@ -62,7 +68,7 @@
           "imageWidth": 180,
           "dark": {
             "backgroundColor": "#101812",
-            "image": "./assets/splash-icon.png"
+            "image": "./assets/splash-icon-dark.png"
           }
         }
       ],
