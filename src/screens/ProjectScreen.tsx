@@ -35,14 +35,14 @@ export function ProjectScreen() {
         <ProjectFacts project={project} />
         <Button icon="hammer" label={t('startBuilding')} onPress={() => setStep(0)} testID="start-building" />
         <Card>
-          <List title={t('youNeed')} lines={project.need[language]} icon="checkbox-outline" />
+          <List title={t('youNeed')} lines={project.need[language]} icon="square-outline" />
         </Card>
         <Card>
           <List title={t('safety')} lines={project.safety[language]} icon="warning" tone="warn" />
         </Card>
         {!objectId && (
           <Card>
-            <Heading>{t('items')}</Heading>
+            <Heading>{t('worksWith')}</Heading>
             {project.objects.map((id) => (
               <Row
                 key={id}

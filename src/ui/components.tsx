@@ -167,7 +167,7 @@ export function ProgressBar({ value, max, color }: { value: number; max: number;
       accessibilityValue={{ min: 0, max, now: value }}
       className="h-2.5 overflow-hidden rounded-full bg-line"
     >
-      <View className="h-full rounded-full bg-primary" style={{ width: `${percent}%`, backgroundColor: color }} />
+      <View className="h-full rounded-full bg-primary" style={[{ width: `${percent}%` }, color ? { backgroundColor: color } : null]} />
     </View>
   );
 }

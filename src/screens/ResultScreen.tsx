@@ -207,8 +207,6 @@ function Answer(props: { detection?: Detection; photo?: ItemPhoto; saved: boolea
           </View>
         )}
 
-        {material && guidance !== undefined && <GuidanceView guidance={guidance} />}
-
         {saved ? (
           <Text accessibilityLiveRegion="polite" className="text-base font-semibold text-primary" testID="saved">
             {t('saved')}
@@ -237,6 +235,8 @@ function Answer(props: { detection?: Detection; photo?: ItemPhoto; saved: boolea
       {objectClass && <ProjectIdeas objectId={objectClass} photo={photo} />}
       {objectClass && (
         <Card>
+          <Heading>{t('guide')}</Heading>
+          {guidance !== undefined && <GuidanceView guidance={guidance} />}
           <ObjectDetails objectId={objectClass} />
           {lesson && (
             <Row

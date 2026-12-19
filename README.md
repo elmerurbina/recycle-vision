@@ -1,6 +1,6 @@
 # RecycleVision
 
-Android app that identifies waste with the phone's camera and explains how to dispose of it. Everything runs on the phone: no account, server or internet connection. English and Spanish.
+Android app that identifies waste with the phone's camera and explains how to dispose of it and what you can build with it. Everything runs on the phone: no account, server or internet connection. English and Spanish.
 
 **Identify. Understand. Recycle.**
 
@@ -35,7 +35,9 @@ The APK lands in `android/app/build/outputs/apk/release/`. It is signed with the
 
 On 2026-12-18, the release build on an Android emulator (x86_64) with the network off: onboarding, camera and gallery photos, detection, low-confidence answers, manual choice, saving, data after a restart, challenge points, deleting the history, dark theme, and scheduling reminders. Analysis took 0.2 to 0.3 s there.
 
-Not tested yet: a physical phone (speed, camera quality, battery), reminders actually arriving, data export, and the Maestro flow. The ARM build compiles but has not been run. With only ARM 64-bit code the APK would be about 78 MB.
+On 2026-12-19, version 1.1.0 on the same emulator: updating from 1.0.0 with the history kept, project ideas with the user's photo, two tutorials (one to the end), the fuller guide and dark theme.
+
+Version 1.0.0 has been installed on a physical phone, but nothing was measured there. Not tested yet: speed, camera quality and battery on a phone, reminders actually arriving, data export, and the Maestro flow. The ARM build compiles but has not been run. With only ARM 64-bit code the APK would be about 78 MB.
 
 The detector does not reach the SRS accuracy targets yet: see [model](docs/MODEL.md).
 
@@ -48,7 +50,7 @@ The detector does not reach the SRS accuracy targets yet: see [model](docs/MODEL
 | `src/services`, `src/domain` | Business rules, independent of React | Business logic |
 | `src/cv`, `modules/image-tensor` | Preprocessing (Kotlin), ONNX inference, decoding, NMS | Computer vision |
 | `src/db` | Migrations, repositories | Data |
-| `src/content` | Guidance, lessons, challenges, label mapping (JSON) | Data |
+| `src/content` | Guidance, projects, lessons, challenges, label mapping (JSON) and drawings | Data |
 | `ml` | Dataset preparation, training, evaluation, export | Development only |
 
 More: [database](docs/DATABASE.md) · [model](docs/MODEL.md)
@@ -56,6 +58,11 @@ More: [database](docs/DATABASE.md) · [model](docs/MODEL.md)
 ## Change the content
 
 Edit the JSON files in `src/content` and run `npm test`, which checks ids, translations and links between files. Nothing else is needed: the app reloads them at every start, independently of the AI model.
+
+- `projects.json` holds the things to build: objects they are made from, materials, safety notes and steps. Every step needs a drawing in `art.ts`, in the same order; the tests fail if one is missing. The drawings are SVG text built from shared shapes.
+- `details.json` holds the background of each object: what it is, what it is recycled into, and what programs usually accept.
+
+The projects and safety notes are general advice, written without trying out each build. Have them reviewed before publishing the app, above all those with cutting, glass, metal or fermentation.
 
 To add a region, add it to `regions` in `guidance.json`, plus only those rules that differ from `general`. **Have local rules reviewed by someone who knows the local program.** The bundled rules are general advice and have not been reviewed by a specialist.
 

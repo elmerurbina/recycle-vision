@@ -58,13 +58,15 @@ it('suggests projects for the item and passes its photo on', async () => {
   const bottle = detection({});
   await open([bottle]);
   await fireEvent.press(screen.getByTestId('object-plastic_bottle'));
-  expect(screen.queryByTestId('project-bag_rope')).toBeNull(); // made from bags, so only in "more ideas"
   await fireEvent.press(screen.getByTestId('project-bottle_planter'));
   expect(mockNavigate).toHaveBeenCalledWith('Project', {
     projectId: 'bottle_planter',
     objectId: 'plastic_bottle',
     photo: { uri: 'file:///cache/photo.jpg', width: 100, height: 100, box: bottle.box },
   });
+  // Made from bags, not from this bottle, so it does not claim the photo.
+  await fireEvent.press(screen.getByTestId('project-bag_rope'));
+  expect(mockNavigate).toHaveBeenLastCalledWith('Project', { projectId: 'bag_rope', objectId: undefined, photo: undefined });
 });
 
 it('warns about an uncertain result', async () => {

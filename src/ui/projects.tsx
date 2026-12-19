@@ -8,8 +8,11 @@ import { projectsFor, type Project } from '../content';
 import { OBJECT_ART, PROJECT_ART } from '../content/art';
 import type { ItemPhoto } from '../navigation/types';
 import { useLanguage, useT } from '../store/app';
-import { Body, Card, Heading } from './components';
+import { Body, Heading } from './components';
 import { useColors } from './theme';
+
+/** Leaves the edge of the next card visible on a small phone. */
+const CARD_WIDTH = 290;
 
 /** One of the drawings in content/art.ts. They are all 320 x 200. */
 export const Art = memo(function Art({ xml, label }: { xml: string; label?: string }) {
@@ -27,12 +30,19 @@ export const Art = memo(function Art({ xml, label }: { xml: string; label?: stri
   );
 });
 
+/** Where to start the photo on one axis: centred on the object, without leaving a gap at either end. */
+const offset = (view: number, photo: number, centre: number) => Math.min(0, Math.max(view - photo, view / 2 - centre));
+
 /** The user's photo, cut to the recognized object with a little margin. */
 function ItemCrop({ photo, label }: { photo: ItemPhoto; label: string }) {
   const [view, setView] = useState({ width: 0, height: 0 });
   const { box } = photo;
-  // Fits the whole object; the rest of the photo fills what is left.
-  const scale = Math.min(view.width / (box.width * 1.15), view.height / (box.height * 1.15));
+  // Shows the whole object where possible, but always fills the frame.
+  const scale = Math.max(
+    Math.min(view.width / (box.width * 1.15), view.height / (box.height * 1.15)),
+    view.width / photo.width,
+    view.height / photo.height,
+  );
   return (
     <View
       className="w-full overflow-hidden rounded-xl bg-black"
@@ -48,8 +58,8 @@ function ItemCrop({ photo, label }: { photo: ItemPhoto; label: string }) {
             position: 'absolute',
             width: photo.width * scale,
             height: photo.height * scale,
-            left: view.width / 2 - (box.x + box.width / 2) * scale,
-            top: view.height / 2 - (box.y + box.height / 2) * scale,
+            left: offset(view.width, photo.width * scale, (box.x + box.width / 2) * scale),
+            top: offset(view.height, photo.height * scale, (box.y + box.height / 2) * scale),
           }}
         />
       )}
@@ -99,7 +109,7 @@ export function ProjectCard({ project, objectId, photo }: { project: Project; ob
       accessibilityLabel={`${project.title[language]}. ${project.summary[language]}`}
       onPress={() => navigation.navigate('Project', { projectId: project.id, objectId, photo })}
       testID={`project-${project.id}`}
-      className="gap-2 rounded-xl border border-line p-3 active:opacity-70"
+      className="gap-2 rounded-2xl border border-line bg-card p-3 active:opacity-70"
     >
       <BeforeAfter project={project} objectId={objectId ?? project.objects[0]} photo={photo} />
       <View className="flex-row items-center gap-2">
@@ -141,21 +151,27 @@ export function ProjectStrip({ title, projects }: { title: string; projects: Pro
   );
 }
 
-/** Everything that can be made with one object. */
+/** Everything that can be made with one object, to swipe through. Ideas for other objects of the material come last. */
 export function ProjectIdeas({ objectId, photo }: { objectId: string; photo?: ItemPhoto }) {
   const t = useT();
   const { exact, related } = projectsFor(objectId);
   return (
-    <>
-      <Card>
-        <Heading>{t('ideas')}</Heading>
-        <Body muted>{t('ideasHint')}</Body>
+    <View className="gap-2">
+      <Heading>{t('ideas')}</Heading>
+      <Body muted>{t('ideasHint')}</Body>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12 }} testID="ideas">
         {exact.map((p) => (
-          // Reached from "plastic item", the project does not know the exact object and lists those it needs.
-          <ProjectCard key={p.id} project={p} objectId={p.objects.includes(objectId) ? objectId : undefined} photo={photo} />
+          <View key={p.id} style={{ width: CARD_WIDTH }}>
+            {/* "Plastic item" is not exact, so those projects also list the objects they need. */}
+            <ProjectCard project={p} objectId={p.objects.includes(objectId) ? objectId : undefined} photo={photo} />
+          </View>
         ))}
-      </Card>
-      <ProjectStrip title={t('ideasMore')} projects={related} />
-    </>
+        {related.map((p) => (
+          <View key={p.id} style={{ width: CARD_WIDTH }}>
+            <ProjectCard project={p} />
+          </View>
+        ))}
+      </ScrollView>
+    </View>
   );
 }
