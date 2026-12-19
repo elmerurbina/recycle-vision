@@ -8,11 +8,11 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.recyclevision.app",
+      "bundleIdentifier": "com.codetreecompany.recyclevision",
       "infoPlist": {}
     },
     "android": {
-      "package": "com.recyclevision.app",
+      "package": "com.codetreecompany.recyclevision",
       "versionCode": 2,
       "allowBackup": false,
       "blockedPermissions": [

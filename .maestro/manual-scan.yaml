@@ -1,5 +1,5 @@
 # Full offline journey without the camera: onboarding, manual choice, save, history, restart.
-appId: com.recyclevision.app
+appId: com.codetreecompany.recyclevision
 ---
 - launchApp:
     clearState: true
