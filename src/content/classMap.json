@@ -1,0 +1,26 @@
+{
+  "plastic": {
+    "objectClass": "plastic_item",
+    "material": "PLASTIC"
+  },
+  "paper": {
+    "objectClass": "paper_item",
+    "material": "PAPER"
+  },
+  "cardboard": {
+    "objectClass": "cardboard",
+    "material": "PAPER"
+  },
+  "glass": {
+    "objectClass": "glass_item",
+    "material": "GLASS"
+  },
+  "metal": {
+    "objectClass": "metal_item",
+    "material": "METAL"
+  },
+  "biodegradable": {
+    "objectClass": "organic_item",
+    "material": "ORGANIC"
+  }
+}

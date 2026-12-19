@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Keep in step with src/ui/theme.ts */
+:root {
+  --bg: 244 248 243;
+  --card: 255 255 255;
+  --ink: 21 36 26;
+  --muted: 75 93 80;
+  --line: 211 223 213;
+  --primary: 27 122 61;
+  --on-primary: 255 255 255;
+  --danger: 179 38 30;
+  --warn: 138 83 0;
+}
+.dark:root {
+  --bg: 16 24 18;
+  --card: 26 37 29;
+  --ink: 234 243 236;
+  --muted: 169 187 173;
+  --line: 50 66 55;
+  --primary: 111 212 143;
+  --on-primary: 11 26 16;
+  --danger: 255 180 171;
+  --warn: 255 195 112;
+}

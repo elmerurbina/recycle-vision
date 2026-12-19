@@ -1,25 +1,68 @@
 {
   "expo": {
     "name": "RecycleVision",
-    "slug": "RecycleVision",
-    "version": "1.0.0",
+    "slug": "recyclevision",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.recyclevision.app"
     },
     "android": {
+      "package": "com.recyclevision.app",
+      "versionCode": 2,
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ],
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#1B7A3D",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      "expo-sqlite",
+      "expo-sharing",
+      "expo-asset",
+      "expo-localization",
+      "expo-font",
+      "expo-notifications",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "RecycleVision uses the camera to identify waste. Photos never leave your device.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "RecycleVision reads the photo you pick to identify waste. It never leaves your device.",
+          "cameraPermission": "RecycleVision uses the camera to identify waste. Photos never leave your device.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-build-properties",
+      "onnxruntime-react-native",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F4F8F3",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "dark": {
+            "backgroundColor": "#101812",
+            "image": "./assets/splash-icon.png"
+          }
+        }
+      ],
+      "./plugins/withShortObjectPaths"
+    ]
   }
 }

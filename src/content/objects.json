@@ -1,0 +1,138 @@
+[
+  {
+    "id": "plastic_item",
+    "material": "PLASTIC",
+    "name": {
+      "en": "Plastic item",
+      "es": "Artículo de plástico"
+    }
+  },
+  {
+    "id": "plastic_bottle",
+    "material": "PLASTIC",
+    "name": {
+      "en": "Plastic bottle",
+      "es": "Botella de plástico"
+    }
+  },
+  {
+    "id": "plastic_container",
+    "material": "PLASTIC",
+    "name": {
+      "en": "Plastic container",
+      "es": "Envase de plástico"
+    }
+  },
+  {
+    "id": "plastic_bag",
+    "material": "PLASTIC",
+    "name": {
+      "en": "Plastic bag or film",
+      "es": "Bolsa o película plástica"
+    }
+  },
+  {
+    "id": "paper_item",
+    "material": "PAPER",
+    "name": {
+      "en": "Paper item",
+      "es": "Artículo de papel"
+    }
+  },
+  {
+    "id": "newspaper",
+    "material": "PAPER",
+    "name": {
+      "en": "Newspaper or magazine",
+      "es": "Periódico o revista"
+    }
+  },
+  {
+    "id": "cardboard",
+    "material": "PAPER",
+    "name": {
+      "en": "Cardboard",
+      "es": "Cartón"
+    }
+  },
+  {
+    "id": "drink_carton",
+    "material": "PAPER",
+    "name": {
+      "en": "Drink carton",
+      "es": "Envase de cartón para bebidas"
+    }
+  },
+  {
+    "id": "glass_item",
+    "material": "GLASS",
+    "name": {
+      "en": "Glass item",
+      "es": "Artículo de vidrio"
+    }
+  },
+  {
+    "id": "glass_bottle",
+    "material": "GLASS",
+    "name": {
+      "en": "Glass bottle",
+      "es": "Botella de vidrio"
+    }
+  },
+  {
+    "id": "glass_jar",
+    "material": "GLASS",
+    "name": {
+      "en": "Glass jar",
+      "es": "Frasco de vidrio"
+    }
+  },
+  {
+    "id": "metal_item",
+    "material": "METAL",
+    "name": {
+      "en": "Metal item",
+      "es": "Artículo de metal"
+    }
+  },
+  {
+    "id": "aluminum_can",
+    "material": "METAL",
+    "name": {
+      "en": "Aluminum can",
+      "es": "Lata de aluminio"
+    }
+  },
+  {
+    "id": "metal_container",
+    "material": "METAL",
+    "name": {
+      "en": "Metal container",
+      "es": "Envase metálico"
+    }
+  },
+  {
+    "id": "organic_item",
+    "material": "ORGANIC",
+    "name": {
+      "en": "Organic waste",
+      "es": "Residuo orgánico"
+    }
+  },
+  {
+    "id": "fruit_peel",
+    "material": "ORGANIC",
+    "name": {
+      "en": "Fruit or vegetable peel",
+      "es": "Cáscara de fruta o verdura"
+    }
+  },
+  {
+    "id": "food_scraps",
+    "material": "ORGANIC",
+    "name": {
+      "en": "Cooked food scraps",
+      "es": "Restos de comida cocinada"
+    }
+  }
+]

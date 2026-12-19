@@ -1,0 +1,256 @@
+[
+  {
+    "id": "why-recycle",
+    "topic": "importance",
+    "material": null,
+    "title": {
+      "en": "Why recycling matters",
+      "es": "Por qué importa reciclar"
+    },
+    "summary": {
+      "en": "What it can do, and what it cannot.",
+      "es": "Lo que puede lograr y lo que no."
+    },
+    "body": {
+      "en": [
+        "Recycling keeps useful materials in circulation, so less raw material has to be mined, drilled or cut down.",
+        "It also keeps waste out of rivers, streets and landfills, where it can block drains and harm wildlife.",
+        "Recycling is not the first step, though. Buying less and reusing what you have avoids waste altogether."
+      ],
+      "es": [
+        "Reciclar mantiene materiales útiles en circulación, así se necesita extraer o talar menos materia prima.",
+        "También evita que los residuos lleguen a ríos, calles y vertederos, donde pueden tapar desagües y dañar la fauna.",
+        "Pero reciclar no es el primer paso. Comprar menos y reutilizar lo que tienes evita el residuo por completo."
+      ]
+    }
+  },
+  {
+    "id": "separate",
+    "topic": "separation",
+    "material": null,
+    "title": {
+      "en": "How to separate your waste",
+      "es": "Cómo separar tus residuos"
+    },
+    "summary": {
+      "en": "A simple routine for home or school.",
+      "es": "Una rutina sencilla para la casa o la escuela."
+    },
+    "body": {
+      "en": [
+        "Start with three containers: clean recyclables, organic waste, and everything else.",
+        "Empty and rinse packaging before it goes in. Dry materials keep paper and cardboard usable.",
+        "Take items with several materials apart when you can do it safely: lids, sleeves, pumps and film.",
+        "Keep batteries, electronics, medicines and chemicals apart. They need special collection."
+      ],
+      "es": [
+        "Empieza con tres recipientes: reciclables limpios, orgánicos y todo lo demás.",
+        "Vacía y enjuaga los envases antes de depositarlos. Los materiales secos mantienen útil el papel y el cartón.",
+        "Separa los artículos de varios materiales cuando sea seguro: tapas, fundas, bombas y películas.",
+        "Mantén aparte baterías, electrónicos, medicinas y químicos. Necesitan recolección especial."
+      ]
+    }
+  },
+  {
+    "id": "mistakes",
+    "topic": "mistakes",
+    "material": null,
+    "title": {
+      "en": "Common recycling mistakes",
+      "es": "Errores comunes al reciclar"
+    },
+    "summary": {
+      "en": "Small errors that spoil good material.",
+      "es": "Pequeños errores que arruinan buen material."
+    },
+    "body": {
+      "en": [
+        "Hoping it is recyclable: putting doubtful items in the bin can contaminate the rest. When in doubt, check.",
+        "Leaving food inside: grease and liquids ruin paper and attract insects.",
+        "Bagging recyclables: many sorting lines cannot open bags safely.",
+        "Trusting the triangle: the symbol names the type of plastic. It does not promise your program accepts it."
+      ],
+      "es": [
+        "Reciclar por si acaso: un artículo dudoso puede contaminar el resto. Si tienes dudas, consulta.",
+        "Dejar restos de comida: la grasa y los líquidos arruinan el papel y atraen insectos.",
+        "Meter los reciclables en bolsas: muchas plantas no pueden abrirlas con seguridad.",
+        "Confiar en el triángulo: el símbolo indica el tipo de plástico, no garantiza que tu programa lo acepte."
+      ]
+    }
+  },
+  {
+    "id": "reuse",
+    "topic": "reuse",
+    "material": null,
+    "title": {
+      "en": "Reuse before you recycle",
+      "es": "Reutiliza antes de reciclar"
+    },
+    "summary": {
+      "en": "Give things a second life first.",
+      "es": "Primero dales una segunda vida."
+    },
+    "body": {
+      "en": [
+        "Glass jars store food, screws or seeds. Cardboard boxes organize drawers or become craft material.",
+        "Sturdy bottles and tubs work as plant pots once they have holes for drainage.",
+        "Do not reuse containers that held chemicals for food or water."
+      ],
+      "es": [
+        "Los frascos guardan alimentos, tornillos o semillas. Las cajas organizan gavetas o sirven para manualidades.",
+        "Las botellas y los envases firmes sirven como macetas si les haces agujeros de drenaje.",
+        "No reutilices para alimentos o agua envases que contuvieron químicos."
+      ]
+    }
+  },
+  {
+    "id": "plastic",
+    "topic": "material",
+    "material": "PLASTIC",
+    "title": {
+      "en": "Understanding plastics",
+      "es": "Entender los plásticos"
+    },
+    "summary": {
+      "en": "What the numbers 1 to 7 mean.",
+      "es": "Qué significan los números 1 a 7."
+    },
+    "body": {
+      "en": [
+        "The number in the triangle names the resin: 1 is PET, 2 is HDPE, 3 is PVC, 4 is LDPE, 5 is PP, 6 is PS and 7 is other.",
+        "PET bottles and HDPE containers are the most widely recycled. Foam and thin film are the hardest.",
+        "Two items can look the same and be different plastics. That is why this app never confirms the type from a photo."
+      ],
+      "es": [
+        "El número del triángulo indica la resina: 1 es PET, 2 HDPE, 3 PVC, 4 LDPE, 5 PP, 6 PS y 7 otros.",
+        "Las botellas de PET y los envases de HDPE son los más reciclados. La espuma y la película delgada son los más difíciles.",
+        "Dos artículos pueden verse iguales y ser plásticos distintos. Por eso esta app nunca confirma el tipo a partir de una foto."
+      ]
+    }
+  },
+  {
+    "id": "paper",
+    "topic": "material",
+    "material": "PAPER",
+    "title": {
+      "en": "The life of paper",
+      "es": "La vida del papel"
+    },
+    "summary": {
+      "en": "Why clean and dry makes the difference.",
+      "es": "Por qué limpio y seco marca la diferencia."
+    },
+    "body": {
+      "en": [
+        "Paper is turned into pulp with water. Its fibers get shorter each time, so it can be recycled only a limited number of times.",
+        "Grease cannot be separated from the fibers, which is why oily boxes are rejected.",
+        "Write on both sides and reuse boxes before recycling them."
+      ],
+      "es": [
+        "El papel se convierte en pulpa con agua. Sus fibras se acortan cada vez, así que solo se recicla un número limitado de veces.",
+        "La grasa no se puede separar de las fibras, por eso se rechazan las cajas aceitosas.",
+        "Escribe por ambos lados y reutiliza las cajas antes de reciclarlas."
+      ]
+    }
+  },
+  {
+    "id": "glass",
+    "topic": "material",
+    "material": "GLASS",
+    "title": {
+      "en": "Glass, again and again",
+      "es": "Vidrio, una y otra vez"
+    },
+    "summary": {
+      "en": "One of the few endlessly recyclable materials.",
+      "es": "Uno de los pocos materiales reciclables sin fin."
+    },
+    "body": {
+      "en": [
+        "Bottle and jar glass can be melted and remade many times without losing quality.",
+        "A little ceramic or heat-resistant glass can spoil a whole batch, because it melts at another temperature.",
+        "Returnable bottles are better still: they are washed and refilled."
+      ],
+      "es": [
+        "El vidrio de botellas y frascos se puede fundir y rehacer muchas veces sin perder calidad.",
+        "Un poco de cerámica o vidrio refractario puede arruinar un lote entero, porque se funde a otra temperatura.",
+        "Las botellas retornables son aún mejores: se lavan y se vuelven a llenar."
+      ]
+    }
+  },
+  {
+    "id": "metal",
+    "topic": "material",
+    "material": "METAL",
+    "title": {
+      "en": "Why metal is worth collecting",
+      "es": "Por qué vale la pena recolectar metal"
+    },
+    "summary": {
+      "en": "Cans are among the most valuable recyclables.",
+      "es": "Las latas están entre los reciclables más valiosos."
+    },
+    "body": {
+      "en": [
+        "Making aluminum from recycled cans takes far less energy than making it from ore.",
+        "Use a magnet to tell them apart: steel sticks, aluminum does not.",
+        "Collect clean cans and keep them away from batteries and aerosols that still hold gas."
+      ],
+      "es": [
+        "Producir aluminio a partir de latas recicladas requiere mucha menos energía que a partir del mineral.",
+        "Usa un imán para distinguirlos: el acero se pega, el aluminio no.",
+        "Junta latas limpias y mantenlas lejos de baterías y aerosoles que aún tengan gas."
+      ]
+    }
+  },
+  {
+    "id": "organic",
+    "topic": "material",
+    "material": "ORGANIC",
+    "title": {
+      "en": "Compost at home",
+      "es": "Compostar en casa"
+    },
+    "summary": {
+      "en": "Turn peels into food for the soil.",
+      "es": "Convierte las cáscaras en alimento para el suelo."
+    },
+    "body": {
+      "en": [
+        "Mix wet green scraps, such as peels and coffee grounds, with dry brown material, such as leaves and cardboard.",
+        "Use roughly two or three parts of dry material for each part of wet scraps, and turn it now and then.",
+        "It is ready when it is dark, crumbly and smells of earth."
+      ],
+      "es": [
+        "Mezcla restos verdes húmedos, como cáscaras y café, con material café seco, como hojas y cartón.",
+        "Usa unas dos o tres partes de material seco por cada parte de restos húmedos y voltéalo de vez en cuando.",
+        "Está listo cuando es oscuro, se desmorona y huele a tierra."
+      ]
+    }
+  },
+  {
+    "id": "organic-separate",
+    "topic": "separation",
+    "material": "ORGANIC",
+    "title": {
+      "en": "Separate organic waste",
+      "es": "Separar los residuos orgánicos"
+    },
+    "summary": {
+      "en": "Keep food away from recyclables.",
+      "es": "Mantén la comida lejos de los reciclables."
+    },
+    "body": {
+      "en": [
+        "Use a container with a lid and empty it often to avoid smells and insects.",
+        "Fruit, vegetables, eggshells and coffee grounds suit home compost. Meat and dairy do not.",
+        "In a landfill, food rots without air and gives off methane. Composting it with air avoids much of that."
+      ],
+      "es": [
+        "Usa un recipiente con tapa y vacíalo seguido para evitar olores e insectos.",
+        "Frutas, verduras, cáscaras de huevo y café sirven para el compost casero. La carne y los lácteos no.",
+        "En un vertedero, la comida se pudre sin aire y libera metano. Compostarla con aire evita gran parte de eso."
+      ]
+    }
+  }
+]

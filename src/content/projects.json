@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "bottle_planter",
+    "objects": [
+      "plastic_bottle"
+    ],
+    "minutes": 25,
+    "level": "easy",
+    "title": {
+      "en": "Self-watering planter",
+      "es": "Maceta con autorriego"
+    },
+    "summary": {
+      "en": "A string carries water from the base up to the roots, so your plant drinks by itself.",
+      "es": "Un cordel lleva el agua desde la base hasta las raíces, así tu planta bebe sola."
+    },
+    "need": {
+      "en": [
+        "1 plastic bottle (1.5 or 2 L) with its cap",
+        "25 cm of thick cotton string",
+        "Potting soil",
+        "1 small plant, such as basil or mint",
+        "Scissors",
+        "Marker",
+        "Nail, to pierce the cap",
+        "Adhesive tape"
+      ],
+      "es": [
+        "1 botella de plástico (1,5 o 2 L) con tapa",
+        "25 cm de cordel grueso de algodón",
+        "Tierra para macetas",
+        "1 planta pequeña, como albahaca o menta",
+        "Tijeras",
+        "Marcador",
+        "Clavo, para perforar la tapa",
+        "Cinta adhesiva"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Cut edges can be sharp. Cover them with tape, and let an adult do the cutting.",
+        "Only use bottles that held drinks, never chemicals."
+      ],
+      "es": [
+        "Los bordes cortados pueden ser filosos. Cúbrelos con cinta y deja que un adulto haga los cortes.",
+        "Usa solo botellas que contuvieron bebidas, nunca químicos."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Wash the bottle and peel off the label. Draw a line around it just below the point where it starts to narrow.",
+        "Cut along the line. You now have a base and a funnel-shaped top. Cover both cut edges with tape.",
+        "Pierce the cap with the nail. Pass the string through, tie a knot on the inside, and leave about 10 cm hanging outside. Screw the cap on.",
+        "Turn the top upside down and place it inside the base. The string should touch the bottom.",
+        "Pull the rest of the string up through the middle, fill with damp soil around it, and plant your herb.",
+        "Lift the top and pour water into the base, staying below the cap. Water the soil from above once. After that, refill the base whenever it is empty."
+      ],
+      "es": [
+        "Lava la botella y quita la etiqueta. Dibuja una línea alrededor, justo debajo de donde empieza a estrecharse.",
+        "Corta por la línea. Tendrás una base y una parte superior en forma de embudo. Cubre los dos bordes con cinta.",
+        "Perfora la tapa con el clavo. Pasa el cordel, haz un nudo por dentro y deja unos 10 cm colgando por fuera. Enrosca la tapa.",
+        "Voltea la parte superior y colócala dentro de la base. El cordel debe tocar el fondo.",
+        "Sube el resto del cordel por el centro, rellena con tierra húmeda alrededor y siembra tu planta.",
+        "Levanta la parte superior y vierte agua en la base, sin llegar a la tapa. Riega la tierra por arriba una sola vez. Después, rellena la base cuando se vacíe."
+      ]
+    }
+  },
+  {
+    "id": "bag_dispenser",
+    "objects": [
+      "plastic_bottle",
+      "plastic_bag"
+    ],
+    "minutes": 15,
+    "level": "easy",
+    "title": {
+      "en": "Bag dispenser",
+      "es": "Dispensador de bolsas"
+    },
+    "summary": {
+      "en": "Keeps your shopping bags tidy and ready to be used again.",
+      "es": "Mantiene tus bolsas ordenadas y listas para usarlas otra vez."
+    },
+    "need": {
+      "en": [
+        "1 plastic bottle (1.5 or 2 L)",
+        "Clean, dry plastic bags",
+        "String",
+        "Scissors",
+        "Adhesive tape"
+      ],
+      "es": [
+        "1 botella de plástico (1,5 o 2 L)",
+        "Bolsas de plástico limpias y secas",
+        "Cordel",
+        "Tijeras",
+        "Cinta adhesiva"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Cut edges can be sharp. Cover them with tape, and let an adult do the cutting.",
+        "Keep bags and string away from small children."
+      ],
+      "es": [
+        "Los bordes cortados pueden ser filosos. Cúbrelos con cinta y deja que un adulto haga los cortes.",
+        "Mantén las bolsas y el cordel lejos de los niños pequeños."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Wash and dry the bottle. Cut off the base, and cut off the neck so that a hole about 5 cm wide is left.",
+        "Cover both cut edges with tape so they cannot scratch you or tear the bags.",
+        "Make two holes near the wide edge, one on each side. Tie the string through them as a handle.",
+        "Hang it on a hook. Push bags in through the wide top and pull them out through the small hole below."
+      ],
+      "es": [
+        "Lava y seca la botella. Corta la base y el cuello, de modo que quede un agujero de unos 5 cm de ancho.",
+        "Cubre los dos bordes con cinta para que no te arañen ni rompan las bolsas.",
+        "Haz dos agujeros cerca del borde ancho, uno a cada lado. Ata el cordel para formar un asa.",
+        "Cuélgalo de un gancho. Mete las bolsas por la parte ancha de arriba y sácalas por el agujero pequeño de abajo."
+      ]
+    }
+  },
+  {
+    "id": "drawer_organizer",
+    "objects": [
+      "plastic_container"
+    ],
+    "minutes": 20,
+    "level": "easy",
+    "title": {
+      "en": "Drawer organizer",
+      "es": "Organizador de cajones"
+    },
+    "summary": {
+      "en": "Cut-down containers become compartments for clips, cutlery or chargers.",
+      "es": "Los envases recortados se vuelven divisiones para clips, cubiertos o cargadores."
+    },
+    "need": {
+      "en": [
+        "3 to 6 plastic containers",
+        "Ruler and marker",
+        "Scissors",
+        "Adhesive tape",
+        "Double-sided tape"
+      ],
+      "es": [
+        "De 3 a 6 envases de plástico",
+        "Regla y marcador",
+        "Tijeras",
+        "Cinta adhesiva",
+        "Cinta de doble cara"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Cut edges can be sharp. Cover them with tape, and let an adult do the cutting.",
+        "Do not use containers that held cleaning products or chemicals."
+      ],
+      "es": [
+        "Los bordes cortados pueden ser filosos. Cúbrelos con cinta y deja que un adulto haga los cortes.",
+        "No uses envases que contuvieron productos de limpieza o químicos."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Measure the inside height of the drawer. Subtract 1 cm: that is how tall your containers can be.",
+        "Wash and dry the containers. Mark the same height all the way around each one.",
+        "Cut along the marks and cover the edges with tape.",
+        "Arrange them in the drawer until they fit well. Fix each one with a piece of double-sided tape and fill them."
+      ],
+      "es": [
+        "Mide la altura interior del cajón. Resta 1 cm: esa es la altura máxima de los envases.",
+        "Lava y seca los envases. Marca la misma altura alrededor de cada uno.",
+        "Corta por las marcas y cubre los bordes con cinta.",
+        "Acomódalos en el cajón hasta que encajen bien. Fija cada uno con un trozo de cinta de doble cara y llénalos."
+      ]
+    }
+  },
+  {
+    "id": "bag_rope",
+    "objects": [
+      "plastic_bag"
+    ],
+    "minutes": 45,
+    "level": "medium",
+    "title": {
+      "en": "Braided rope",
+      "es": "Cuerda trenzada"
+    },
+    "summary": {
+      "en": "Water-resistant rope for tying plants and parcels.",
+      "es": "Cuerda resistente al agua para atar plantas y paquetes."
+    },
+    "need": {
+      "en": [
+        "6 or more clean, dry plastic bags",
+        "Scissors",
+        "Adhesive tape"
+      ],
+      "es": [
+        "6 o más bolsas de plástico limpias y secas",
+        "Tijeras",
+        "Cinta adhesiva"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Do not use it to lift weights, to climb or to tie people or animals.",
+        "Keep bags away from small children."
+      ],
+      "es": [
+        "No la uses para levantar peso, trepar ni atar personas o animales.",
+        "Mantén las bolsas lejos de los niños pequeños."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Lay a bag flat. Cut off the handles and the bottom seam.",
+        "Fold it lengthwise and cut across it every 5 cm. Each piece opens into a loop.",
+        "Join the loops: lay one over another, pass its end through itself and pull gently. Keep going until the strip is longer than the rope you want.",
+        "Make three strips. Knot them together at one end and tape the knot to a table.",
+        "Braid them: right strip over the middle, left strip over the middle, and repeat, keeping it tight. Finish with a knot."
+      ],
+      "es": [
+        "Extiende una bolsa. Corta las asas y la costura de abajo.",
+        "Dóblala a lo largo y córtala de lado a lado cada 5 cm. Cada trozo se abre en forma de aro.",
+        "Une los aros: pon uno sobre otro, pasa su extremo por dentro de sí mismo y jala con suavidad. Sigue hasta que la tira sea más larga que la cuerda que quieres.",
+        "Haz tres tiras. Únelas con un nudo en un extremo y pega el nudo a una mesa con cinta.",
+        "Trénzalas: la tira derecha sobre la del medio, la izquierda sobre la del medio, y repite, manteniéndola tensa. Termina con un nudo."
+      ]
+    }
+  },
+  {
+    "id": "newspaper_pots",
+    "objects": [
+      "newspaper",
+      "paper_item"
+    ],
+    "minutes": 15,
+    "level": "easy",
+    "title": {
+      "en": "Seedling pots",
+      "es": "Macetas para semillas"
+    },
+    "summary": {
+      "en": "Little pots you can plant straight into the ground, where the paper breaks down.",
+      "es": "Macetitas que puedes plantar directamente en la tierra, donde el papel se deshace."
+    },
+    "need": {
+      "en": [
+        "Sheets of newspaper",
+        "A small glass, as a mold",
+        "Potting soil",
+        "Seeds",
+        "Scissors"
+      ],
+      "es": [
+        "Hojas de periódico",
+        "Un vaso pequeño, como molde",
+        "Tierra para macetas",
+        "Semillas",
+        "Tijeras"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Use plain newspaper, not glossy magazine pages."
+      ],
+      "es": [
+        "Usa periódico común, no páginas brillantes de revista."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Fold a sheet into a long strip of several layers, about 15 cm wide.",
+        "Roll the strip around the glass. Let about 5 cm of paper stick out past the base.",
+        "Fold the extra paper inward, one part over the other, and press it firmly against the table.",
+        "Slide the glass out. Fill the pot with damp soil and sow 2 seeds about 1 cm deep.",
+        "When the seedling has 4 leaves, plant it with its pot. Bury the paper rim too, so it does not dry out the soil."
+      ],
+      "es": [
+        "Dobla una hoja para formar una tira larga de varias capas, de unos 15 cm de ancho.",
+        "Enrolla la tira alrededor del vaso. Deja que sobresalgan unos 5 cm de papel por la base.",
+        "Dobla el papel sobrante hacia adentro, una parte sobre otra, y presiónalo con fuerza contra la mesa.",
+        "Saca el vaso. Llena la maceta con tierra húmeda y siembra 2 semillas a 1 cm de profundidad.",
+        "Cuando la planta tenga 4 hojas, siémbrala con su maceta. Entierra también el borde de papel para que no seque la tierra."
+      ]
+    }
+  },
+  {
+    "id": "handmade_paper",
+    "objects": [
+      "paper_item",
+      "newspaper"
+    ],
+    "minutes": 60,
+    "level": "medium",
+    "title": {
+      "en": "Handmade paper",
+      "es": "Papel hecho a mano"
+    },
+    "summary": {
+      "en": "New sheets for cards, drawings and labels. Soak the paper the night before and allow a day for drying.",
+      "es": "Hojas nuevas para tarjetas, dibujos y etiquetas. Remoja el papel la noche anterior y deja un día para el secado."
+    },
+    "need": {
+      "en": [
+        "Used paper without plastic or tape",
+        "Old picture frame with mesh stapled across it",
+        "Tub wider than the frame",
+        "Blender",
+        "Cloths and a sponge"
+      ],
+      "es": [
+        "Papel usado sin plástico ni cinta",
+        "Marco de fotos viejo con una malla engrapada",
+        "Recipiente más ancho que el marco",
+        "Licuadora",
+        "Paños y una esponja"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Unplug the blender before you put your hands near it, and wash it well before using it for food.",
+        "Do not pour pulp down the drain: strain it first."
+      ],
+      "es": [
+        "Desenchufa la licuadora antes de acercar las manos y lávala bien antes de usarla con alimentos.",
+        "No viertas la pulpa por el desagüe: cuélala antes."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Tear the paper into pieces the size of a stamp. Soak them in water overnight.",
+        "Blend a handful of wet paper with plenty of water until it is smooth.",
+        "Half fill the tub with water, pour in the pulp and stir it.",
+        "Slide the frame in at an angle, hold it level under the water and lift it straight up. Let it drain for a minute.",
+        "Turn the frame over onto a cloth. Press the mesh with the sponge to take out water, then lift the frame off.",
+        "Cover the sheet with another cloth, press it under books and let it dry for about 24 hours. Peel it off slowly."
+      ],
+      "es": [
+        "Rompe el papel en trozos del tamaño de una estampilla. Déjalos en agua toda la noche.",
+        "Licúa un puñado de papel mojado con bastante agua hasta que quede uniforme.",
+        "Llena el recipiente con agua hasta la mitad, vierte la pulpa y revuelve.",
+        "Mete el marco inclinado, ponlo horizontal bajo el agua y levántalo recto. Déjalo escurrir un minuto.",
+        "Voltea el marco sobre un paño. Presiona la malla con la esponja para sacar agua y luego levanta el marco.",
+        "Cubre la hoja con otro paño, ponle libros encima y deja secar unas 24 horas. Despégala despacio."
+      ]
+    }
+  },
+  {
+    "id": "phone_stand",
+    "objects": [
+      "cardboard"
+    ],
+    "minutes": 10,
+    "level": "easy",
+    "title": {
+      "en": "Phone stand",
+      "es": "Soporte para el teléfono"
+    },
+    "summary": {
+      "en": "One folded piece of cardboard holds your phone while you watch or cook.",
+      "es": "Un solo trozo de cartón doblado sostiene tu teléfono mientras miras algo o cocinas."
+    },
+    "need": {
+      "en": [
+        "Stiff cardboard, 24 × 12 cm",
+        "Ruler and pencil",
+        "Scissors"
+      ],
+      "es": [
+        "Cartón rígido, 24 × 12 cm",
+        "Regla y lápiz",
+        "Tijeras"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Test it on a soft surface first. Do not use it near water or the stove."
+      ],
+      "es": [
+        "Pruébalo primero sobre una superficie blanda. No lo uses cerca del agua o la estufa."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Cut a 24 × 12 cm rectangle and fold it in half to make a 12 × 12 cm square.",
+        "Put the fold on the left. Draw this shape: a small lip at the lower right, a notch 1.5 cm wide, and a slope up to the top left.",
+        "Cut along the line through both layers. Do not cut the fold.",
+        "Open it like a book until it stands by itself. Rest your phone in the two notches."
+      ],
+      "es": [
+        "Corta un rectángulo de 24 × 12 cm y dóblalo por la mitad para formar un cuadrado de 12 × 12 cm.",
+        "Pon el doblez a la izquierda. Dibuja esta forma: un tope pequeño abajo a la derecha, una ranura de 1,5 cm y una pendiente hasta arriba a la izquierda.",
+        "Corta por la línea a través de las dos capas. No cortes el doblez.",
+        "Ábrelo como un libro hasta que se sostenga solo. Apoya el teléfono en las dos ranuras."
+      ]
+    }
+  },
+  {
+    "id": "desk_organizer",
+    "objects": [
+      "cardboard"
+    ],
+    "minutes": 40,
+    "level": "easy",
+    "title": {
+      "en": "Desk organizer",
+      "es": "Organizador de escritorio"
+    },
+    "summary": {
+      "en": "Small boxes and tubes become compartments for pens, notes and cables.",
+      "es": "Cajas pequeñas y tubos se vuelven divisiones para lápices, notas y cables."
+    },
+    "need": {
+      "en": [
+        "Small boxes and cardboard tubes",
+        "Thick cardboard, 25 × 15 cm, for the base",
+        "Used paper or paint",
+        "White glue",
+        "Scissors"
+      ],
+      "es": [
+        "Cajas pequeñas y tubos de cartón",
+        "Cartón grueso, 25 × 15 cm, para la base",
+        "Papel usado o pintura",
+        "Pegamento blanco",
+        "Tijeras"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Let an adult cut thick cardboard."
+      ],
+      "es": [
+        "Deja que un adulto corte el cartón grueso."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Place the boxes and tubes on the base and choose an arrangement, with the tallest at the back.",
+        "Cut them to different heights: about 10 cm for pens and 4 cm for clips.",
+        "Cover each piece with used paper, or paint it. Let it dry.",
+        "Put glue on the bottom and on the sides that touch. Press the pieces onto the base for a minute.",
+        "Wait an hour for the glue to dry, then fill it."
+      ],
+      "es": [
+        "Coloca las cajas y los tubos sobre la base y elige cómo ordenarlos, con los más altos atrás.",
+        "Córtalos a distintas alturas: unos 10 cm para lápices y 4 cm para clips.",
+        "Forra cada pieza con papel usado o píntala. Deja secar.",
+        "Pon pegamento en la parte de abajo y en los lados que se tocan. Presiona las piezas sobre la base durante un minuto.",
+        "Espera una hora a que seque el pegamento y llénalo."
+      ]
+    }
+  },
+  {
+    "id": "carton_feeder",
+    "objects": [
+      "drink_carton"
+    ],
+    "minutes": 30,
+    "level": "easy",
+    "title": {
+      "en": "Bird feeder",
+      "es": "Comedero para aves"
+    },
+    "summary": {
+      "en": "The coated cardboard stands up to rain, so it works outdoors.",
+      "es": "El cartón recubierto resiste la lluvia, así que sirve al aire libre."
+    },
+    "need": {
+      "en": [
+        "1 drink carton (1 L)",
+        "1 stick, about 20 cm long",
+        "Birdseed",
+        "String",
+        "Scissors"
+      ],
+      "es": [
+        "1 envase de cartón para bebidas (1 L)",
+        "1 palito de unos 20 cm",
+        "Semillas para aves",
+        "Cordel",
+        "Tijeras"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Cut edges can be sharp. Cover them with tape, and let an adult do the cutting.",
+        "Clean it every week, and throw away wet or moldy seed."
+      ],
+      "es": [
+        "Los bordes cortados pueden ser filosos. Cúbrelos con cinta y deja que un adulto haga los cortes.",
+        "Límpialo cada semana y desecha las semillas mojadas o con moho."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Rinse and dry the carton and close the top. Draw a window on two opposite sides, 5 cm above the base.",
+        "Cut the sides and the bottom of each window. Fold the flap up as a small roof.",
+        "Make a hole below each window and push the stick through both as a perch. Make 3 tiny holes in the base so water can drain.",
+        "Pierce the top, tie the string and fill the base with birdseed.",
+        "Hang it from a branch about 2 m high, out of reach of cats and away from windows."
+      ],
+      "es": [
+        "Enjuaga y seca el envase y cierra la parte de arriba. Dibuja una ventana en dos lados opuestos, a 5 cm de la base.",
+        "Corta los lados y la parte de abajo de cada ventana. Dobla la solapa hacia arriba como un techito.",
+        "Haz un agujero debajo de cada ventana y pasa el palito por los dos como percha. Haz 3 agujeritos en la base para que salga el agua.",
+        "Perfora la parte de arriba, ata el cordel y llena la base con semillas.",
+        "Cuélgalo de una rama a unos 2 m de altura, fuera del alcance de los gatos y lejos de las ventanas."
+      ]
+    }
+  },
+  {
+    "id": "jar_lantern",
+    "objects": [
+      "glass_jar"
+    ],
+    "minutes": 30,
+    "level": "easy",
+    "title": {
+      "en": "Colored lantern",
+      "es": "Farol de colores"
+    },
+    "summary": {
+      "en": "Scraps of thin paper turn a jar into a soft lamp. Allow 2 hours for drying.",
+      "es": "Retazos de papel fino convierten un frasco en una lámpara suave. Deja 2 horas para el secado."
+    },
+    "need": {
+      "en": [
+        "1 glass jar",
+        "Tissue or gift paper scraps",
+        "White glue",
+        "Brush",
+        "String",
+        "Battery tea light (LED)"
+      ],
+      "es": [
+        "1 frasco de vidrio",
+        "Retazos de papel de seda o de regalo",
+        "Pegamento blanco",
+        "Pincel",
+        "Cordel",
+        "Vela LED de pilas"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Use a battery light only. A real candle could set fire to the paper.",
+        "Do not use cracked or chipped jars."
+      ],
+      "es": [
+        "Usa solo una luz de pilas. Una vela de verdad podría incendiar el papel.",
+        "No uses frascos rajados o astillados."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Soak the jar in warm soapy water, rub off the label and dry it.",
+        "Tear the paper into pieces of 2 to 3 cm.",
+        "Mix 2 parts of glue with 1 part of water. Brush it on the outside of the jar and stick on the pieces, slightly overlapping. Brush another layer on top.",
+        "Let it dry for 2 hours. Tie string around the neck and add a handle.",
+        "Turn on the LED light, put it inside and enjoy it in the dark."
+      ],
+      "es": [
+        "Remoja el frasco en agua tibia con jabón, frota para quitar la etiqueta y sécalo.",
+        "Rompe el papel en trozos de 2 a 3 cm.",
+        "Mezcla 2 partes de pegamento con 1 de agua. Aplícala por fuera del frasco y pega los trozos, un poco montados. Pon otra capa encima.",
+        "Deja secar 2 horas. Ata cordel alrededor del cuello y agrega un asa.",
+        "Enciende la luz LED, ponla dentro y disfrútala en la oscuridad."
+      ]
+    }
+  },
+  {
+    "id": "rope_vase",
+    "objects": [
+      "glass_bottle",
+      "glass_jar"
+    ],
+    "minutes": 35,
+    "level": "easy",
+    "title": {
+      "en": "Rope vase",
+      "es": "Florero con cordel"
+    },
+    "summary": {
+      "en": "Wrapped string gives a bottle or jar a handmade look.",
+      "es": "El cordel enrollado le da a una botella o frasco un aspecto artesanal."
+    },
+    "need": {
+      "en": [
+        "1 glass bottle or jar",
+        "About 10 m of thick string",
+        "Strong craft glue",
+        "Scissors",
+        "Flowers or dry branches"
+      ],
+      "es": [
+        "1 botella o frasco de vidrio",
+        "Unos 10 m de cordel grueso",
+        "Pegamento fuerte para manualidades",
+        "Tijeras",
+        "Flores o ramas secas"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Do not use cracked or chipped glass, and do not cut the glass.",
+        "If you use hot glue, let an adult handle it."
+      ],
+      "es": [
+        "No uses vidrio rajado o astillado y no cortes el vidrio.",
+        "Si usas silicona caliente, deja que la maneje un adulto."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Wash the bottle, take off the label and dry it completely.",
+        "Put a line of glue around the base and press the start of the string onto it for a minute.",
+        "Wrap the string upward, each turn tight against the last. Add a little glue every two turns.",
+        "At the height you like, cut the string and glue its end down. Let it dry for an hour.",
+        "Pour in water and add your flowers. Keep the string dry when you change the water."
+      ],
+      "es": [
+        "Lava la botella, quita la etiqueta y sécala por completo.",
+        "Pon una línea de pegamento alrededor de la base y presiona el inicio del cordel durante un minuto.",
+        "Enrolla el cordel hacia arriba, cada vuelta pegada a la anterior. Agrega un poco de pegamento cada dos vueltas.",
+        "A la altura que te guste, corta el cordel y pega la punta. Deja secar una hora.",
+        "Ponle agua y tus flores. No mojes el cordel cuando cambies el agua."
+      ]
+    }
+  },
+  {
+    "id": "bottle_waterer",
+    "objects": [
+      "glass_bottle"
+    ],
+    "minutes": 10,
+    "level": "easy",
+    "title": {
+      "en": "Plant waterer",
+      "es": "Riego para plantas"
+    },
+    "summary": {
+      "en": "Waters a large pot little by little while you are away for a few days.",
+      "es": "Riega una maceta grande poco a poco mientras estás fuera unos días."
+    },
+    "need": {
+      "en": [
+        "1 glass bottle with a narrow neck",
+        "1 plant in a large pot",
+        "Water",
+        "Small shovel or spoon"
+      ],
+      "es": [
+        "1 botella de vidrio de cuello angosto",
+        "1 planta en una maceta grande",
+        "Agua",
+        "Pala pequeña o cuchara"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Use it only in wide, heavy pots on the floor, so it cannot tip over.",
+        "Do not use cracked glass."
+      ],
+      "es": [
+        "Úsala solo en macetas anchas y pesadas, en el piso, para que no se vuelque.",
+        "No uses vidrio rajado."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Water the plant normally first. In dry soil the bottle would empty at once.",
+        "Make a hole about 8 cm deep between the plant and the edge, away from the main roots.",
+        "Rinse the bottle and fill it with water.",
+        "Cover the mouth with your thumb, turn the bottle over and push the neck into the hole.",
+        "Press the soil around the neck until the bottle stands firmly. Try it for a day or two before you travel to see how long the water lasts."
+      ],
+      "es": [
+        "Primero riega la planta como siempre. En tierra seca, la botella se vaciaría enseguida.",
+        "Haz un agujero de unos 8 cm de profundidad entre la planta y el borde, lejos de las raíces principales.",
+        "Enjuaga la botella y llénala de agua.",
+        "Tapa la boca con el pulgar, voltea la botella y mete el cuello en el agujero.",
+        "Presiona la tierra alrededor del cuello hasta que la botella quede firme. Pruébala uno o dos días antes de viajar para ver cuánto dura el agua."
+      ]
+    }
+  },
+  {
+    "id": "can_pencil_holder",
+    "objects": [
+      "metal_container"
+    ],
+    "minutes": 25,
+    "level": "easy",
+    "title": {
+      "en": "Pencil holder",
+      "es": "Portalápices"
+    },
+    "summary": {
+      "en": "A food can covered with paper, ready for your desk.",
+      "es": "Una lata de alimentos forrada con papel, lista para tu escritorio."
+    },
+    "need": {
+      "en": [
+        "1 food can, opened and clean",
+        "Gift or magazine paper",
+        "Ruler",
+        "White glue",
+        "Scissors",
+        "Thick tape",
+        "Pliers"
+      ],
+      "es": [
+        "1 lata de alimentos, abierta y limpia",
+        "Papel de regalo o de revista",
+        "Regla",
+        "Pegamento blanco",
+        "Tijeras",
+        "Cinta gruesa",
+        "Alicates"
+      ]
+    },
+    "safety": {
+      "en": [
+        "The edge of an opened can cuts. Flatten it and cover it before you go on."
+      ],
+      "es": [
+        "El borde de una lata abierta corta. Aplánalo y cúbrelo antes de seguir."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Take off the lid and the label. Wash the can and dry it.",
+        "Press any sharp points flat with the pliers. Cover the whole rim with thick tape.",
+        "Measure the height of the can and the distance around it. Cut a strip of paper that size, plus 1 cm to overlap.",
+        "Spread glue on the paper and roll the can over it. Smooth out the bubbles with your hand.",
+        "Let it dry for 30 minutes, decorate it and add your pencils."
+      ],
+      "es": [
+        "Quita la tapa y la etiqueta. Lava la lata y sécala.",
+        "Aplana las puntas filosas con los alicates. Cubre todo el borde con cinta gruesa.",
+        "Mide la altura de la lata y su contorno. Corta una tira de papel de ese tamaño, más 1 cm para el traslape.",
+        "Unta pegamento en el papel y haz rodar la lata sobre él. Alisa las burbujas con la mano.",
+        "Deja secar 30 minutos, decórala y pon tus lápices."
+      ]
+    }
+  },
+  {
+    "id": "can_planter",
+    "objects": [
+      "metal_container"
+    ],
+    "minutes": 30,
+    "level": "medium",
+    "title": {
+      "en": "Can planter",
+      "es": "Maceta de lata"
+    },
+    "summary": {
+      "en": "A food can makes a bright home for a small plant in the window.",
+      "es": "Una lata de alimentos es un hogar alegre para una planta pequeña en la ventana."
+    },
+    "need": {
+      "en": [
+        "1 food can, opened and clean",
+        "Hammer and nail",
+        "Outdoor paint and brush",
+        "Small stones",
+        "Potting soil",
+        "1 small plant",
+        "Thick tape"
+      ],
+      "es": [
+        "1 lata de alimentos, abierta y limpia",
+        "Martillo y clavo",
+        "Pintura para exterior y pincel",
+        "Piedritas",
+        "Tierra para macetas",
+        "1 planta pequeña",
+        "Cinta gruesa"
+      ]
+    },
+    "safety": {
+      "en": [
+        "The edge of an opened can cuts. Flatten it and cover it before you go on.",
+        "Let an adult use the hammer, with eye protection.",
+        "Do not use paint or chemical cans."
+      ],
+      "es": [
+        "El borde de una lata abierta corta. Aplánalo y cúbrelo antes de seguir.",
+        "Deja que un adulto use el martillo, con protección en los ojos.",
+        "No uses latas de pintura ni de químicos."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Wash the can, flatten any sharp points and cover the rim with thick tape.",
+        "Turn it upside down on a piece of wood. Make 5 holes in the base with the hammer and nail.",
+        "Paint the outside and let it dry completely. The paint also slows down rust.",
+        "Put in 2 cm of small stones, then fill with soil up to 3 cm from the rim.",
+        "Add your plant, water it and put a plate underneath. Keep it in a bright place."
+      ],
+      "es": [
+        "Lava la lata, aplana las puntas filosas y cubre el borde con cinta gruesa.",
+        "Ponla boca abajo sobre una madera. Haz 5 agujeros en la base con el martillo y el clavo.",
+        "Pinta el exterior y deja secar por completo. La pintura también retrasa el óxido.",
+        "Pon 2 cm de piedritas y luego llena con tierra hasta 3 cm del borde.",
+        "Siembra tu planta, riégala y pon un plato debajo. Déjala en un lugar con luz."
+      ]
+    }
+  },
+  {
+    "id": "can_bowling",
+    "objects": [
+      "aluminum_can"
+    ],
+    "minutes": 30,
+    "level": "easy",
+    "title": {
+      "en": "Bowling game",
+      "es": "Juego de bolos"
+    },
+    "summary": {
+      "en": "Six cans and a sock ball: a game for the whole family, with no metal to cut.",
+      "es": "Seis latas y una pelota de medias: un juego para toda la familia, sin cortar metal."
+    },
+    "need": {
+      "en": [
+        "6 empty drink cans",
+        "Used paper",
+        "2 or 3 old socks",
+        "White glue",
+        "Markers",
+        "Adhesive tape"
+      ],
+      "es": [
+        "6 latas de bebida vacías",
+        "Papel usado",
+        "2 o 3 medias viejas",
+        "Pegamento blanco",
+        "Marcadores",
+        "Cinta adhesiva"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Cover the opening of each can with tape: its edge can cut."
+      ],
+      "es": [
+        "Cubre la abertura de cada lata con cinta: su borde puede cortar."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Rinse the cans and let them dry upside down. Cover each opening with tape.",
+        "Cut 6 strips of paper, wrap one around each can and glue it. Number the cans from 1 to 6.",
+        "Roll one sock tightly into a ball and tuck it inside the others.",
+        "Stack the cans in a pyramid: 3 below, 2 in the middle and 1 on top.",
+        "Stand 3 m away and throw the ball. Add up the numbers of the cans that fall. The first to reach 50 wins!"
+      ],
+      "es": [
+        "Enjuaga las latas y déjalas secar boca abajo. Cubre cada abertura con cinta.",
+        "Corta 6 tiras de papel, envuelve cada lata con una y pégala. Numera las latas del 1 al 6.",
+        "Enrolla bien una media para formar una bola y métela dentro de las otras.",
+        "Apila las latas en pirámide: 3 abajo, 2 en el medio y 1 arriba.",
+        "Párate a 3 m y lanza la pelota. Suma los números de las latas que caigan. ¡Gana quien llegue primero a 50!"
+      ]
+    }
+  },
+  {
+    "id": "compost_bin",
+    "objects": [
+      "organic_item",
+      "fruit_peel"
+    ],
+    "minutes": 40,
+    "level": "medium",
+    "title": {
+      "en": "Home compost",
+      "es": "Compost casero"
+    },
+    "summary": {
+      "en": "Turns peels and leaves into food for your plants in a few months.",
+      "es": "Convierte cáscaras y hojas en alimento para tus plantas en unos meses."
+    },
+    "need": {
+      "en": [
+        "1 bucket with a lid (20 L)",
+        "Drill, or a hammer and nail",
+        "Dry leaves or torn cardboard",
+        "Raw fruit and vegetable scraps",
+        "Tray"
+      ],
+      "es": [
+        "1 balde con tapa (20 L)",
+        "Taladro, o martillo y clavo",
+        "Hojas secas o cartón en trozos",
+        "Restos crudos de frutas y verduras",
+        "Bandeja"
+      ]
+    },
+    "safety": {
+      "en": [
+        "No meat, dairy, oil or pet waste: they attract pests and can carry disease.",
+        "Let an adult use the drill. Wash your hands after handling compost."
+      ],
+      "es": [
+        "Nada de carne, lácteos, aceite ni excrementos de mascotas: atraen plagas y pueden transmitir enfermedades.",
+        "Deja que un adulto use el taladro. Lávate las manos después de tocar el compost."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Make about 20 holes in the sides, the base and the lid, so that air gets in and water gets out.",
+        "Put the bucket on the tray and add 5 cm of dry leaves or torn cardboard.",
+        "Add your chopped scraps. Cover each layer with about twice as much dry material.",
+        "Stir it once a week. It should feel like a squeezed sponge: add water if it is dry, or dry leaves if it is wet or smells.",
+        "It is ready when it is dark and crumbly and smells of earth, usually after 3 to 6 months. Mix 1 part of compost with 3 parts of soil."
+      ],
+      "es": [
+        "Haz unos 20 agujeros en los lados, la base y la tapa, para que entre aire y salga el agua.",
+        "Pon el balde sobre la bandeja y agrega 5 cm de hojas secas o cartón en trozos.",
+        "Agrega los restos picados. Cubre cada capa con cerca del doble de material seco.",
+        "Revuélvelo una vez por semana. Debe sentirse como una esponja exprimida: agrega agua si está seco, u hojas secas si está mojado o huele mal.",
+        "Está listo cuando es oscuro, se desmorona y huele a tierra, normalmente después de 3 a 6 meses. Mezcla 1 parte de compost con 3 de tierra."
+      ]
+    }
+  },
+  {
+    "id": "citrus_cleaner",
+    "objects": [
+      "fruit_peel"
+    ],
+    "minutes": 10,
+    "level": "easy",
+    "title": {
+      "en": "Citrus cleaner",
+      "es": "Limpiador cítrico"
+    },
+    "summary": {
+      "en": "Orange or lemon peel gives vinegar a fresh smell. It needs 2 weeks to rest.",
+      "es": "La cáscara de naranja o limón le da al vinagre un olor fresco. Debe reposar 2 semanas."
+    },
+    "need": {
+      "en": [
+        "Peels of 3 or 4 oranges or lemons",
+        "White vinegar",
+        "Glass jar with a lid",
+        "Strainer",
+        "Spray bottle"
+      ],
+      "es": [
+        "Cáscaras de 3 o 4 naranjas o limones",
+        "Vinagre blanco",
+        "Frasco de vidrio con tapa",
+        "Colador",
+        "Botella con atomizador"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Never mix it with bleach: it releases a toxic gas.",
+        "Do not use it on marble, granite or other natural stone."
+      ],
+      "es": [
+        "Nunca lo mezcles con cloro: libera un gas tóxico.",
+        "No lo uses sobre mármol, granito ni otra piedra natural."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Fill the jar with the peels, without fruit pulp.",
+        "Pour in vinegar until it covers the peels completely.",
+        "Close the jar and leave it in a dark place for 2 weeks. Shake it now and then.",
+        "Strain the liquid and put the used peels in the organics collection or general waste.",
+        "Mix equal parts of the liquid and water in the spray bottle. Label it and use it on sinks, tiles and glass."
+      ],
+      "es": [
+        "Llena el frasco con las cáscaras, sin pulpa.",
+        "Vierte vinagre hasta cubrir las cáscaras por completo.",
+        "Cierra el frasco y déjalo en un lugar oscuro 2 semanas. Agítalo de vez en cuando.",
+        "Cuela el líquido y pon las cáscaras usadas en la recolección de orgánicos o en la basura general.",
+        "Mezcla partes iguales del líquido y agua en el atomizador. Etiquétalo y úsalo en lavaplatos, azulejos y vidrios."
+      ]
+    }
+  },
+  {
+    "id": "regrow_onion",
+    "objects": [
+      "organic_item",
+      "fruit_peel"
+    ],
+    "minutes": 5,
+    "level": "easy",
+    "title": {
+      "en": "Regrow green onions",
+      "es": "Cebollín que vuelve a crecer"
+    },
+    "summary": {
+      "en": "The root end you would throw away grows new leaves in about a week.",
+      "es": "La raíz que ibas a botar da hojas nuevas en cerca de una semana."
+    },
+    "need": {
+      "en": [
+        "Green onions with roots",
+        "Small glass",
+        "Water",
+        "Knife"
+      ],
+      "es": [
+        "Cebollines con raíz",
+        "Vaso pequeño",
+        "Agua",
+        "Cuchillo"
+      ]
+    },
+    "safety": {
+      "en": [
+        "Throw away any onion that turns slimy or smells bad."
+      ],
+      "es": [
+        "Desecha el cebollín que se ponga baboso o huela mal."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Use the green part for cooking. Keep the white end with its roots, about 5 cm long.",
+        "Stand the ends in the glass with the roots down. Add water to cover only the roots.",
+        "Leave the glass at a bright window and change the water every 2 days.",
+        "After 7 to 10 days, cut the new leaves. For a longer harvest, plant the ends in soil."
+      ],
+      "es": [
+        "Usa la parte verde para cocinar. Guarda la parte blanca con raíz, de unos 5 cm.",
+        "Pon las puntas en el vaso con la raíz hacia abajo. Agrega agua hasta cubrir solo las raíces.",
+        "Deja el vaso en una ventana con luz y cambia el agua cada 2 días.",
+        "Después de 7 a 10 días, corta las hojas nuevas. Para cosechar más tiempo, siembra las puntas en tierra."
+      ]
+    }
+  },
+  {
+    "id": "bokashi",
+    "objects": [
+      "food_scraps",
+      "organic_item"
+    ],
+    "minutes": 30,
+    "level": "medium",
+    "title": {
+      "en": "Bokashi bucket",
+      "es": "Balde de bokashi"
+    },
+    "summary": {
+      "en": "Ferments cooked food, which ordinary home compost cannot take, and then feeds the soil.",
+      "es": "Fermenta comida cocinada, que el compost casero común no admite, y luego nutre la tierra."
+    },
+    "need": {
+      "en": [
+        "2 equal buckets and 1 tight lid",
+        "Bokashi bran, from a garden store",
+        "Drained food scraps",
+        "Drill",
+        "Plate, for pressing"
+      ],
+      "es": [
+        "2 baldes iguales y 1 tapa hermética",
+        "Salvado de bokashi, de una tienda de jardinería",
+        "Restos de comida escurridos",
+        "Taladro",
+        "Plato, para presionar"
+      ]
+    },
+    "safety": {
+      "en": [
+        "White mold is normal. Green or black mold or a rotten smell means it failed: throw it away.",
+        "Wear gloves for the liquid, and do not use it on plants you eat."
+      ],
+      "es": [
+        "El moho blanco es normal. Si hay moho verde o negro, u olor a podrido, falló: deséchalo.",
+        "Usa guantes para el líquido y no lo apliques a plantas que vas a comer."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Make 10 small holes in the base of one bucket. Put it inside the other, which will collect the liquid.",
+        "Add 3 cm of chopped scraps and sprinkle bran on top, in the amount the package says.",
+        "Press with the plate to push out the air and close the lid tightly. Repeat with every layer.",
+        "Empty the liquid every 2 or 3 days. Dilute it, 1 part in 100 parts of water, for ornamental plants.",
+        "When the bucket is full, keep it closed for 2 weeks. Then bury the contents 20 cm deep and wait a month before planting there."
+      ],
+      "es": [
+        "Haz 10 agujeros pequeños en la base de un balde. Ponlo dentro del otro, que recogerá el líquido.",
+        "Agrega 3 cm de restos picados y espolvorea encima salvado, en la cantidad que indique el paquete.",
+        "Presiona con el plato para sacar el aire y cierra bien la tapa. Repite con cada capa.",
+        "Vacía el líquido cada 2 o 3 días. Dilúyelo, 1 parte en 100 de agua, para plantas ornamentales.",
+        "Cuando el balde esté lleno, déjalo cerrado 2 semanas. Luego entierra el contenido a 20 cm y espera un mes antes de sembrar ahí."
+      ]
+    }
+  }
+]

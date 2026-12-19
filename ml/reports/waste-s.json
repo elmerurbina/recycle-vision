@@ -1,0 +1,197 @@
+{
+  "model": "yolo11s",
+  "trainedOn": [
+    "keremberke/garbage-object-detection (CC BY 4.0)",
+    "BowerApp/bower-waste-annotations (MIT)"
+  ],
+  "inputSize": 512,
+  "sizeMB": 37.88,
+  "onnxMaxDifference": 1.6689300537109375e-06,
+  "validation": {
+    "precision": 0.7077,
+    "recall": 0.5731,
+    "mAP50": 0.6451,
+    "mAP50_95": 0.4454,
+    "perClass": {
+      "biodegradable": {
+        "precision": 0.74,
+        "recall": 0.53,
+        "mAP50": 0.624
+      },
+      "cardboard": {
+        "precision": 0.699,
+        "recall": 0.689,
+        "mAP50": 0.753
+      },
+      "glass": {
+        "precision": 0.774,
+        "recall": 0.682,
+        "mAP50": 0.736
+      },
+      "metal": {
+        "precision": 0.566,
+        "recall": 0.554,
+        "mAP50": 0.555
+      },
+      "paper": {
+        "precision": 0.788,
+        "recall": 0.487,
+        "mAP50": 0.632
+      },
+      "plastic": {
+        "precision": 0.678,
+        "recall": 0.497,
+        "mAP50": 0.57
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "precision": 0.6842,
+      "recall": 0.5836,
+      "mAP50": 0.6323,
+      "mAP50_95": 0.407,
+      "perClass": {
+        "biodegradable": {
+          "precision": 0.788,
+          "recall": 0.581,
+          "mAP50": 0.693
+        },
+        "cardboard": {
+          "precision": 0.663,
+          "recall": 0.577,
+          "mAP50": 0.635
+        },
+        "glass": {
+          "precision": 0.8,
+          "recall": 0.719,
+          "mAP50": 0.806
+        },
+        "metal": {
+          "precision": 0.414,
+          "recall": 0.586,
+          "mAP50": 0.451
+        },
+        "paper": {
+          "precision": 0.749,
+          "recall": 0.527,
+          "mAP50": 0.623
+        },
+        "plastic": {
+          "precision": 0.69,
+          "recall": 0.512,
+          "mAP50": 0.586
+        }
+      }
+    },
+    "garbage": {
+      "precision": 0.6809,
+      "recall": 0.5736,
+      "mAP50": 0.6152,
+      "mAP50_95": 0.3891,
+      "perClass": {
+        "biodegradable": {
+          "precision": 0.785,
+          "recall": 0.584,
+          "mAP50": 0.693
+        },
+        "cardboard": {
+          "precision": 0.665,
+          "recall": 0.562,
+          "mAP50": 0.626
+        },
+        "glass": {
+          "precision": 0.799,
+          "recall": 0.72,
+          "mAP50": 0.808
+        },
+        "metal": {
+          "precision": 0.407,
+          "recall": 0.576,
+          "mAP50": 0.4
+        },
+        "paper": {
+          "precision": 0.736,
+          "recall": 0.531,
+          "mAP50": 0.624
+        },
+        "plastic": {
+          "precision": 0.693,
+          "recall": 0.467,
+          "mAP50": 0.541
+        }
+      }
+    },
+    "bower": {
+      "precision": 0.7029,
+      "recall": 0.6814,
+      "mAP50": 0.7124,
+      "mAP50_95": 0.5444,
+      "perClass": {
+        "cardboard": {
+          "precision": 0.717,
+          "recall": 0.837,
+          "mAP50": 0.798
+        },
+        "glass": {
+          "precision": 0.758,
+          "recall": 0.762,
+          "mAP50": 0.803
+        },
+        "metal": {
+          "precision": 0.564,
+          "recall": 0.786,
+          "mAP50": 0.718
+        },
+        "paper": {
+          "precision": 0.717,
+          "recall": 0.375,
+          "mAP50": 0.469
+        },
+        "plastic": {
+          "precision": 0.759,
+          "recall": 0.647,
+          "mAP50": 0.775
+        }
+      }
+    }
+  },
+  "calibration": [
+    {
+      "from": 0.25,
+      "to": 0.4,
+      "detections": 666,
+      "correct": 0.449
+    },
+    {
+      "from": 0.4,
+      "to": 0.5,
+      "detections": 366,
+      "correct": 0.604
+    },
+    {
+      "from": 0.5,
+      "to": 0.6,
+      "detections": 330,
+      "correct": 0.706
+    },
+    {
+      "from": 0.6,
+      "to": 0.7,
+      "detections": 433,
+      "correct": 0.804
+    },
+    {
+      "from": 0.7,
+      "to": 0.85,
+      "detections": 864,
+      "correct": 0.911
+    },
+    {
+      "from": 0.85,
+      "to": 1.0,
+      "detections": 818,
+      "correct": 0.978
+    }
+  ]
+}

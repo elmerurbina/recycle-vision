@@ -39,3 +39,10 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# machine learning workspace
+ml/.venv/
+ml/data/
+ml/runs/
+ml/weights/
+__pycache__/

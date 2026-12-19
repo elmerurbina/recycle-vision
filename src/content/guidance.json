@@ -1,0 +1,843 @@
+{
+  "version": "1.0.0",
+  "regions": [
+    {
+      "id": "general",
+      "name": {
+        "en": "General recommendations",
+        "es": "Recomendaciones generales"
+      },
+      "description": {
+        "en": "Typical rules of a full recycling program.",
+        "es": "Reglas típicas de un programa de reciclaje completo."
+      }
+    },
+    {
+      "id": "limited",
+      "name": {
+        "en": "Limited local collection",
+        "es": "Recolección local limitada"
+      },
+      "description": {
+        "en": "Only bottles, cans, paper and cardboard are usually collected.",
+        "es": "Normalmente solo se recogen botellas, latas, papel y cartón."
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "general:plastic:*",
+      "objectClass": "*",
+      "material": "PLASTIC",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Find the resin number (1 to 7) on the item.",
+          "Put it in the plastics collection only if your program accepts that number.",
+          "If it is not accepted, reuse it or put it in general waste."
+        ],
+        "es": [
+          "Busca el número de resina (1 a 7) en el artículo.",
+          "Deposítalo en la recolección de plásticos solo si tu programa acepta ese número.",
+          "Si no lo aceptan, reutilízalo o llévalo a la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Rinse it briefly and let it dry."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Enjuágalo brevemente y déjalo secar."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "A photo cannot show which plastic this is. Look for the number inside the triangle and check it with your local program."
+        ],
+        "es": [
+          "Una foto no permite saber qué plástico es. Busca el número dentro del triángulo y consúltalo con tu programa local."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:plastic:plastic_bottle",
+      "objectClass": "plastic_bottle",
+      "material": "PLASTIC",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Put it in the plastics collection or take it to a collection point.",
+          "Keep the cap on or separate it, as your program asks."
+        ],
+        "es": [
+          "Deposítala en la recolección de plásticos o llévala a un punto de acopio.",
+          "Deja la tapa puesta o sepárala, según lo pida tu programa."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Rinse it briefly and let it dry.",
+          "Flatten it to save space."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Enjuágalo brevemente y déjalo secar.",
+          "Aplástala para ahorrar espacio."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Most drink bottles are PET (1), but a photo cannot confirm it. Check the number.",
+          "Bottles that held oil, pesticides or solvents need separate handling."
+        ],
+        "es": [
+          "La mayoría de las botellas de bebidas son PET (1), pero una foto no puede confirmarlo. Revisa el número.",
+          "Las botellas que contuvieron aceite, pesticidas o solventes requieren un manejo aparte."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:plastic:plastic_container",
+      "objectClass": "plastic_container",
+      "material": "PLASTIC",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Check the resin number: 1, 2 and 5 are the most widely accepted.",
+          "Put it in the plastics collection if your program takes it."
+        ],
+        "es": [
+          "Revisa el número de resina: 1, 2 y 5 son los más aceptados.",
+          "Deposítalo en la recolección de plásticos si tu programa lo recibe."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Wash off food and grease.",
+          "Remove film lids and paper sleeves."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Lava los restos de comida y la grasa.",
+          "Retira las tapas de película y las fundas de papel."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "A photo cannot show which plastic this is. Look for the number inside the triangle and check it with your local program.",
+          "Foam containers are rarely accepted."
+        ],
+        "es": [
+          "Una foto no permite saber qué plástico es. Busca el número dentro del triángulo y consúltalo con tu programa local.",
+          "Los envases de espuma rara vez se aceptan."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:plastic:plastic_bag",
+      "objectClass": "plastic_bag",
+      "material": "PLASTIC",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Reuse it as many times as you can.",
+          "Take it to a film collection point if there is one nearby.",
+          "Otherwise put it in general waste."
+        ],
+        "es": [
+          "Reutilízala tantas veces como puedas.",
+          "Llévala a un punto de acopio de película plástica si hay uno cerca.",
+          "Si no, deposítala en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Shake out crumbs and receipts.",
+          "Keep it dry."
+        ],
+        "es": [
+          "Sacude las migajas y saca los recibos.",
+          "Mantenla seca."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Do not put bags in a mixed recycling bin: they jam sorting machines."
+        ],
+        "es": [
+          "No pongas bolsas en el contenedor de reciclaje mixto: atascan las máquinas clasificadoras."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:paper:*",
+      "objectClass": "*",
+      "material": "PAPER",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Put it in the paper and cardboard collection."
+        ],
+        "es": [
+          "Deposítalo en la recolección de papel y cartón."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Keep it clean and dry.",
+          "Remove plastic windows, tape and covers."
+        ],
+        "es": [
+          "Mantenlo limpio y seco.",
+          "Retira ventanas de plástico, cinta y cubiertas."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Used tissues, greasy paper, thermal receipts and laminated paper are normally not accepted."
+        ],
+        "es": [
+          "Los pañuelos usados, el papel con grasa, los recibos térmicos y el papel plastificado normalmente no se aceptan."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:paper:newspaper",
+      "objectClass": "newspaper",
+      "material": "PAPER",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Stack it and put it in the paper collection."
+        ],
+        "es": [
+          "Apílalo y deposítalo en la recolección de papel."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Keep it dry.",
+          "Remove plastic wrapping and free samples."
+        ],
+        "es": [
+          "Mantenlo seco.",
+          "Retira envolturas plásticas y muestras."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Wet or food-stained sheets should be composted or thrown away."
+        ],
+        "es": [
+          "Las hojas mojadas o con restos de comida deben compostarse o desecharse."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:paper:cardboard",
+      "objectClass": "cardboard",
+      "material": "PAPER",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Put it in the paper and cardboard collection."
+        ],
+        "es": [
+          "Deposítalo en la recolección de papel y cartón."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Flatten the box.",
+          "Remove foam, plastic and most of the tape.",
+          "Keep it dry."
+        ],
+        "es": [
+          "Aplana la caja.",
+          "Retira espuma, plástico y la mayor parte de la cinta.",
+          "Mantenlo seco."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Tear off greasy parts, as on pizza boxes. Only the clean part can be recycled."
+        ],
+        "es": [
+          "Arranca las partes con grasa, como en las cajas de pizza. Solo la parte limpia se puede reciclar."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:paper:drink_carton",
+      "objectClass": "drink_carton",
+      "material": "PAPER",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Ask whether your program accepts drink cartons.",
+          "If it does, use the collection it indicates. Otherwise put it in general waste."
+        ],
+        "es": [
+          "Pregunta si tu programa acepta envases de cartón para bebidas.",
+          "Si los acepta, usa la recolección que indique. Si no, va a la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Rinse it briefly and let it dry.",
+          "Flatten it."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Enjuágalo brevemente y déjalo secar.",
+          "Aplánalo."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "It combines cardboard, plastic and often aluminum, and the layers cannot be separated at home."
+        ],
+        "es": [
+          "Combina cartón, plástico y a menudo aluminio, y las capas no se pueden separar en casa."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:glass:*",
+      "objectClass": "*",
+      "material": "GLASS",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Bottles and jars go in the glass collection.",
+          "Other glass goes in general waste, safely wrapped."
+        ],
+        "es": [
+          "Las botellas y los frascos van en la recolección de vidrio.",
+          "El resto del vidrio va a la basura general, bien envuelto."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Rinse it briefly and let it dry."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Enjuágalo brevemente y déjalo secar."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Mirrors, window glass, ceramics, light bulbs and ovenware melt differently. Never mix them with bottles.",
+          "Wrap broken glass and label it to protect waste workers."
+        ],
+        "es": [
+          "Los espejos, vidrios de ventana, cerámica, bombillos y refractarios se funden de otra forma. Nunca los mezcles con botellas.",
+          "Envuelve el vidrio roto y rotúlalo para proteger a quienes recolectan."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:glass:glass_bottle",
+      "objectClass": "glass_bottle",
+      "material": "GLASS",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Return it if it carries a deposit.",
+          "Otherwise put it in the glass collection, sorted by color if asked."
+        ],
+        "es": [
+          "Devuélvela si es retornable.",
+          "Si no, deposítala en la recolección de vidrio, separada por color si lo piden."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Rinse it briefly and let it dry.",
+          "Remove the cap or cork."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Enjuágalo brevemente y déjalo secar.",
+          "Quita la tapa o el corcho."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Wrap broken glass and keep it out of the recycling bin unless your program accepts it."
+        ],
+        "es": [
+          "Envuelve el vidrio roto y no lo pongas en el reciclaje, salvo que tu programa lo acepte."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:glass:glass_jar",
+      "objectClass": "glass_jar",
+      "material": "GLASS",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Reuse it for storage, or put it in the glass collection."
+        ],
+        "es": [
+          "Reutilízalo para almacenar o deposítalo en la recolección de vidrio."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Rinse it briefly and let it dry.",
+          "Take off the metal lid and recycle it with metals."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Enjuágalo brevemente y déjalo secar.",
+          "Quita la tapa metálica y recíclala con los metales."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Drinking glasses and ovenware are not the same glass as jars."
+        ],
+        "es": [
+          "Los vasos y refractarios no son el mismo vidrio que los frascos."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:metal:*",
+      "objectClass": "*",
+      "material": "METAL",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Put food and drink packaging in the metals collection.",
+          "Take larger pieces to a scrap dealer or recycling center."
+        ],
+        "es": [
+          "Deposita los envases de alimentos y bebidas en la recolección de metales.",
+          "Lleva las piezas grandes a una chatarrera o centro de reciclaje."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Rinse it briefly and let it dry."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Enjuágalo brevemente y déjalo secar."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Batteries, electronics and gas cylinders are hazardous. Take them to a special collection point."
+        ],
+        "es": [
+          "Las baterías, los electrónicos y los cilindros de gas son peligrosos. Llévalos a un punto especial."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:metal:aluminum_can",
+      "objectClass": "aluminum_can",
+      "material": "METAL",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Put it in the metals collection or sell it to a collection center."
+        ],
+        "es": [
+          "Deposítala en la recolección de metales o véndela en un centro de acopio."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Rinse it briefly and let it dry.",
+          "Crush it only if your program allows it."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Enjuágalo brevemente y déjalo secar.",
+          "Aplástala solo si tu programa lo permite."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Watch out for sharp edges."
+        ],
+        "es": [
+          "Cuidado con los bordes filosos."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:metal:metal_container",
+      "objectClass": "metal_container",
+      "material": "METAL",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Put it in the metals collection."
+        ],
+        "es": [
+          "Deposítalo en la recolección de metales."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Wash off food and grease.",
+          "Tuck the lid inside the can."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Lava los restos de comida y la grasa.",
+          "Mete la tapa dentro de la lata."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Aerosols must be completely empty. Never pierce or burn them.",
+          "Paint and chemical cans are hazardous waste."
+        ],
+        "es": [
+          "Los aerosoles deben estar totalmente vacíos. Nunca los perfores ni los quemes.",
+          "Las latas de pintura y químicos son residuos peligrosos."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:organic:*",
+      "objectClass": "*",
+      "material": "ORGANIC",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Compost it at home or use an organics collection if there is one.",
+          "Otherwise put it in general waste."
+        ],
+        "es": [
+          "Compóstalo en casa o usa la recolección de orgánicos si existe.",
+          "Si no, deposítalo en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Remove stickers, bags and packaging.",
+          "Drain excess liquid."
+        ],
+        "es": [
+          "Retira etiquetas, bolsas y empaques.",
+          "Escurre el exceso de líquido."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Never mix it with recyclables: food residue spoils paper and cardboard."
+        ],
+        "es": [
+          "Nunca lo mezcles con reciclables: los restos de comida arruinan el papel y el cartón."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:organic:fruit_peel",
+      "objectClass": "fruit_peel",
+      "material": "ORGANIC",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Add it to your compost and cover it with dry leaves or torn cardboard."
+        ],
+        "es": [
+          "Agrégala a tu compost y cúbrela con hojas secas o cartón en trozos."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Remove stickers.",
+          "Chop large pieces so they break down faster."
+        ],
+        "es": [
+          "Retira las etiquetas.",
+          "Corta los trozos grandes para que se descompongan más rápido."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Balance wet scraps with dry material to avoid bad smells."
+        ],
+        "es": [
+          "Equilibra los restos húmedos con material seco para evitar malos olores."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:organic:food_scraps",
+      "objectClass": "food_scraps",
+      "material": "ORGANIC",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Use an organics collection if it accepts cooked food.",
+          "Otherwise put it in general waste in a closed bag."
+        ],
+        "es": [
+          "Usa la recolección de orgánicos si acepta comida cocinada.",
+          "Si no, deposítalos en la basura general en una bolsa cerrada."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Separate them from any packaging."
+        ],
+        "es": [
+          "Sepáralos de cualquier empaque."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Meat, dairy and oily food attract pests in home compost.",
+          "Never pour cooking oil down the drain."
+        ],
+        "es": [
+          "La carne, los lácteos y la comida aceitosa atraen plagas en el compost casero.",
+          "Nunca viertas aceite de cocina por el desagüe."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "limited:plastic:plastic_bag",
+      "objectClass": "plastic_bag",
+      "material": "PLASTIC",
+      "recyclability": "not_accepted",
+      "instructions": {
+        "en": [
+          "Reuse it, then put it in general waste."
+        ],
+        "es": [
+          "Reutilízala y luego deposítala en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [],
+        "es": []
+      },
+      "warnings": {
+        "en": [
+          "With limited collection this is normally not accepted. Ask local collectors before saving it up."
+        ],
+        "es": [
+          "Con recolección limitada normalmente no se acepta. Consulta a los recolectores locales antes de acumularlo."
+        ]
+      },
+      "region": "limited",
+      "version": "1.0.0"
+    },
+    {
+      "id": "limited:plastic:plastic_container",
+      "objectClass": "plastic_container",
+      "material": "PLASTIC",
+      "recyclability": "not_accepted",
+      "instructions": {
+        "en": [
+          "Reuse it for storage or planting, then put it in general waste."
+        ],
+        "es": [
+          "Reutilízalo para guardar cosas o sembrar y luego deposítalo en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Wash it before reusing it."
+        ],
+        "es": [
+          "Lávalo antes de reutilizarlo."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "With limited collection this is normally not accepted. Ask local collectors before saving it up."
+        ],
+        "es": [
+          "Con recolección limitada normalmente no se acepta. Consulta a los recolectores locales antes de acumularlo."
+        ]
+      },
+      "region": "limited",
+      "version": "1.0.0"
+    },
+    {
+      "id": "limited:paper:drink_carton",
+      "objectClass": "drink_carton",
+      "material": "PAPER",
+      "recyclability": "not_accepted",
+      "instructions": {
+        "en": [
+          "Put it in general waste."
+        ],
+        "es": [
+          "Deposítalo en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely."
+        ],
+        "es": [
+          "Vacíalo por completo."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "With limited collection this is normally not accepted. Ask local collectors before saving it up."
+        ],
+        "es": [
+          "Con recolección limitada normalmente no se acepta. Consulta a los recolectores locales antes de acumularlo."
+        ]
+      },
+      "region": "limited",
+      "version": "1.0.0"
+    },
+    {
+      "id": "limited:glass:*",
+      "objectClass": "*",
+      "material": "GLASS",
+      "recyclability": "not_accepted",
+      "instructions": {
+        "en": [
+          "Reuse jars and return deposit bottles. Wrap other glass and put it in general waste."
+        ],
+        "es": [
+          "Reutiliza los frascos y devuelve las botellas retornables. Envuelve el resto y deposítalo en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [],
+        "es": []
+      },
+      "warnings": {
+        "en": [
+          "With limited collection this is normally not accepted. Ask local collectors before saving it up."
+        ],
+        "es": [
+          "Con recolección limitada normalmente no se acepta. Consulta a los recolectores locales antes de acumularlo."
+        ]
+      },
+      "region": "limited",
+      "version": "1.0.0"
+    },
+    {
+      "id": "limited:glass:glass_bottle",
+      "objectClass": "glass_bottle",
+      "material": "GLASS",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Return it to the shop if it carries a deposit.",
+          "Otherwise reuse it or put it in general waste, safely wrapped."
+        ],
+        "es": [
+          "Devuélvela a la tienda si es retornable.",
+          "Si no, reutilízala o deposítala en la basura general, bien envuelta."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Rinse it briefly and let it dry."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Enjuágalo brevemente y déjalo secar."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "With limited collection this is normally not accepted. Ask local collectors before saving it up."
+        ],
+        "es": [
+          "Con recolección limitada normalmente no se acepta. Consulta a los recolectores locales antes de acumularlo."
+        ]
+      },
+      "region": "limited",
+      "version": "1.0.0"
+    },
+    {
+      "id": "limited:glass:glass_jar",
+      "objectClass": "glass_jar",
+      "material": "GLASS",
+      "recyclability": "not_accepted",
+      "instructions": {
+        "en": [
+          "Reuse it for storage, then put it in general waste, safely wrapped."
+        ],
+        "es": [
+          "Reutilízalo para almacenar y luego deposítalo en la basura general, bien envuelto."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Rinse it briefly and let it dry."
+        ],
+        "es": [
+          "Enjuágalo brevemente y déjalo secar."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "With limited collection this is normally not accepted. Ask local collectors before saving it up."
+        ],
+        "es": [
+          "Con recolección limitada normalmente no se acepta. Consulta a los recolectores locales antes de acumularlo."
+        ]
+      },
+      "region": "limited",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "materials": {
+    "PLASTIC": {
+      "yes": {
+        "en": [
+          "Drink, shampoo and detergent bottles",
+          "Tubs and containers marked 1, 2 or 5",
+          "Caps, if your program asks for them"
+        ],
+        "es": [
+          "Botellas de bebidas, champú y detergente",
+          "Potes y envases con los números 1, 2 o 5",
+          "Tapas, si tu programa las pide"
+        ]
+      },
+      "no": {
+        "en": [
+          "Foam cups and trays",
+          "Bags and film in the mixed bin",
+          "Straws, cutlery and other tiny pieces",
+          "Containers that held chemicals"
+        ],
+        "es": [
+          "Vasos y bandejas de espuma",
+          "Bolsas y película en el contenedor mixto",
+          "Pitillos, cubiertos y otras piezas muy pequeñas",
+          "Envases que contuvieron químicos"
+        ]
+      }
+    },
+    "PAPER": {
+      "yes": {
+        "en": [
+          "Newspapers, magazines, notebooks and envelopes",
+          "Clean, flattened boxes",
+          "Cardboard tubes and egg cartons"
+        ],
+        "es": [
+          "Periódicos, revistas, cuadernos y sobres",
+          "Cajas limpias y aplanadas",
+          "Tubos de cartón y cartones de huevos"
+        ]
+      },
+      "no": {
+        "en": [
+          "Tissues and paper towels",
+          "Greasy or wet cardboard",
+          "Thermal receipts and photos",
+          "Laminated or waxed paper"
+        ],
+        "es": [
+          "Pañuelos y toallas de papel",
+          "Cartón con grasa o mojado",
+          "Recibos térmicos y fotografías",
+          "Papel plastificado o encerado"
+        ]
+      }
+    },
+    "GLASS": {
+      "yes": {
+        "en": [
+          "Drink bottles of any color",
+          "Jars for food, sauces and coffee"
+        ],
+        "es": [
+          "Botellas de bebidas de cualquier color",
+          "Frascos de alimentos, salsas y café"
+        ]
+      },
+      "no": {
+        "en": [
+          "Drinking glasses, ovenware and ceramics",
+          "Window glass and mirrors",
+          "Light bulbs and fluorescent tubes"
+        ],
+        "es": [
+          "Vasos, refractarios y cerámica",
+          "Vidrio de ventana y espejos",
+          "Bombillos y tubos fluorescentes"
+        ]
+      }
+    },
+    "METAL": {
+      "yes": {
+        "en": [
+          "Drink cans",
+          "Food cans and metal lids",
+          "Clean foil, pressed into a ball",
+          "Completely empty aerosols, where accepted"
+        ],
+        "es": [
+          "Latas de bebidas",
+          "Latas de alimentos y tapas metálicas",
+          "Papel de aluminio limpio, hecho una bola",
+          "Aerosoles totalmente vacíos, donde se acepten"
+        ]
+      },
+      "no": {
+        "en": [
+          "Batteries and electronics",
+          "Gas cylinders",
+          "Cans with leftover paint or chemicals",
+          "Metallic snack bags"
+        ],
+        "es": [
+          "Baterías y electrónicos",
+          "Cilindros de gas",
+          "Latas con restos de pintura o químicos",
+          "Bolsas de snacks metalizadas"
+        ]
+      }
+    },
+    "ORGANIC": {
+      "yes": {
+        "en": [
+          "Fruit and vegetable peels",
+          "Coffee grounds, tea leaves and eggshells",
+          "Dry leaves and garden trimmings"
+        ],
+        "es": [
+          "Cáscaras de frutas y verduras",
+          "Restos de café, hojas de té y cáscaras de huevo",
+          "Hojas secas y restos de jardín"
+        ]
+      },
+      "no": {
+        "en": [
+          "Meat, dairy and oil, in home compost",
+          "Pet waste",
+          "Plastic bags, unless your program accepts a compostable type"
+        ],
+        "es": [
+          "Carne, lácteos y aceite, en el compost casero",
+          "Excrementos de mascotas",
+          "Bolsas plásticas, salvo que tu programa acepte algún tipo compostable"
+        ]
+      }
+    }
+  },
+  "objects": {
+    "plastic_item": {
+      "about": {
+        "en": "“Plastic” covers many materials that cannot be melted together. The number inside the triangle tells them apart: 1 (PET) and 2 (HDPE) are the most widely recycled, followed by 5 (PP).",
+        "es": "«Plástico» abarca muchos materiales que no se pueden fundir juntos. El número dentro del triángulo los distingue: el 1 (PET) y el 2 (HDPE) son los que más se reciclan, seguidos del 5 (PP)."
+      },
+      "becomes": {
+        "en": [
+          "New bottles and containers",
+          "Fiber for clothes, carpets and filling",
+          "Pipes, buckets and crates",
+          "Plastic lumber for benches and decks"
+        ],
+        "es": [
+          "Botellas y envases nuevos",
+          "Fibra para ropa, alfombras y relleno",
+          "Tubos, baldes y canastas",
+          "Madera plástica para bancas y terrazas"
+        ]
+      }
+    },
+    "plastic_bottle": {
+      "about": {
+        "en": "Most drink bottles are PET, a clear, light plastic. It is sorted, washed, ground into flakes and melted. Detergent bottles are usually HDPE, which is thicker and not see-through.",
+        "es": "La mayoría de las botellas de bebidas son de PET, un plástico transparente y liviano. Se clasifica, se lava, se tritura en escamas y se funde. Las de detergente suelen ser de HDPE, más grueso y opaco."
+      },
+      "becomes": {
+        "en": [
+          "New drink bottles",
+          "Polyester for T-shirts, fleece and backpacks",
+          "Carpets and filling for pillows",
+          "Trays and strapping bands"
+        ],
+        "es": [
+          "Botellas de bebidas nuevas",
+          "Poliéster para camisetas, abrigos y mochilas",
+          "Alfombras y relleno de almohadas",
+          "Bandejas y cintas de embalaje"
+        ]
+      }
+    },
+    "plastic_container": {
+      "about": {
+        "en": "Yogurt pots, tubs and lids are often PP (5), which stands up to heat. Clear trays may be PET (1), and brittle ones PS (6), which few programs accept.",
+        "es": "Los potes de yogur, envases y tapas suelen ser de PP (5), que resiste el calor. Las bandejas transparentes pueden ser de PET (1) y las quebradizas de PS (6), que pocos programas aceptan."
+      },
+      "becomes": {
+        "en": [
+          "Crates, buckets and flowerpots",
+          "Car parts",
+          "Brooms, brushes and hangers",
+          "Plastic lumber for benches and decks"
+        ],
+        "es": [
+          "Canastas, baldes y macetas",
+          "Piezas para autos",
+          "Escobas, cepillos y ganchos de ropa",
+          "Madera plástica para bancas y terrazas"
+        ]
+      }
+    },
+    "plastic_bag": {
+      "about": {
+        "en": "Bags and film are usually polyethylene (2 or 4). It can be recycled, but only if it is collected separately, clean and dry: loose bags wrap around the sorting machines.",
+        "es": "Las bolsas y películas suelen ser de polietileno (2 o 4). Se puede reciclar, pero solo si se recoge aparte, limpio y seco: las bolsas sueltas se enredan en las máquinas clasificadoras."
+      },
+      "becomes": {
+        "en": [
+          "New garbage bags",
+          "Film for farming and building",
+          "Irrigation hoses",
+          "Plastic lumber for benches and decks"
+        ],
+        "es": [
+          "Bolsas de basura nuevas",
+          "Película para agricultura y construcción",
+          "Mangueras de riego",
+          "Madera plástica para bancas y terrazas"
+        ]
+      }
+    },
+    "paper_item": {
+      "about": {
+        "en": "Paper is made of plant fibers. In recycling it is mixed with water, cleaned of ink and staples, and pressed again. The fibers get shorter each time, so paper can go around only a limited number of times.",
+        "es": "El papel está hecho de fibras vegetales. Al reciclarlo se mezcla con agua, se le quitan la tinta y las grapas, y se prensa de nuevo. Las fibras se acortan cada vez, así que solo puede reciclarse un número limitado de veces."
+      },
+      "becomes": {
+        "en": [
+          "Notebooks and office paper",
+          "Toilet paper and paper towels",
+          "Newspapers",
+          "Egg cartons"
+        ],
+        "es": [
+          "Cuadernos y papel de oficina",
+          "Papel higiénico y toallas de papel",
+          "Periódicos",
+          "Cartones de huevos"
+        ]
+      }
+    },
+    "newspaper": {
+      "about": {
+        "en": "Newsprint is thin and absorbs water, so it is easy to turn back into pulp. Many programs also accept glossy magazines.",
+        "es": "El papel periódico es fino y absorbe agua, así que se convierte en pulpa con facilidad. Muchos programas también aceptan revistas brillantes."
+      },
+      "becomes": {
+        "en": [
+          "New newspapers",
+          "Egg cartons and molded packaging",
+          "Insulation for buildings",
+          "Cardboard boxes"
+        ],
+        "es": [
+          "Periódicos nuevos",
+          "Cartones de huevos y empaques moldeados",
+          "Aislante para edificios",
+          "Cajas de cartón"
+        ]
+      }
+    },
+    "cardboard": {
+      "about": {
+        "en": "Corrugated cardboard has a wavy layer between two flat ones. Its long, strong fibers make it valuable for recycling, but water and grease ruin it, so store it dry.",
+        "es": "El cartón corrugado tiene una capa ondulada entre dos lisas. Sus fibras largas y fuertes lo hacen valioso para reciclar, pero el agua y la grasa lo arruinan, así que guárdalo seco."
+      },
+      "becomes": {
+        "en": [
+          "New shipping boxes",
+          "Cereal and shoe boxes",
+          "Paper bags",
+          "Cardboard tubes and folders"
+        ],
+        "es": [
+          "Cajas de envío nuevas",
+          "Cajas de cereal y de zapatos",
+          "Bolsas de papel",
+          "Tubos y carpetas de cartón"
+        ]
+      }
+    },
+    "drink_carton": {
+      "about": {
+        "en": "Milk and juice cartons join layers of cardboard, plastic and often aluminum. Special plants separate them with water, so recycle them only where there is a collection for them.",
+        "es": "Los envases de leche y jugo unen capas de cartón, plástico y a menudo aluminio. Plantas especiales las separan con agua, así que recíclalos solo donde exista una recolección para ellos."
+      },
+      "becomes": {
+        "en": [
+          "Paper towels and cardboard",
+          "Roof tiles and boards",
+          "Pallets and furniture"
+        ],
+        "es": [
+          "Toallas de papel y cartón",
+          "Tejas y tableros",
+          "Estibas y muebles"
+        ]
+      }
+    },
+    "glass_item": {
+      "about": {
+        "en": "Bottles and jars can be melted and shaped again and again without losing quality. Other glass, such as drinking glasses, ovenware and mirrors, melts differently and spoils the mixture.",
+        "es": "Las botellas y los frascos se pueden fundir y moldear una y otra vez sin perder calidad. Otros vidrios, como vasos, refractarios y espejos, se funden de otra forma y dañan la mezcla."
+      },
+      "becomes": {
+        "en": [
+          "New bottles and jars",
+          "Glass wool for insulation",
+          "Material for roads",
+          "Tiles and decorative countertops"
+        ],
+        "es": [
+          "Botellas y frascos nuevos",
+          "Lana de vidrio para aislar",
+          "Material para carreteras",
+          "Azulejos y mesones decorativos"
+        ]
+      }
+    },
+    "glass_bottle": {
+      "about": {
+        "en": "Returnable bottles are washed and filled again, which normally saves more energy than recycling them. The others are crushed, sorted by color and melted.",
+        "es": "Las botellas retornables se lavan y se llenan de nuevo, lo que normalmente ahorra más energía que reciclarlas. Las demás se trituran, se separan por color y se funden."
+      },
+      "becomes": {
+        "en": [
+          "New bottles",
+          "Jars for food",
+          "Glass wool for insulation",
+          "Material for roads"
+        ],
+        "es": [
+          "Botellas nuevas",
+          "Frascos para alimentos",
+          "Lana de vidrio para aislar",
+          "Material para carreteras"
+        ]
+      }
+    },
+    "glass_jar": {
+      "about": {
+        "en": "A jar with its lid is already a good container: it does not keep smells and closes well. When you no longer need it, recycle the glass and the metal lid separately.",
+        "es": "Un frasco con su tapa ya es un buen recipiente: no guarda olores y cierra bien. Cuando ya no lo necesites, recicla por separado el vidrio y la tapa metálica."
+      },
+      "becomes": {
+        "en": [
+          "New jars and bottles",
+          "Glass wool for insulation",
+          "Material for roads"
+        ],
+        "es": [
+          "Frascos y botellas nuevos",
+          "Lana de vidrio para aislar",
+          "Material para carreteras"
+        ]
+      }
+    },
+    "metal_item": {
+      "about": {
+        "en": "Metals can be melted many times without losing their qualities. A magnet helps you tell them apart: it sticks to most steel but not to aluminum.",
+        "es": "Los metales se pueden fundir muchas veces sin perder sus cualidades. Un imán te ayuda a distinguirlos: se pega a casi todo el acero, pero no al aluminio."
+      },
+      "becomes": {
+        "en": [
+          "New cans",
+          "Steel bars for building",
+          "Car and bicycle parts",
+          "Tools and appliances"
+        ],
+        "es": [
+          "Latas nuevas",
+          "Varillas de acero para construcción",
+          "Piezas de autos y bicicletas",
+          "Herramientas y electrodomésticos"
+        ]
+      }
+    },
+    "aluminum_can": {
+      "about": {
+        "en": "Aluminum is one of the most valuable materials in the bin. Recycling it takes about 5% of the energy needed to make it from ore, and many collection centers pay for it.",
+        "es": "El aluminio es uno de los materiales más valiosos del contenedor. Reciclarlo requiere cerca del 5% de la energía necesaria para producirlo desde el mineral, y muchos centros de acopio lo compran."
+      },
+      "becomes": {
+        "en": [
+          "New drink cans",
+          "Bicycle and car parts",
+          "Window frames",
+          "Pots and pans"
+        ],
+        "es": [
+          "Latas de bebidas nuevas",
+          "Piezas de bicicletas y autos",
+          "Marcos de ventanas",
+          "Ollas y sartenes"
+        ]
+      }
+    },
+    "metal_container": {
+      "about": {
+        "en": "Food cans are usually steel with a thin protective layer. Sorting plants pull them out with magnets, so they are easy to recover.",
+        "es": "Las latas de alimentos suelen ser de acero con una capa protectora fina. Las plantas de clasificación las separan con imanes, por eso son fáciles de recuperar."
+      },
+      "becomes": {
+        "en": [
+          "New food cans",
+          "Steel bars for building",
+          "Appliances",
+          "Tools, nails and screws"
+        ],
+        "es": [
+          "Latas de alimentos nuevas",
+          "Varillas de acero para construcción",
+          "Electrodomésticos",
+          "Herramientas, clavos y tornillos"
+        ]
+      }
+    },
+    "organic_item": {
+      "about": {
+        "en": "Organic waste breaks down naturally. With air it turns into compost. Buried in a landfill without air, it produces methane, a strong greenhouse gas.",
+        "es": "Los residuos orgánicos se descomponen de forma natural. Con aire se convierten en compost. Enterrados en un relleno sin aire, producen metano, un gas de efecto invernadero muy potente."
+      },
+      "becomes": {
+        "en": [
+          "Compost for gardens and crops",
+          "Biogas for energy",
+          "Liquid fertilizer"
+        ],
+        "es": [
+          "Compost para jardines y cultivos",
+          "Biogás para generar energía",
+          "Fertilizante líquido"
+        ]
+      }
+    },
+    "fruit_peel": {
+      "about": {
+        "en": "Peels are rich in water and nutrients, and they are ideal for compost. Cut them small and always cover them with dry material.",
+        "es": "Las cáscaras tienen mucha agua y nutrientes, y son ideales para el compost. Córtalas en trozos pequeños y cúbrelas siempre con material seco."
+      },
+      "becomes": {
+        "en": [
+          "Compost for gardens and crops",
+          "Biogas for energy"
+        ],
+        "es": [
+          "Compost para jardines y cultivos",
+          "Biogás para generar energía"
+        ]
+      }
+    },
+    "food_scraps": {
+      "about": {
+        "en": "Cooked food contains salt, oil and protein, so it attracts pests in ordinary compost. Some municipal plants and bokashi buckets can handle it. The best step comes earlier: plan portions and save what is left.",
+        "es": "La comida cocinada tiene sal, aceite y proteínas, por eso atrae plagas en el compost común. Algunas plantas municipales y los baldes de bokashi sí la admiten. Lo mejor es el paso anterior: calcula las porciones y guarda lo que sobre."
+      },
+      "becomes": {
+        "en": [
+          "Compost from municipal plants",
+          "Biogas for energy",
+          "Soil improver, with bokashi"
+        ],
+        "es": [
+          "Compost de plantas municipales",
+          "Biogás para generar energía",
+          "Mejorador de suelos, con bokashi"
+        ]
+      }
+    }
+  }
+}

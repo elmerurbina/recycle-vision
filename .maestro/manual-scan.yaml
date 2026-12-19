@@ -1,0 +1,23 @@
+# Full offline journey without the camera: onboarding, manual choice, save, history, restart.
+appId: com.recyclevision.app
+---
+- launchApp:
+    clearState: true
+- scrollUntilVisible:
+    element: { id: start }
+- tapOn: { id: start }
+- tapOn: { id: tab-Scan }
+- tapOn: { id: by-hand }
+- tapOn: { id: material-METAL }
+- tapOn: { id: object-aluminum_can }
+- scrollUntilVisible:
+    element: { id: confirm }
+- tapOn: { id: confirm }
+- assertVisible: { id: saved }
+- stopApp
+- launchApp
+- tapOn: { id: tab-Progress }
+- scrollUntilVisible:
+    element: { id: open-history }
+- tapOn: { id: open-history }
+- assertVisible: { id: delete-activity }

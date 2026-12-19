@@ -1,0 +1,9 @@
+com.recyclevision.imagetensor.image-tensor-pngs-0 C:\Users\LEGION\DevProjects\RecycleVision\modules\image-tensor\android\build\generated\res\pngs\debug
+com.recyclevision.imagetensor.image-tensor-updated_navigation_xml-1 C:\Users\LEGION\DevProjects\RecycleVision\modules\image-tensor\android\build\generated\updated_navigation_xml\debug
+com.recyclevision.imagetensor.image-tensor-mergeDebugResources-2 C:\Users\LEGION\DevProjects\RecycleVision\modules\image-tensor\android\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.recyclevision.imagetensor.image-tensor-mergeDebugResources-3 C:\Users\LEGION\DevProjects\RecycleVision\modules\image-tensor\android\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.recyclevision.imagetensor.image-tensor-debug-4 C:\Users\LEGION\DevProjects\RecycleVision\modules\image-tensor\android\build\intermediates\merged_res\debug\mergeDebugResources
+com.recyclevision.imagetensor.image-tensor-debug-5 C:\Users\LEGION\DevProjects\RecycleVision\modules\image-tensor\android\build\intermediates\packaged_res\debug\packageDebugResources
+com.recyclevision.imagetensor.image-tensor-debug-6 C:\Users\LEGION\DevProjects\RecycleVision\modules\image-tensor\android\src\debug\res
+com.recyclevision.imagetensor.image-tensor-main-7 C:\Users\LEGION\DevProjects\RecycleVision\modules\image-tensor\android\src\main\res
+gradleHome-0 C:\Users\LEGION\.gradle

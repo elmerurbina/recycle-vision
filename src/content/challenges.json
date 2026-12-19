@@ -1,0 +1,194 @@
+[
+  {
+    "id": "daily-first-scan",
+    "title": {
+      "en": "Today's find",
+      "es": "El hallazgo de hoy"
+    },
+    "description": {
+      "en": "Identify one item today.",
+      "es": "Identifica un artículo hoy."
+    },
+    "category": "scan",
+    "target": 1,
+    "points": 10,
+    "frequency": "daily",
+    "active": true,
+    "rule": {
+      "type": "count_activities"
+    }
+  },
+  {
+    "id": "daily-plastic-free",
+    "title": {
+      "en": "Plastic-Free Day",
+      "es": "Día sin plástico"
+    },
+    "description": {
+      "en": "Avoid disposable plastic for one day, then mark it as done.",
+      "es": "Evita el plástico desechable por un día y márcalo como hecho."
+    },
+    "category": "habit",
+    "target": 1,
+    "points": 20,
+    "frequency": "daily",
+    "active": true,
+    "rule": {
+      "type": "self_report"
+    }
+  },
+  {
+    "id": "daily-three",
+    "title": {
+      "en": "Three in a day",
+      "es": "Tres en un día"
+    },
+    "description": {
+      "en": "Identify three items today.",
+      "es": "Identifica tres artículos hoy."
+    },
+    "category": "scan",
+    "target": 3,
+    "points": 15,
+    "frequency": "daily",
+    "active": true,
+    "rule": {
+      "type": "count_activities"
+    }
+  },
+  {
+    "id": "daily-learn",
+    "title": {
+      "en": "Learn something green",
+      "es": "Aprende algo verde"
+    },
+    "description": {
+      "en": "Read one lesson today.",
+      "es": "Lee una lección hoy."
+    },
+    "category": "learn",
+    "target": 1,
+    "points": 10,
+    "frequency": "daily",
+    "active": true,
+    "rule": {
+      "type": "read_lessons"
+    }
+  },
+  {
+    "id": "daily-reusable",
+    "title": {
+      "en": "Bring your own",
+      "es": "Lleva lo tuyo"
+    },
+    "description": {
+      "en": "Use your own bag, bottle or cup today, then mark it as done.",
+      "es": "Usa tu propia bolsa, botella o taza hoy y márcalo como hecho."
+    },
+    "category": "habit",
+    "target": 1,
+    "points": 15,
+    "frequency": "daily",
+    "active": true,
+    "rule": {
+      "type": "self_report"
+    }
+  },
+  {
+    "id": "weekly-paper-guardian",
+    "title": {
+      "en": "Paper Guardian",
+      "es": "Guardián del papel"
+    },
+    "description": {
+      "en": "Identify five paper products this week.",
+      "es": "Identifica cinco productos de papel esta semana."
+    },
+    "category": "scan",
+    "target": 5,
+    "points": 40,
+    "frequency": "weekly",
+    "active": true,
+    "rule": {
+      "type": "count_activities",
+      "material": "PAPER"
+    }
+  },
+  {
+    "id": "weekly-clean-environment",
+    "title": {
+      "en": "Clean Environment",
+      "es": "Ambiente limpio"
+    },
+    "description": {
+      "en": "Complete five identification activities this week.",
+      "es": "Completa cinco identificaciones esta semana."
+    },
+    "category": "scan",
+    "target": 5,
+    "points": 30,
+    "frequency": "weekly",
+    "active": true,
+    "rule": {
+      "type": "count_activities"
+    }
+  },
+  {
+    "id": "weekly-organic",
+    "title": {
+      "en": "Organic Waste Week",
+      "es": "Semana de lo orgánico"
+    },
+    "description": {
+      "en": "Read both lessons on organic waste.",
+      "es": "Lee las dos lecciones sobre residuos orgánicos."
+    },
+    "category": "learn",
+    "target": 2,
+    "points": 30,
+    "frequency": "weekly",
+    "active": true,
+    "rule": {
+      "type": "read_lessons",
+      "material": "ORGANIC"
+    }
+  },
+  {
+    "id": "explorer",
+    "title": {
+      "en": "Recycling Explorer",
+      "es": "Explorador del reciclaje"
+    },
+    "description": {
+      "en": "Identify one object from each of the five categories.",
+      "es": "Identifica un objeto de cada una de las cinco categorías."
+    },
+    "category": "scan",
+    "target": 5,
+    "points": 100,
+    "frequency": "permanent",
+    "active": true,
+    "rule": {
+      "type": "distinct_materials"
+    }
+  },
+  {
+    "id": "scholar",
+    "title": {
+      "en": "Recycling Scholar",
+      "es": "Experto en reciclaje"
+    },
+    "description": {
+      "en": "Read every lesson in the guide.",
+      "es": "Lee todas las lecciones de la guía."
+    },
+    "category": "learn",
+    "target": 10,
+    "points": 80,
+    "frequency": "permanent",
+    "active": true,
+    "rule": {
+      "type": "read_lessons"
+    }
+  }
+]

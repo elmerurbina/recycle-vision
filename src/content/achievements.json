@@ -1,0 +1,114 @@
+[
+  {
+    "code": "first_step",
+    "icon": "leaf",
+    "metric": "activities",
+    "threshold": 1,
+    "title": {
+      "en": "First step",
+      "es": "Primer paso"
+    },
+    "description": {
+      "en": "Identify your first item.",
+      "es": "Identifica tu primer artículo."
+    }
+  },
+  {
+    "code": "sharp_eye",
+    "icon": "eye",
+    "metric": "activities",
+    "threshold": 25,
+    "title": {
+      "en": "Sharp eye",
+      "es": "Ojo experto"
+    },
+    "description": {
+      "en": "Identify 25 items.",
+      "es": "Identifica 25 artículos."
+    }
+  },
+  {
+    "code": "veteran",
+    "icon": "trophy",
+    "metric": "activities",
+    "threshold": 100,
+    "title": {
+      "en": "Waste detective",
+      "es": "Detective de residuos"
+    },
+    "description": {
+      "en": "Identify 100 items.",
+      "es": "Identifica 100 artículos."
+    }
+  },
+  {
+    "code": "five_materials",
+    "icon": "color-palette",
+    "metric": "materials",
+    "threshold": 5,
+    "title": {
+      "en": "Full set",
+      "es": "Colección completa"
+    },
+    "description": {
+      "en": "Identify all five categories.",
+      "es": "Identifica las cinco categorías."
+    }
+  },
+  {
+    "code": "teacher",
+    "icon": "create",
+    "metric": "corrections",
+    "threshold": 3,
+    "title": {
+      "en": "Second opinion",
+      "es": "Segunda opinión"
+    },
+    "description": {
+      "en": "Correct three classifications.",
+      "es": "Corrige tres clasificaciones."
+    }
+  },
+  {
+    "code": "challenger",
+    "icon": "flag",
+    "metric": "challenges",
+    "threshold": 5,
+    "title": {
+      "en": "Challenger",
+      "es": "Retador"
+    },
+    "description": {
+      "en": "Complete five challenges.",
+      "es": "Completa cinco retos."
+    }
+  },
+  {
+    "code": "reader",
+    "icon": "book",
+    "metric": "lessons",
+    "threshold": 5,
+    "title": {
+      "en": "Curious mind",
+      "es": "Mente curiosa"
+    },
+    "description": {
+      "en": "Read five lessons.",
+      "es": "Lee cinco lecciones."
+    }
+  },
+  {
+    "code": "points_250",
+    "icon": "star",
+    "metric": "points",
+    "threshold": 250,
+    "title": {
+      "en": "Rising star",
+      "es": "Estrella en ascenso"
+    },
+    "description": {
+      "en": "Earn 250 points.",
+      "es": "Gana 250 puntos."
+    }
+  }
+]
