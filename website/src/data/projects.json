@@ -1,0 +1,325 @@
+[
+  {
+    "id": "bottle_planter",
+    "minutes": 25,
+    "title": {
+      "en": "Self-watering planter",
+      "es": "Maceta con autorriego"
+    },
+    "summary": {
+      "en": "A string carries water from the base up to the roots, so your plant drinks by itself.",
+      "es": "Un cordel lleva el agua desde la base hasta las raíces, así tu planta bebe sola."
+    },
+    "from": "plastic_bottle",
+    "fromName": {
+      "en": "Plastic bottle",
+      "es": "Botella de plástico"
+    }
+  },
+  {
+    "id": "bag_dispenser",
+    "minutes": 15,
+    "title": {
+      "en": "Bag dispenser",
+      "es": "Dispensador de bolsas"
+    },
+    "summary": {
+      "en": "Keeps your shopping bags tidy and ready to be used again.",
+      "es": "Mantiene tus bolsas ordenadas y listas para usarlas otra vez."
+    },
+    "from": "plastic_bottle",
+    "fromName": {
+      "en": "Plastic bottle",
+      "es": "Botella de plástico"
+    }
+  },
+  {
+    "id": "drawer_organizer",
+    "minutes": 20,
+    "title": {
+      "en": "Drawer organizer",
+      "es": "Organizador de cajones"
+    },
+    "summary": {
+      "en": "Cut-down containers become compartments for clips, cutlery or chargers.",
+      "es": "Los envases recortados se vuelven divisiones para clips, cubiertos o cargadores."
+    },
+    "from": "plastic_container",
+    "fromName": {
+      "en": "Plastic container",
+      "es": "Envase de plástico"
+    }
+  },
+  {
+    "id": "bag_rope",
+    "minutes": 45,
+    "title": {
+      "en": "Braided rope",
+      "es": "Cuerda trenzada"
+    },
+    "summary": {
+      "en": "Water-resistant rope for tying plants and parcels.",
+      "es": "Cuerda resistente al agua para atar plantas y paquetes."
+    },
+    "from": "plastic_bag",
+    "fromName": {
+      "en": "Plastic bag or film",
+      "es": "Bolsa o película plástica"
+    }
+  },
+  {
+    "id": "newspaper_pots",
+    "minutes": 15,
+    "title": {
+      "en": "Seedling pots",
+      "es": "Macetas para semillas"
+    },
+    "summary": {
+      "en": "Little pots you can plant straight into the ground, where the paper breaks down.",
+      "es": "Macetitas que puedes plantar directamente en la tierra, donde el papel se deshace."
+    },
+    "from": "newspaper",
+    "fromName": {
+      "en": "Newspaper or magazine",
+      "es": "Periódico o revista"
+    }
+  },
+  {
+    "id": "handmade_paper",
+    "minutes": 60,
+    "title": {
+      "en": "Handmade paper",
+      "es": "Papel hecho a mano"
+    },
+    "summary": {
+      "en": "New sheets for cards, drawings and labels. Soak the paper the night before and allow a day for drying.",
+      "es": "Hojas nuevas para tarjetas, dibujos y etiquetas. Remoja el papel la noche anterior y deja un día para el secado."
+    },
+    "from": "paper_item",
+    "fromName": {
+      "en": "Paper item",
+      "es": "Artículo de papel"
+    }
+  },
+  {
+    "id": "phone_stand",
+    "minutes": 10,
+    "title": {
+      "en": "Phone stand",
+      "es": "Soporte para el teléfono"
+    },
+    "summary": {
+      "en": "One folded piece of cardboard holds your phone while you watch or cook.",
+      "es": "Un solo trozo de cartón doblado sostiene tu teléfono mientras miras algo o cocinas."
+    },
+    "from": "cardboard",
+    "fromName": {
+      "en": "Cardboard",
+      "es": "Cartón"
+    }
+  },
+  {
+    "id": "desk_organizer",
+    "minutes": 40,
+    "title": {
+      "en": "Desk organizer",
+      "es": "Organizador de escritorio"
+    },
+    "summary": {
+      "en": "Small boxes and tubes become compartments for pens, notes and cables.",
+      "es": "Cajas pequeñas y tubos se vuelven divisiones para lápices, notas y cables."
+    },
+    "from": "cardboard",
+    "fromName": {
+      "en": "Cardboard",
+      "es": "Cartón"
+    }
+  },
+  {
+    "id": "carton_feeder",
+    "minutes": 30,
+    "title": {
+      "en": "Bird feeder",
+      "es": "Comedero para aves"
+    },
+    "summary": {
+      "en": "The coated cardboard stands up to rain, so it works outdoors.",
+      "es": "El cartón recubierto resiste la lluvia, así que sirve al aire libre."
+    },
+    "from": "drink_carton",
+    "fromName": {
+      "en": "Drink carton",
+      "es": "Envase de cartón para bebidas"
+    }
+  },
+  {
+    "id": "jar_lantern",
+    "minutes": 30,
+    "title": {
+      "en": "Colored lantern",
+      "es": "Farol de colores"
+    },
+    "summary": {
+      "en": "Scraps of thin paper turn a jar into a soft lamp. Allow 2 hours for drying.",
+      "es": "Retazos de papel fino convierten un frasco en una lámpara suave. Deja 2 horas para el secado."
+    },
+    "from": "glass_jar",
+    "fromName": {
+      "en": "Glass jar",
+      "es": "Frasco de vidrio"
+    }
+  },
+  {
+    "id": "rope_vase",
+    "minutes": 35,
+    "title": {
+      "en": "Rope vase",
+      "es": "Florero con cordel"
+    },
+    "summary": {
+      "en": "Wrapped string gives a bottle or jar a handmade look.",
+      "es": "El cordel enrollado le da a una botella o frasco un aspecto artesanal."
+    },
+    "from": "glass_bottle",
+    "fromName": {
+      "en": "Glass bottle",
+      "es": "Botella de vidrio"
+    }
+  },
+  {
+    "id": "bottle_waterer",
+    "minutes": 10,
+    "title": {
+      "en": "Plant waterer",
+      "es": "Riego para plantas"
+    },
+    "summary": {
+      "en": "Waters a large pot little by little while you are away for a few days.",
+      "es": "Riega una maceta grande poco a poco mientras estás fuera unos días."
+    },
+    "from": "glass_bottle",
+    "fromName": {
+      "en": "Glass bottle",
+      "es": "Botella de vidrio"
+    }
+  },
+  {
+    "id": "can_pencil_holder",
+    "minutes": 25,
+    "title": {
+      "en": "Pencil holder",
+      "es": "Portalápices"
+    },
+    "summary": {
+      "en": "A food can covered with paper, ready for your desk.",
+      "es": "Una lata de alimentos forrada con papel, lista para tu escritorio."
+    },
+    "from": "metal_container",
+    "fromName": {
+      "en": "Metal container",
+      "es": "Envase metálico"
+    }
+  },
+  {
+    "id": "can_planter",
+    "minutes": 30,
+    "title": {
+      "en": "Can planter",
+      "es": "Maceta de lata"
+    },
+    "summary": {
+      "en": "A food can makes a bright home for a small plant in the window.",
+      "es": "Una lata de alimentos es un hogar alegre para una planta pequeña en la ventana."
+    },
+    "from": "metal_container",
+    "fromName": {
+      "en": "Metal container",
+      "es": "Envase metálico"
+    }
+  },
+  {
+    "id": "can_bowling",
+    "minutes": 30,
+    "title": {
+      "en": "Bowling game",
+      "es": "Juego de bolos"
+    },
+    "summary": {
+      "en": "Six cans and a sock ball: a game for the whole family, with no metal to cut.",
+      "es": "Seis latas y una pelota de medias: un juego para toda la familia, sin cortar metal."
+    },
+    "from": "aluminum_can",
+    "fromName": {
+      "en": "Aluminum can",
+      "es": "Lata de aluminio"
+    }
+  },
+  {
+    "id": "compost_bin",
+    "minutes": 40,
+    "title": {
+      "en": "Home compost",
+      "es": "Compost casero"
+    },
+    "summary": {
+      "en": "Turns peels and leaves into food for your plants in a few months.",
+      "es": "Convierte cáscaras y hojas en alimento para tus plantas en unos meses."
+    },
+    "from": "organic_item",
+    "fromName": {
+      "en": "Organic waste",
+      "es": "Residuo orgánico"
+    }
+  },
+  {
+    "id": "citrus_cleaner",
+    "minutes": 10,
+    "title": {
+      "en": "Citrus cleaner",
+      "es": "Limpiador cítrico"
+    },
+    "summary": {
+      "en": "Orange or lemon peel gives vinegar a fresh smell. It needs 2 weeks to rest.",
+      "es": "La cáscara de naranja o limón le da al vinagre un olor fresco. Debe reposar 2 semanas."
+    },
+    "from": "fruit_peel",
+    "fromName": {
+      "en": "Fruit or vegetable peel",
+      "es": "Cáscara de fruta o verdura"
+    }
+  },
+  {
+    "id": "regrow_onion",
+    "minutes": 5,
+    "title": {
+      "en": "Regrow green onions",
+      "es": "Cebollín que vuelve a crecer"
+    },
+    "summary": {
+      "en": "The root end you would throw away grows new leaves in about a week.",
+      "es": "La raíz que ibas a botar da hojas nuevas en cerca de una semana."
+    },
+    "from": "organic_item",
+    "fromName": {
+      "en": "Organic waste",
+      "es": "Residuo orgánico"
+    }
+  },
+  {
+    "id": "bokashi",
+    "minutes": 30,
+    "title": {
+      "en": "Bokashi bucket",
+      "es": "Balde de bokashi"
+    },
+    "summary": {
+      "en": "Ferments cooked food, which ordinary home compost cannot take, and then feeds the soil.",
+      "es": "Fermenta comida cocinada, que el compost casero común no admite, y luego nutre la tierra."
+    },
+    "from": "food_scraps",
+    "fromName": {
+      "en": "Cooked food scraps",
+      "es": "Restos de comida cocinada"
+    }
+  }
+]

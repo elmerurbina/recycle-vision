@@ -1,0 +1,66 @@
+---
+import '@fontsource-variable/figtree/index.css';
+import '../styles.css';
+import { COMPANY_URL, EMAIL } from '../config';
+import { paths, t, url, type Lang, type Page } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  page?: Page;
+  title: string;
+  description: string;
+}
+const { lang, page, title, description } = Astro.props;
+const s = t[lang];
+const other: Lang = lang === 'en' ? 'es' : 'en';
+const abs = (path: string) => new URL(url(path), Astro.site).href;
+const home = url(paths[lang].home);
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#12592B" />
+    <link rel="icon" href={url('/favicon.png')} type="image/png" />
+    {
+      page ? (
+        <>
+          <link rel="canonical" href={abs(paths[lang][page])} />
+          <link rel="alternate" hreflang="en" href={abs(paths.en[page])} />
+          <link rel="alternate" hreflang="es" href={abs(paths.es[page])} />
+          <link rel="alternate" hreflang="x-default" href={abs(paths.en[page])} />
+          <meta property="og:type" content="website" />
+          <meta property="og:title" content={title} />
+          <meta property="og:description" content={description} />
+          <meta property="og:url" content={abs(paths[lang][page])} />
+          <meta property="og:image" content={abs(`/og-${lang}.png`)} />
+          <meta name="twitter:card" content="summary_large_image" />
+        </>
+      ) : (
+        <meta name="robots" content="noindex" />
+      )
+    }
+  </head>
+  <body>
+    <a class="skip" href="#main">{s.skip}</a>
+    <header class="band top">
+      <a class="brand" href={home}><img src={url('/logo-white.svg')} alt="" width="40" height="40" />RecycleVision</a>
+      <nav>
+        <a class="wide" href={`${home}#how`}>{s.nav.how}</a>
+        <a class="wide" href={`${home}#projects`}>{s.nav.projects}</a>
+        <a class="wide" href={url(paths[lang].privacy)}>{s.nav.privacy}</a>
+        <a href={url(paths[other][page ?? 'home'])} lang={other} hreflang={other}>{s.other}</a>
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="band">
+      <p><strong>RecycleVision</strong><br />{s.languages}</p>
+      <p>{s.madeBy} <a href={COMPANY_URL}>CodeTree</a><br /><a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+      <p><a href={url(paths[lang].privacy)}>{s.nav.privacy}</a><br /><a href={url(paths[other][page ?? 'home'])} lang={other} hreflang={other}>{s.other}</a></p>
+    </footer>
+  </body>
+</html>

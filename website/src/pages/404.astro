@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { paths, t, url } from '../i18n';
+---
+
+<Base lang="en" title={`${t.en.notFound} | RecycleVision`} description={t.en.notFound}>
+  <article class="band policy">
+    <h1>{t.en.notFound}</h1>
+    <p><a href={url(paths.en.home)}>{t.en.goHome}</a></p>
+    <p lang="es">{t.es.notFound}. <a href={url(paths.es.home)}>{t.es.goHome}</a></p>
+  </article>
+</Base>

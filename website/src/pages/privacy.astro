@@ -1,0 +1,57 @@
+---
+import Policy from '../components/Policy.astro';
+import { COMPANY_URL, EMAIL } from '../config';
+---
+
+<Policy
+  lang="en"
+  title="Privacy policy"
+  updated="Last updated"
+  description="RecycleVision does not collect or share personal data. Photos are analyzed on your phone."
+>
+  <p class="summary">
+    RecycleVision does not collect, send or share your personal data. Your photos are analyzed on your phone, and your
+    history stays there.
+  </p>
+  <p>
+    This policy covers the RecycleVision app for Android (<code>com.codetreecompany.recyclevision</code>) and this
+    website. Both are made by <a href={COMPANY_URL}>CodeTree</a> (“we”).
+  </p>
+
+  <h2>What the app uses, and where it stays</h2>
+  <ul>
+    <li><strong>Camera and photos.</strong> Used only when you take or choose a photo to identify an item. The photo is analyzed on your phone and never uploaded. The app deletes its copy when you leave the result. Photos in your gallery are not changed.</li>
+    <li><strong>History and progress.</strong> The items you confirm, the challenges you complete, your points, achievements and lessons read are stored only on your phone.</li>
+    <li><strong>Settings.</strong> Your language, theme, recycling rules and reminders are stored only on your phone.</li>
+  </ul>
+  <p>We cannot see any of this information. The app has no accounts, ads or analytics, and no server of ours receives data from it.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Camera:</strong> to photograph the item. You can refuse and choose a photo or pick the item by hand.</li>
+    <li><strong>Notifications:</strong> for optional reminders, which your phone schedules itself. They are off until you turn them on.</li>
+    <li><strong>Network access:</strong> Android lists it because the tools the app is built with include it. RecycleVision does not use it to send your data, and all its features work without internet.</li>
+  </ul>
+
+  <h2>Sharing your data</h2>
+  <p>We do not sell or share data, because we do not have any. Data leaves the app only if you tap “Export my data”. That creates a file, and you choose where to save or send it.</p>
+
+  <h2>Keeping and deleting your data</h2>
+  <p>Your data stays on your phone until you delete it. In Settings you can delete your history or erase everything. Uninstalling the app also deletes it. The app does not take part in Android's cloud backup.</p>
+
+  <h2>Children</h2>
+  <p>The app does not collect personal data from anyone, including children. Some projects involve cutting or drilling, which an adult should do.</p>
+
+  <h2>Google Play</h2>
+  <p>If you install the app from Google Play, Google handles the download and may collect data such as crash reports, following <a href="https://policies.google.com/privacy">its own privacy policy</a>.</p>
+
+  <h2>This website</h2>
+  <p>This site has no cookies, analytics or forms. Like any website, the service that delivers it may keep technical records, such as your IP address, for security.</p>
+  <p>If you write to us, we use your email address only to reply.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we will publish the new version here with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+</Policy>

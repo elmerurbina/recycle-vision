@@ -1,0 +1,103 @@
+---
+import { Image } from 'astro:assets';
+import { PLAY_URL } from '../config';
+import projects from '../data/projects.json';
+import { paths, t, url, type Lang } from '../i18n';
+import Base from '../layouts/Base.astro';
+
+const { lang } = Astro.props as { lang: Lang };
+const s = t[lang];
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/screens/*.png', { eager: true });
+const screen = (n: number) => files[`../assets/screens/${lang}-${n}.png`].default;
+const art = (name: string) => url(`/art/${name}.svg`);
+const demo = ['bottle_planter', 'jar_lantern', 'can_pencil_holder', 'desk_organizer', 'newspaper_pots'].map(
+  (id) => projects.find((p) => p.id === id)!,
+);
+---
+
+<Base lang={lang} page="home" title={s.title} description={s.description}>
+  <section class="band hero">
+    <div class="pitch">
+      <h1>{s.h1}</h1>
+      <p class="lead">{s.lead}</p>
+      <p class="actions">
+        {PLAY_URL ? <a class="button" href={PLAY_URL}>{s.play}</a> : <strong class="soon">{s.soon}</strong>}
+        <a class="plain" href="#projects">{s.see}</a>
+      </p>
+    </div>
+    <div class="demo">
+      {
+        demo.map((p, i) => (
+          <input type="radio" name="item" id={`item-${i}`} checked={i === 0} aria-label={p.fromName[lang]} />
+        ))
+      }
+      <div class="pairs">
+        {
+          demo.map((p) => (
+            <div class="pair">
+              <figure class="before">
+                <img src={art(`from-${p.from}`)} alt="" width="320" height="200" />
+                <figcaption>{s.have}<strong>{p.fromName[lang]}</strong></figcaption>
+              </figure>
+              <figure class="after">
+                <img src={art(p.id)} alt="" width="320" height="200" />
+                <figcaption>{s.make}<strong>{p.title[lang]}</strong></figcaption>
+              </figure>
+            </div>
+          ))
+        }
+      </div>
+      <div class="chips" aria-hidden="true">
+        {demo.map((p, i) => <label for={`item-${i}`}>{p.fromName[lang]}</label>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="band how" id="how">
+    <h2>{s.howTitle}</h2>
+    <ol>
+      {
+        s.steps.map(([title, text, alt], i) => (
+          <li>
+            <div class="phone">
+              <Image src={screen(i + 2)} alt={alt} widths={[300, 600]} sizes="300px" width={600} />
+            </div>
+            <h3>{title}</h3>
+            <p>{text}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="band projects" id="projects">
+    <h2>{s.projectsTitle}</h2>
+    <p class="lead">{s.projectsLead}</p>
+    <ul>
+      {
+        projects.map((p) => (
+          <li>
+            <img src={art(p.id)} alt="" width="320" height="200" loading="lazy" />
+            <h3>{p.title[lang]}</h3>
+            <p>
+              {s.from}: {p.fromName[lang].toLowerCase()} · {p.minutes} {s.min}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="band honest">
+    <h2>{s.honestTitle}</h2>
+    <ul>{s.honest.map((x) => <li>{x}</li>)}</ul>
+  </section>
+
+  <section class="band private">
+    <h2>{s.privateTitle}</h2>
+    <dl>
+      {s.private.map(([title, text]) => <div><dt>{title}</dt><dd>{text}</dd></div>)}
+    </dl>
+    <a class="button" href={url(paths[lang].privacy)}>{s.readPolicy}</a>
+  </section>
+</Base>

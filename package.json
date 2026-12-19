@@ -69,7 +69,8 @@
     ],
     "modulePathIgnorePatterns": [
       "<rootDir>/android/",
-      "<rootDir>/ml/"
+      "<rootDir>/ml/",
+      "<rootDir>/website/"
     ]
   }
 }

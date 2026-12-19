@@ -52,6 +52,7 @@ The detector does not reach the SRS accuracy targets yet: see [model](docs/MODEL
 | `src/db` | Migrations, repositories | Data |
 | `src/content` | Guidance, projects, lessons, challenges, label mapping (JSON) and drawings | Data |
 | `ml` | Dataset preparation, training, evaluation, export | Development only |
+| `website` | Landing page and privacy policy (Astro), with its own packages. See [website](website/README.md) | Separate |
 
 More: [user guide](docs/USER_GUIDE.md) · [build and release](docs/BUILD.md) · [content](docs/CONTENT.md) · [database](docs/DATABASE.md) · [model](docs/MODEL.md)
 

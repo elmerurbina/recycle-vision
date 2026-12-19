@@ -1,0 +1,16 @@
+---
+import { POLICY_DATE } from '../config';
+import type { Lang } from '../i18n';
+import Base from '../layouts/Base.astro';
+
+const { lang, title, description, updated } = Astro.props as Record<'title' | 'description' | 'updated', string> & { lang: Lang };
+const date = new Date(POLICY_DATE).toLocaleDateString(lang, { dateStyle: 'long', timeZone: 'UTC' });
+---
+
+<Base lang={lang} page="privacy" title={`${title} | RecycleVision`} description={description}>
+  <article class="band policy">
+    <h1>{title}</h1>
+    <p class="date">{updated}: <time datetime={POLICY_DATE}>{date}</time></p>
+    <slot />
+  </article>
+</Base>

@@ -1,0 +1,57 @@
+---
+import Policy from '../../components/Policy.astro';
+import { COMPANY_URL, EMAIL } from '../../config';
+---
+
+<Policy
+  lang="es"
+  title="Política de privacidad"
+  updated="Última actualización"
+  description="RecycleVision no recopila ni comparte datos personales. Las fotos se analizan en tu teléfono."
+>
+  <p class="summary">
+    RecycleVision no recopila, envía ni comparte tus datos personales. Tus fotos se analizan en tu teléfono, y tu
+    historial se queda ahí.
+  </p>
+  <p>
+    Esta política cubre la app RecycleVision para Android (<code>com.codetreecompany.recyclevision</code>) y este sitio
+    web. Ambos son obra de <a href={COMPANY_URL}>CodeTree</a> (“nosotros”).
+  </p>
+
+  <h2>Qué usa la app y dónde se queda</h2>
+  <ul>
+    <li><strong>Cámara y fotos.</strong> Se usan solo cuando tomas o eliges una foto para identificar un artículo. La foto se analiza en tu teléfono y nunca se sube. La app borra su copia cuando sales del resultado. Las fotos de tu galería no cambian.</li>
+    <li><strong>Historial y progreso.</strong> Los artículos que confirmas, los retos que completas, tus puntos, logros y lecciones leídas se guardan solo en tu teléfono.</li>
+    <li><strong>Ajustes.</strong> Tu idioma, tema, reglas de reciclaje y recordatorios se guardan solo en tu teléfono.</li>
+  </ul>
+  <p>No podemos ver nada de esta información. La app no tiene cuentas, anuncios ni analítica, y ningún servidor nuestro recibe datos de ella.</p>
+
+  <h2>Permisos</h2>
+  <ul>
+    <li><strong>Cámara:</strong> para fotografiar el artículo. Puedes rechazarlo y elegir una foto o seleccionar el artículo a mano.</li>
+    <li><strong>Notificaciones:</strong> para recordatorios opcionales, que programa tu propio teléfono. Están desactivados hasta que los actives.</li>
+    <li><strong>Acceso a la red:</strong> Android lo muestra porque lo incluyen las herramientas con las que está hecha la app. RecycleVision no lo usa para enviar tus datos, y todas sus funciones trabajan sin internet.</li>
+  </ul>
+
+  <h2>Compartir tus datos</h2>
+  <p>No vendemos ni compartimos datos, porque no los tenemos. Los datos salen de la app solo si tocas “Exportar mis datos”. Eso crea un archivo, y tú eliges dónde guardarlo o a quién enviarlo.</p>
+
+  <h2>Conservar y borrar tus datos</h2>
+  <p>Tus datos permanecen en tu teléfono hasta que los borras. En Ajustes puedes borrar el historial o eliminar todo. Al desinstalar la app también se borran. La app no participa en la copia de seguridad en la nube de Android.</p>
+
+  <h2>Menores</h2>
+  <p>La app no recopila datos personales de nadie, tampoco de menores. Algunos proyectos requieren cortar o perforar, algo que debe hacer un adulto.</p>
+
+  <h2>Google Play</h2>
+  <p>Si instalas la app desde Google Play, Google gestiona la descarga y puede recopilar datos, como informes de fallos, según <a href="https://policies.google.com/privacy">su propia política de privacidad</a>.</p>
+
+  <h2>Este sitio web</h2>
+  <p>Este sitio no tiene cookies, analítica ni formularios. Como en cualquier sitio web, el servicio que lo entrega puede guardar registros técnicos, como tu dirección IP, por seguridad.</p>
+  <p>Si nos escribes, usamos tu correo solo para responderte.</p>
+
+  <h2>Cambios</h2>
+  <p>Si esta política cambia, publicaremos aquí la nueva versión con su fecha.</p>
+
+  <h2>Contacto</h2>
+  <p>Preguntas sobre privacidad: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+</Policy>
