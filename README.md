@@ -21,15 +21,15 @@ The first build compiles C++ and takes several minutes.
 | `npm test` | Tests only. They run the real SQL on Node's SQLite |
 | `maestro test .maestro` | End-to-end flow on a device ([Maestro](https://maestro.mobile.dev) required) |
 
-## Release build
+## Build and release
+
+With Expo, after `eas login` and `eas init`:
 
 ```powershell
-npx expo prebuild -p android
-cd android
-.\gradlew :app:assembleRelease
+eas build --platform android --profile preview
 ```
 
-The APK lands in `android/app/build/outputs/apk/release/`. It is signed with the debug key: create your own upload key before publishing to Google Play.
+This gives an APK to install on a phone. Setup, signing, Google Play and building on your own computer: [build and release](docs/BUILD.md).
 
 ## Tested so far
 
@@ -53,16 +53,11 @@ The detector does not reach the SRS accuracy targets yet: see [model](docs/MODEL
 | `src/content` | Guidance, projects, lessons, challenges, label mapping (JSON) and drawings | Data |
 | `ml` | Dataset preparation, training, evaluation, export | Development only |
 
-More: [database](docs/DATABASE.md) · [model](docs/MODEL.md)
+More: [user guide](docs/USER_GUIDE.md) · [build and release](docs/BUILD.md) · [content](docs/CONTENT.md) · [database](docs/DATABASE.md) · [model](docs/MODEL.md)
 
 ## Change the content
 
-Edit the JSON files in `src/content` and run `npm test`, which checks ids, translations and links between files. Nothing else is needed: the app reloads them at every start, independently of the AI model.
-
-- `projects.json` holds the things to build: objects they are made from, materials, safety notes and steps. Every step needs a drawing in `art.ts`, in the same order; the tests fail if one is missing. The drawings are SVG text built from shared shapes.
-- `details.json` holds the background of each object: what it is, what it is recycled into, and what programs usually accept.
-
-The projects and safety notes are general advice, written without trying out each build. Have them reviewed before publishing the app, above all those with cutting, glass, metal or fermentation.
+Edit the files in `src/content` and run `npm test`. [Content](docs/CONTENT.md) explains each file, lists the projects and shows how to add one with its drawings.
 
 To add a region, add it to `regions` in `guidance.json`, plus only those rules that differ from `general`. **Have local rules reviewed by someone who knows the local program.** The bundled rules are general advice and have not been reviewed by a specialist.
 

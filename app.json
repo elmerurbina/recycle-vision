@@ -1,14 +1,15 @@
 {
   "expo": {
     "name": "RecycleVision",
-    "slug": "recyclevision",
+    "slug": "recycle-vision",
     "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.recyclevision.app"
+      "bundleIdentifier": "com.recyclevision.app",
+      "infoPlist": {}
     },
     "android": {
       "package": "com.recyclevision.app",
@@ -24,7 +25,10 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
     },
     "plugins": [
       "expo-sqlite",
@@ -63,6 +67,12 @@
         }
       ],
       "./plugins/withShortObjectPaths"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5895408e-d5a1-470c-ba35-fd8943eca6a1"
+      }
+    },
+    "owner": "codetreecompany"
   }
 }
