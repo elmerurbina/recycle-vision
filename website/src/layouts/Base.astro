@@ -2,6 +2,7 @@
 import '@fontsource-variable/figtree/index.css';
 import '../styles.css';
 import { COMPANY_URL, EMAIL } from '../config';
+import { content } from '../content';
 import { paths, t, url, type Lang, type Page } from '../i18n';
 
 interface Props {
@@ -50,8 +51,10 @@ const home = url(paths[lang].home);
     <header class="band top">
       <a class="brand" href={home}><img src={url('/logo-white.svg')} alt="" width="40" height="40" />RecycleVision</a>
       <nav>
+        <a class="wide" href={`${home}#impact`}>{content[lang].impact.nav}</a>
         <a class="wide" href={`${home}#how`}>{s.nav.how}</a>
         <a class="wide" href={`${home}#projects`}>{s.nav.projects}</a>
+        <a class="wide" href={`${home}#faq`}>{content[lang].faq.nav}</a>
         <a class="wide" href={url(paths[lang].privacy)}>{s.nav.privacy}</a>
         <a href={url(paths[other][page ?? 'home'])} lang={other} hreflang={other}>{s.other}</a>
       </nav>

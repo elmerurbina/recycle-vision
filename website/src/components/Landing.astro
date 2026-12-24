@@ -1,12 +1,14 @@
 ---
 import { Image } from 'astro:assets';
-import { PLAY_URL } from '../config';
+import { EMAIL, PLAY_URL } from '../config';
+import { content, sources } from '../content';
 import projects from '../data/projects.json';
 import { paths, t, url, type Lang } from '../i18n';
 import Base from '../layouts/Base.astro';
 
 const { lang } = Astro.props as { lang: Lang };
 const s = t[lang];
+const c = content[lang];
 const files = import.meta.glob<{ default: ImageMetadata }>('../assets/screens/*.png', { eager: true });
 const screen = (n: number) => files[`../assets/screens/${lang}-${n}.png`].default;
 const art = (name: string) => url(`/art/${name}.svg`);
@@ -53,6 +55,30 @@ const demo = ['bottle_planter', 'jar_lantern', 'can_pencil_holder', 'desk_organi
     </div>
   </section>
 
+  <section class="band impact" id="impact">
+    <div>
+      <h2>{c.impact.title}</h2>
+      <p class="lead">{c.impact.lead}</p>
+    </div>
+    <div class="growth">
+      <p style="--w: 66.3%"><b>2022</b><span>{lang === 'en' ? '2.56' : '2560'} {c.impact.unit}</span></p>
+      <p style="--w: 100%"><b>2050</b><span>{lang === 'en' ? '3.86' : '3860'} {c.impact.unit}</span></p>
+      <small>{c.impact.source}: <a href={sources.bank.url}>{sources.bank.name}</a></small>
+    </div>
+    <ul>
+      {
+        c.impact.figures.map(([n, what, help, src]) => (
+          <li>
+            <h3><strong>{n}</strong> {what}</h3>
+            <p>{help}</p>
+            <small>{c.impact.source}: <a href={sources[src].url}>{sources[src].name}</a></small>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="goal">{c.impact.goal[0]}<a href={sources.sdg.url}>{c.impact.goal[1]}</a>{c.impact.goal[2]}</p>
+  </section>
+
   <section class="band how" id="how">
     <h2>{s.howTitle}</h2>
     <ol>
@@ -68,6 +94,30 @@ const demo = ['bottle_planter', 'jar_lantern', 'can_pencil_holder', 'desk_organi
         ))
       }
     </ol>
+  </section>
+
+  <section class="band useful">
+    <h2>{c.useful.title}</h2>
+    <dl>
+      {c.useful.items.map(([problem, answer]) => <div><dt>{problem}</dt><dd>{answer}</dd></div>)}
+    </dl>
+  </section>
+
+  <section class="band people">
+    <h2>{c.people.title}</h2>
+    <ul>
+      {
+        c.people.items.map(([img, who, text]) => (
+          <li>
+            <img src={art(img)} alt="" width="320" height="200" loading="lazy" />
+            <div>
+              <h3>{who}</h3>
+              <p>{text}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
   </section>
 
   <section class="band projects" id="projects">
@@ -88,6 +138,32 @@ const demo = ['bottle_planter', 'jar_lantern', 'can_pencil_holder', 'desk_organi
     </ul>
   </section>
 
+  <section class="band materials">
+    <h2>{c.materials.title}</h2>
+    <ul>
+      {
+        c.materials.items.map(([img, name, becomes, care]) => (
+          <li>
+            <img src={art(`from-${img}`)} alt="" width="320" height="200" loading="lazy" />
+            <h3>{name}</h3>
+            <p><b>{c.materials.becomes}</b> {becomes}</p>
+            <p><b>{c.materials.care}</b> {care}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="band habit">
+    <div>
+      <h2>{c.habit.title}</h2>
+      <p class="lead">{c.habit.lead}</p>
+    </div>
+    <ul>
+      {c.habit.items.map(([n, what, text]) => <li><strong>{n}</strong><div><h3>{what}</h3><p>{text}</p></div></li>)}
+    </ul>
+  </section>
+
   <section class="band honest">
     <h2>{s.honestTitle}</h2>
     <ul>{s.honest.map((x) => <li>{x}</li>)}</ul>
@@ -99,5 +175,24 @@ const demo = ['bottle_planter', 'jar_lantern', 'can_pencil_holder', 'desk_organi
       {s.private.map(([title, text]) => <div><dt>{title}</dt><dd>{text}</dd></div>)}
     </dl>
     <a class="button" href={url(paths[lang].privacy)}>{s.readPolicy}</a>
+  </section>
+
+  <section class="band faq" id="faq">
+    <h2>{c.faq.title}</h2>
+    <div>
+      {c.faq.items.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    </div>
+  </section>
+
+  <section class="band end">
+    <div>
+      <h2>{c.end.title}</h2>
+      <p class="lead">{c.end.text}</p>
+      <p class="actions">
+        {PLAY_URL ? <a class="button" href={PLAY_URL}>{s.play}</a> : <strong class="soon">{s.soon}</strong>}
+        <a class="plain" href={`mailto:${EMAIL}`}>{c.end.write}</a>
+      </p>
+    </div>
+    <img src={art('rope_vase')} alt="" width="320" height="200" loading="lazy" />
   </section>
 </Base>
