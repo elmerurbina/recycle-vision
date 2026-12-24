@@ -98,10 +98,10 @@ small { font-size: 14px; color: var(--soft); }
 .impact li small { margin-top: auto; }
 .goal { grid-column: 1 / -1; max-width: 76ch; font-size: 19px; }
 
-.useful { background: var(--sun); color: #15241a; }
+.useful { background: var(--tint); }
 .useful dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px clamp(32px, 6vw, 88px); margin: clamp(28px, 4vw, 48px) 0 0; }
-.useful dt { font-size: clamp(21px, 2.2vw, 27px); font-weight: 700; line-height: 1.2; margin-bottom: 8px; }
-.useful dd { margin: 0; max-width: 48ch; }
+.useful dt { font-size: clamp(21px, 2.2vw, 27px); font-weight: 700; line-height: 1.2; margin-bottom: 8px; color: var(--link); }
+.useful dd { margin: 0; color: var(--soft); max-width: 48ch; }
 
 .people ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px clamp(28px, 4vw, 56px); margin-top: clamp(28px, 4vw, 48px); }
 .people li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 22px; align-items: center; }
