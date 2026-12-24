@@ -9,6 +9,7 @@ export const sources = {
 
 export const content = {
   en: {
+    demo: { title: 'See it in one minute', lead: 'From an empty jar to a lantern: scan it, choose a project and build it step by step.', play: 'Watch the demo', english: '', note: 'The player comes from YouTube and loads when you press play.', more: 'Privacy' },
     impact: {
       nav: 'Impact',
       title: 'The world throws away more every year',
@@ -76,6 +77,7 @@ export const content = {
     end: { title: 'Look at what you were about to throw away', text: 'It may still have a use.', write: 'Do you work with a school or community? Write to us' },
   },
   es: {
+    demo: { title: 'Mírala en un minuto', lead: 'De un frasco vacío a un farol: escanéalo, elige un proyecto y constrúyelo paso a paso.', play: 'Ver la demo', english: 'El video está en inglés.', note: 'El reproductor es de YouTube y se carga cuando presionas el botón.', more: 'Privacidad' },
     impact: {
       nav: 'Impacto',
       title: 'El mundo tira más cada año',

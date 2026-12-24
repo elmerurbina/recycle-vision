@@ -8,6 +8,7 @@
 | `tablet-7-1.png` to `tablet-7-5.png` in `en/` and `es/` | 7-inch tablet screenshots, 1080 × 1920 |
 | `tablet-10-1.png` to `tablet-10-5.png` in `en/` and `es/` | 10-inch tablet screenshots, 1440 × 2560 |
 | `foldable-1.png` to `foldable-3.png` in `en/` and `es/` | Foldable screenshots (optional): 1:1, 4:3 and 10:16 |
+| `youtube-demo.mp4`, `youtube-thumbnail.png`, `youtube.md` in `en/` and `es/` | Demo video, thumbnail, and YouTube title and description. Play Console asks for the YouTube link |
 | `listing.md` in `en/` and `es/` | Name and descriptions |
 | `privacy-policy.md` | Draft. Fill in the contact and date, and publish it on a public web page |
 | `logo.svg`, `logo-white.svg` | Logo in vector format |

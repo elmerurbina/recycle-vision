@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import { EMAIL, PLAY_URL } from '../config';
 import { content, sources } from '../content';
+import Demo from './Demo.astro';
 import projects from '../data/projects.json';
 import { paths, t, url, type Lang } from '../i18n';
 import Base from '../layouts/Base.astro';
@@ -24,7 +25,10 @@ const demo = ['bottle_planter', 'jar_lantern', 'can_pencil_holder', 'desk_organi
       <p class="lead">{s.lead}</p>
       <p class="actions">
         {PLAY_URL ? <a class="button" href={PLAY_URL}>{s.play}</a> : <strong class="soon">{s.soon}</strong>}
-        <a class="plain" href="#projects">{s.see}</a>
+        <span class="links">
+          <a class="plain" href="#demo">{c.demo.play}</a>
+          <a class="plain" href="#projects">{s.see}</a>
+        </span>
       </p>
     </div>
     <div class="demo">
@@ -54,6 +58,8 @@ const demo = ['bottle_planter', 'jar_lantern', 'can_pencil_holder', 'desk_organi
       </div>
     </div>
   </section>
+
+  <Demo lang={lang} />
 
   <section class="band impact" id="impact">
     <div>

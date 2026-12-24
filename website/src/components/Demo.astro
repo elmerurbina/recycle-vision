@@ -1,0 +1,47 @@
+---
+import { Image } from 'astro:assets';
+import en from '../assets/demo-en.png';
+import es from '../assets/demo-es.png';
+import { VIDEO } from '../config';
+import { content } from '../content';
+import { paths, url, type Lang } from '../i18n';
+
+const { lang } = Astro.props as { lang: Lang };
+const d = content[lang].demo;
+const id = VIDEO[lang] || VIDEO.en;
+const poster = VIDEO[lang] && lang === 'es' ? es : en;
+---
+
+<section class="band video" id="demo">
+  <div>
+    <h2>{d.title}</h2>
+    <p class="lead">{d.lead}</p>
+    {lang !== 'en' && !VIDEO[lang] && <p>{d.english}</p>}
+  </div>
+  <div>
+    <div class="player">
+      <a href={`https://youtu.be/${id}`} data-video={id} data-title={d.title}>
+        <Image src={poster} alt="" widths={[480, 800, 1280]} sizes="(max-width: 860px) 100vw, 720px" />
+        <span><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor" /></svg>{d.play}</span>
+      </a>
+    </div>
+    <small>{d.note} <a href={url(paths[lang].privacy)}>{d.more}</a></small>
+  </div>
+</section>
+
+<script>
+  // YouTube is contacted only after pressing play. Without JavaScript, the link opens the video on YouTube.
+  document.querySelector<HTMLAnchorElement>('[data-video]')?.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const link = e.currentTarget as HTMLAnchorElement;
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.video}?autoplay=1&rel=0&hl=${document.documentElement.lang}`;
+    frame.title = link.dataset.title!;
+    frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allowFullscreen = true;
+    link.replaceWith(frame);
+    frame.focus();
+  });
+</script>

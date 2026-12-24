@@ -35,5 +35,6 @@ Before the first time, read the privacy policy and confirm the contact email in 
 ## Later
 
 - When the app is on Google Play, put its address in `PLAY_URL`, in `src/config.ts`. "Coming soon" becomes a button.
+- The demo video of each language is in `VIDEO`, in `src/config.ts`: put only the id from the YouTube link. Its thumbnail is `src/assets/demo-en.png` or `demo-es.png`.
 - If the app changes what it does with data, update both policies (`src/pages/privacy.astro` and `src/pages/es/privacidad.astro`) and `POLICY_DATE`.
 - The texts are in `src/i18n.ts` (interface and first sections) and `src/content.ts` (impact, uses, materials, questions). Figures need a source: check their links about once a year. The screenshots are in `src/assets/screens`.
