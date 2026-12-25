@@ -26,7 +26,7 @@ export const content = {
     useful: {
       title: 'What it solves at home',
       items: [
-        ['“I don’t know what this is made of”', 'Take a photo and get the material in moments. The app also tells you how sure it is.'],
+        ['“I don’t know what this is made of”', 'Take a photo to find out what the item is and what it is made of. The app also tells you how sure it is.'],
         ['“I’m not sure how to recycle it”', 'See whether to empty, rinse, flatten or separate it, so it doesn’t spoil the rest.'],
         ['“They don’t accept it here”', 'Give it a second use: there are projects for all five materials.'],
         ['“I start, but I don’t keep it up”', 'Daily and weekly challenges, points and achievements help you build the habit.'],
@@ -66,7 +66,7 @@ export const content = {
       nav: 'Questions',
       title: 'Common questions',
       items: [
-        ['Does it always get it right?', 'No. On our test photos, about 7 out of 10 answers were right, and it missed some items. That is why it shows how sure it is and lets you correct it or choose the item by hand.'],
+        ['Does it always get it right?', 'No. On our test photos, it named the exact item right about 3 out of 4 times. It does better with one clear item than with litter outdoors. That is why it shows how sure it is and lets you correct it or choose the item by hand.'],
         ['Does it know the rules of my city?', 'Not yet. It gives general advice that applies in most places. Your local program has the final say.'],
         ['Does it need internet?', 'Only to download it. After that, photos, guides and tutorials all work offline.'],
         ['What tools do I need for the projects?', 'Mostly scissors, glue, tape and string. Each project lists its materials before you start.'],
@@ -94,7 +94,7 @@ export const content = {
     useful: {
       title: 'Lo que resuelve en casa',
       items: [
-        ['«No sé de qué está hecho»', 'Toma una foto y conoce el material en un momento. La app también te dice qué tan segura está.'],
+        ['«No sé de qué está hecho»', 'Toma una foto y descubre qué artículo es y de qué está hecho. La app también te dice qué tan segura está.'],
         ['«No sé bien cómo reciclarlo»', 'Mira si hay que vaciarlo, enjuagarlo, aplanarlo o separarlo, para que no arruine el resto.'],
         ['«Aquí no lo aceptan»', 'Dale un segundo uso: hay proyectos para los cinco materiales.'],
         ['«Empiezo, pero no sigo»', 'Los retos diarios y semanales, los puntos y los logros te ayudan a crear el hábito.'],
@@ -134,7 +134,7 @@ export const content = {
       nav: 'Preguntas',
       title: 'Preguntas frecuentes',
       items: [
-        ['¿Siempre acierta?', 'No. En nuestras fotos de prueba, unas 7 de cada 10 respuestas fueron correctas, y algunos artículos no los detectó. Por eso muestra qué tan segura está y te deja corregirla o elegir el artículo a mano.'],
+        ['¿Siempre acierta?', 'No. En nuestras fotos de prueba acertó el artículo exacto unas 3 de cada 4 veces. Le va mejor con un solo artículo bien visible que con basura en la calle. Por eso muestra qué tan segura está y te deja corregirla o elegir el artículo a mano.'],
         ['¿Conoce las reglas de mi ciudad?', 'Todavía no. Da consejos generales que sirven en la mayoría de los lugares. Tu programa local tiene la última palabra.'],
         ['¿Necesita internet?', 'Solo para descargarla. Después, las fotos, las guías y los tutoriales funcionan sin conexión.'],
         ['¿Qué herramientas necesito para los proyectos?', 'Casi siempre tijeras, pegamento, cinta y cordel. Cada proyecto muestra sus materiales antes de empezar.'],

@@ -24,6 +24,30 @@
     }
   },
   {
+    "id": "plastic_cup",
+    "material": "PLASTIC",
+    "name": {
+      "en": "Plastic cup",
+      "es": "Vaso de plástico"
+    }
+  },
+  {
+    "id": "plastic_lid",
+    "material": "PLASTIC",
+    "name": {
+      "en": "Plastic lid or cap",
+      "es": "Tapa de plástico"
+    }
+  },
+  {
+    "id": "foam",
+    "material": "PLASTIC",
+    "name": {
+      "en": "Plastic foam",
+      "es": "Espuma de plástico"
+    }
+  },
+  {
     "id": "plastic_bag",
     "material": "PLASTIC",
     "name": {
@@ -61,6 +85,14 @@
     "name": {
       "en": "Drink carton",
       "es": "Envase de cartón para bebidas"
+    }
+  },
+  {
+    "id": "paper_cup",
+    "material": "PAPER",
+    "name": {
+      "en": "Paper cup",
+      "es": "Vaso de papel"
     }
   },
   {
@@ -109,6 +141,22 @@
     "name": {
       "en": "Metal container",
       "es": "Envase metálico"
+    }
+  },
+  {
+    "id": "metal_lid",
+    "material": "METAL",
+    "name": {
+      "en": "Metal lid or cap",
+      "es": "Tapa de metal"
+    }
+  },
+  {
+    "id": "aerosol",
+    "material": "METAL",
+    "name": {
+      "en": "Spray can",
+      "es": "Aerosol"
     }
   },
   {

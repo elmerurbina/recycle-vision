@@ -1,0 +1,57 @@
+[
+  {
+    "id": "battery",
+    "name": {
+      "en": "Battery",
+      "es": "Pila o batería"
+    },
+    "advice": {
+      "en": [
+        "Do not put it in any household bin. Take it to a battery collection point, often found in supermarkets and electronics shops.",
+        "Cover the ends with tape, because loose batteries can touch and start a fire.",
+        "If it is swollen, hot or leaking, do not press or charge it. Keep it away from anything that burns and ask your local waste service."
+      ],
+      "es": [
+        "No la deposites en ningún contenedor de casa. Llévala a un punto de recolección de pilas, que suele haber en supermercados y tiendas de electrónica.",
+        "Cubre los extremos con cinta, porque las pilas sueltas pueden tocarse y causar un incendio.",
+        "Si está hinchada, caliente o con fugas, no la presiones ni la cargues. Aléjala de todo lo que pueda arder y consulta a tu servicio de residuos."
+      ]
+    }
+  },
+  {
+    "id": "blister_pack",
+    "name": {
+      "en": "Blister pack",
+      "es": "Blíster"
+    },
+    "advice": {
+      "en": [
+        "Plastic and foil are stuck together, so home recycling normally does not accept it. Put the empty pack in general waste, unless a pharmacy near you collects them.",
+        "If pills are left, take them to a pharmacy that accepts old medicine. Do not flush them down the toilet."
+      ],
+      "es": [
+        "El plástico y el aluminio van pegados, así que el reciclaje de casa normalmente no lo acepta. Deposita el blíster vacío en la basura general, salvo que una farmacia cercana los recoja.",
+        "Si quedan pastillas, llévalas a una farmacia que acepte medicinas vencidas. No las tires por el inodoro."
+      ]
+    }
+  },
+  {
+    "id": "textile",
+    "name": {
+      "en": "Clothes or fabric",
+      "es": "Ropa o tela"
+    },
+    "advice": {
+      "en": [
+        "Donate it if someone can still wear it.",
+        "Cut worn-out cotton into cleaning cloths, or take it to a textile collection point.",
+        "Keep it out of the recycling bin: fabric wraps around the sorting machines."
+      ],
+      "es": [
+        "Dónala si alguien todavía puede usarla.",
+        "Corta el algodón gastado en trapos de limpieza o llévalo a un punto de recolección de textiles.",
+        "No la pongas en el contenedor de reciclaje: la tela se enreda en las máquinas de clasificación."
+      ]
+    }
+  }
+]

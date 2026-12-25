@@ -3,7 +3,7 @@ import { randomUUID } from 'expo-crypto';
 import { useCallback, useEffect, useState } from 'react';
 import { Text, View } from 'react-native';
 
-import { findObject, genericObject, LESSONS, OBJECTS } from '../content';
+import { findObject, findSpecialItem, genericObject, LESSONS, OBJECTS } from '../content';
 import { guidanceRepo } from '../db/repositories';
 import type { Detection, Material } from '../domain/types';
 import type { ItemPhoto, RootParams } from '../navigation/types';
@@ -44,7 +44,8 @@ export function ResultScreen() {
 
   useEffect(() => () => void (uri && discardPhoto(uri)), [uri]);
 
-  const nameOf = (d: Detection) => findObject(d.objectClass)?.name[language] ?? t('unknownItem');
+  const nameOf = (d: Detection) =>
+    (findObject(d.objectClass) ?? findSpecialItem(d.objectClass))?.name[language] ?? t('unknownItem');
   const again = (
     <Button
       kind="secondary"
@@ -115,10 +116,11 @@ function Answer(props: { detection?: Detection; photo?: ItemPhoto; saved: boolea
   const region = useApp((s) => s.preferences.region);
 
   // A result below the threshold is never offered as an answer: the user has to choose.
+  const special = detection && detection.level !== 'low' ? findSpecialItem(detection.objectClass) : undefined;
   const trusted = detection?.material && detection.level !== 'low' ? detection : undefined;
   const [material, setMaterial] = useState<Material | null>(trusted?.material ?? null);
   const [objectClass, setObjectClass] = useState<string | null>(trusted?.objectClass ?? null);
-  const [correcting, setCorrecting] = useState(!trusted);
+  const [correcting, setCorrecting] = useState(!trusted && !special);
   const [saving, setSaving] = useState(false);
 
   const guidance = useQuery(
@@ -168,6 +170,14 @@ function Answer(props: { detection?: Detection; photo?: ItemPhoto; saved: boolea
                 </View>
               </View>
             )}
+            {special && (
+              <View className="gap-2" testID="special">
+                <Heading>{special.name[language]}</Heading>
+                {special.advice[language].map((line) => (
+                  <Body key={line}>{line}</Body>
+                ))}
+              </View>
+            )}
             {detection.mapping !== 'identified' ? (
               <Notice icon="help-circle">
                 {t(detection.mapping === 'unsupported' ? 'unsupportedItem' : 'unknownItem')}
@@ -213,13 +223,16 @@ function Answer(props: { detection?: Detection; photo?: ItemPhoto; saved: boolea
           </Text>
         ) : (
           <>
-            <Button
-              icon="checkmark"
-              label={t('confirm')}
-              disabled={!material || saving}
-              onPress={() => void save()}
-              testID="confirm"
-            />
+            {/* Nothing to record for a battery, unless the user says it is something else. */}
+            {!(special && !correcting) && (
+              <Button
+                icon="checkmark"
+                label={t('confirm')}
+                disabled={!material || saving}
+                onPress={() => void save()}
+                testID="confirm"
+              />
+            )}
             {!correcting && (
               <Button
                 kind="secondary"

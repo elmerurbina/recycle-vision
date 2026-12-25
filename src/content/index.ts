@@ -7,11 +7,18 @@ import educationJson from './education.json';
 import guidanceJson from './guidance.json';
 import objectsJson from './objects.json';
 import projectsJson from './projects.json';
+import specialItemsJson from './specialItems.json';
 
 export interface WasteObject {
   id: string;
   material: Material;
   name: Localized;
+}
+/** Something the model recognizes that belongs in none of the five categories, such as a battery. */
+export interface SpecialItem {
+  id: string;
+  name: Localized;
+  advice: Localized<string[]>;
 }
 export interface Lesson {
   id: string;
@@ -61,6 +68,7 @@ export type ClassMap = Record<string, { objectClass: string; material: Material 
 
 // JSON imports widen literals to string; __tests__/content.test.ts checks the real values.
 export const OBJECTS = objectsJson as WasteObject[];
+export const SPECIAL_ITEMS = specialItemsJson as SpecialItem[];
 export const CLASS_MAP = classMapJson as ClassMap;
 export const LESSONS = educationJson as Lesson[];
 export const CHALLENGES = challengesJson as Challenge[];
@@ -73,6 +81,7 @@ export const MATERIAL_DETAILS = detailsJson.materials as Record<Material, Materi
 export const DEFAULT_REGION = 'general';
 
 export const findObject = (id: string) => OBJECTS.find((o) => o.id === id);
+export const findSpecialItem = (id: string) => SPECIAL_ITEMS.find((i) => i.id === id);
 /** The catch-all object of a material, used when only the material is known. */
 export const genericObject = (material: Material) => OBJECTS.find((o) => o.material === material)!.id;
 
@@ -81,7 +90,8 @@ export const projectsOfMaterial = (material: Material) =>
 /** Ideas for one object: those made for it first, then others of the same material. */
 export function projectsFor(objectId: string): { exact: Project[]; related: Project[] } {
   const material = findObject(objectId)?.material;
-  if (!material) return { exact: [], related: [] };
+  // A spray can may explode when cut, so nothing is offered next to it, not even ideas for other cans.
+  if (!material || objectId === 'aerosol') return { exact: [], related: [] };
   const all = projectsOfMaterial(material);
   // "Plastic item" may be any of them, so everything fits until the user says what it is.
   if (objectId === genericObject(material)) return { exact: all, related: [] };

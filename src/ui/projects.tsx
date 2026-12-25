@@ -155,6 +155,7 @@ export function ProjectStrip({ title, projects }: { title: string; projects: Pro
 export function ProjectIdeas({ objectId, photo }: { objectId: string; photo?: ItemPhoto }) {
   const t = useT();
   const { exact, related } = projectsFor(objectId);
+  if (exact.length + related.length === 0) return null;
   return (
     <View className="gap-2">
       <Heading>{t('ideas')}</Heading>

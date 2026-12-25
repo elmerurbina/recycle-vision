@@ -71,4 +71,15 @@ To add a region, add it to `regions` in `guidance.json`, plus only those rules t
 
 ## Licences
 
-The detector is based on Ultralytics YOLO11, which is **AGPL-3.0**. Distributing the app with it means publishing the app's source under compatible terms, or buying an Ultralytics Enterprise licence. Training data: "Garbage Classification 3" by Material Identification on Roboflow (CC BY 4.0, credited in Settings) and Bower's "bower-waste-annotations" (MIT).
+The app's code is under the [GNU AGPL-3.0](LICENSE), because the detector is based on Ultralytics YOLO11, which has that licence. Whoever distributes a modified version must publish its source under the same terms.
+
+The photos the model learned from are not in this repository. Their licences ask for credit, which the app gives in Settings:
+
+| Photos | Licence |
+|---|---|
+| [TACO](http://tacodataset.org) (litter outdoors) | CC BY 4.0 |
+| BD-DecomWaste (litter on the ground) | CC BY 4.0 |
+| RealWaste (dirty items from a landfill) | CC BY 4.0 |
+| [Open Images V7](https://storage.googleapis.com/openimages/web/index.html) (a selection) | labels CC BY 4.0, photos CC BY 2.0 |
+| "Garbage Classification 3" by Material Identification, Roboflow | CC BY 4.0 |
+| "bower-waste-annotations" by Bower | MIT |

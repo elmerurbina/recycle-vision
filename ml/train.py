@@ -1,4 +1,4 @@
-"""Fine-tune YOLO11 on the merged waste dataset.
+"""Fine-tune YOLO11 on the merged waste items dataset.
 
     ml/.venv/Scripts/python ml/train.py [--model yolo11s --name waste-s --batch 16] [--resume]
 """
@@ -20,6 +20,7 @@ def main():
     p.add_argument("--workers", type=int, default=1, help="validation starts twice as many more; each needs 1.5 GB on Windows")
     p.add_argument("--fraction", type=float, default=1.0, help="share of the training set, for quick trials")
     p.add_argument("--name", default="waste")
+    p.add_argument("--data", default="items", help="folder in ml/data: items or teacher")
     p.add_argument("--resume", action="store_true")
     a = p.parse_args()
 
@@ -28,7 +29,7 @@ def main():
         YOLO(last).train(resume=True)
         return
     YOLO(HERE / "weights" / f"{a.model}.pt").train(
-        data=str(HERE / "data" / "yolo" / "data.yaml"),
+        data=str(HERE / "data" / a.data / "data.yaml"),
         epochs=a.epochs,
         imgsz=a.size,
         batch=a.batch,

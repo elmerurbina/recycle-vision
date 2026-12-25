@@ -194,22 +194,33 @@ const openBucket = (inside: string) => path('M-42 -84L42 -84L34 0L-34 0Z', '#D6E
 const peelsIn = at(-12, -8, orange) + at(12, -16, orange, 1, 160) + at(-8, -34, orange, 1, 190) + at(12, -42, orange) + at(-6, -56, orange);
 const spray = rect(-20, -62, 40, 62, '#FBE3A8', 8) + path('M-8 -62L8 -62L8 -74L-8 -74Z', '#FFFFFF') + path('M-18 -90L12 -90L12 -74L-8 -74L-12 -80L-18 -80Z', '#3F9E5F') + path('M4 -74Q14 -68 10 -58', 'none', 'stroke-width="4"');
 
+const cup = (color: string, band = '') => path('M-24 -72L24 -72L17 0L-17 0Z', color) + band + oval(0, -72, 24, 5, '#FFFFFF');
+const looseCap = (color: string) => path('M-26 -16L26 -16L26 0Q0 8 -26 0Z', color) + oval(0, -16, 26, 8, color) + many(6, (i) => line(-20 + i * 8, -6, -20 + i * 8, 2));
+const foamTray = path('M-50 -26L50 -26L38 0L-38 0Z', '#FFFFFF') + oval(0, -26, 50, 10, '#EDF1F3') + many(5, (i) => circle(-26 + i * 13, -10 + (i % 2) * 4, 2, '#D5DCE0', BARE));
+const sprayCan = rect(-18, -84, 36, 84, '#5BA8A0', 4) + path('M-18 -84Q-16 -96 -8 -96L8 -96Q16 -96 18 -84Z', '#CBD2D7') + rect(-7, -108, 14, 12, '#FFFFFF', 2) + rect(-18, -58, 36, 28, '#FFFFFF');
+
 // ------------------------------------------------------------------ one drawing per waste object
 export const OBJECT_ART: Record<string, string> = {
   plastic_item: scene(at(95, 172, bottle + label, 0.85) + at(160, 174, tub()) + at(240, 174, bag, 0.9)),
   plastic_bottle: scene(at(160, 176, bottle + label, 1.1)),
   plastic_container: scene(at(120, 174, tub(), 1.3) + at(218, 174, tub('#FBE3DF'), 1)),
   plastic_bag: scene(at(160, 176, bag, 1.45)),
+  plastic_cup: scene(at(122, 174, cup('#DDF1F8'), 1.5) + at(208, 174, cup('#E2725B'), 1.3)),
+  plastic_lid: scene(at(116, 164, looseCap('#4A90D9'), 1.6) + at(210, 170, looseCap('#E2725B'), 1.3)),
+  foam: scene(at(160, 168, foamTray, 1.7)),
   paper_item: scene(at(120, 172, sheet, 1.4, -6) + at(206, 174, sheet, 1.3, 8)),
   newspaper: scene(at(160, 168, newspaper, 1.7)),
   cardboard: scene(at(160, 160, box, 1.7)),
   drink_carton: scene(at(160, 176, carton, 1.25)),
+  paper_cup: scene(at(160, 176, cup('#F7F3EA', path('M-21.5 -50L21.5 -50L19 -24L-19 -24Z', '#B98A5A')), 1.7)),
   glass_item: scene(at(118, 176, wine(), 1) + at(206, 176, jar, 1)),
   glass_bottle: scene(at(160, 178, wine(), 1.1)),
   glass_jar: scene(at(160, 176, jar, 1.35)),
   metal_item: scene(at(110, 172, soda(), 1.3) + at(210, 172, tin(), 1.3)),
   aluminum_can: scene(at(160, 176, soda(), 1.8)),
   metal_container: scene(at(160, 168, tin(), 1.6)),
+  metal_lid: scene(at(116, 162, looseCap('#D9A13B'), 1.6) + at(212, 170, looseCap('#CBD2D7'), 1.2)),
+  aerosol: scene(at(160, 176, sprayCan, 1.3)),
   organic_item: scene(at(84, 164, banana, 2.6) + at(166, 172, apple, 3) + at(246, 172, orange, 2.5)),
   fruit_peel: scene(at(104, 168, orange, 3.2) + at(222, 164, banana, 3.2)),
   food_scraps: scene(at(160, 174, bowl + at(-14, -26, banana) + at(8, -26, apple, 0.8) + at(20, -28, orange, 0.8), 2)),

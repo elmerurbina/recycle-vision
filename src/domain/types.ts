@@ -20,6 +20,8 @@ export interface RawDetection {
   classIndex: number;
   confidence: number;
   box: Box;
+  /** Score of every class, in the model's order. */
+  scores?: number[];
 }
 
 /**

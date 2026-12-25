@@ -1,0 +1,834 @@
+{
+  "model": "yolo11n",
+  "trainedOn": [
+    "TACO (CC BY 4.0)",
+    "BD-DecomWaste (CC BY 4.0)",
+    "RealWaste (CC BY 4.0)",
+    "Open Images V7 (annotations CC BY 4.0)",
+    "keremberke/garbage-object-detection (CC BY 4.0)",
+    "BowerApp/bower-waste-annotations (MIT)"
+  ],
+  "inputSize": 512,
+  "sizeMB": 10.63,
+  "onnxMaxDifference": 1.6093254089355469e-06,
+  "validation": {
+    "precision": 0.6772,
+    "recall": 0.6014,
+    "mAP50": 0.6541,
+    "mAP50_95": 0.463,
+    "perClass": {
+      "plastic_bottle": {
+        "precision": 0.871,
+        "recall": 0.689,
+        "mAP50": 0.797
+      },
+      "plastic_container": {
+        "precision": 0.566,
+        "recall": 0.622,
+        "mAP50": 0.584
+      },
+      "plastic_bag": {
+        "precision": 0.546,
+        "recall": 0.474,
+        "mAP50": 0.458
+      },
+      "plastic_cup": {
+        "precision": 0.627,
+        "recall": 0.655,
+        "mAP50": 0.645
+      },
+      "plastic_lid": {
+        "precision": 0.72,
+        "recall": 0.673,
+        "mAP50": 0.685
+      },
+      "foam": {
+        "precision": 0.789,
+        "recall": 0.486,
+        "mAP50": 0.682
+      },
+      "plastic_item": {
+        "precision": 0.339,
+        "recall": 0.06,
+        "mAP50": 0.075
+      },
+      "cardboard": {
+        "precision": 0.775,
+        "recall": 0.595,
+        "mAP50": 0.692
+      },
+      "drink_carton": {
+        "precision": 0.83,
+        "recall": 0.316,
+        "mAP50": 0.57
+      },
+      "paper_cup": {
+        "precision": 0.415,
+        "recall": 0.556,
+        "mAP50": 0.461
+      },
+      "newspaper": {
+        "precision": 0.563,
+        "recall": 0.375,
+        "mAP50": 0.48
+      },
+      "paper_item": {
+        "precision": 0.789,
+        "recall": 0.618,
+        "mAP50": 0.723
+      },
+      "glass_bottle": {
+        "precision": 0.848,
+        "recall": 0.944,
+        "mAP50": 0.956
+      },
+      "glass_jar": {
+        "precision": 0.685,
+        "recall": 0.824,
+        "mAP50": 0.822
+      },
+      "glass_item": {
+        "precision": 0.815,
+        "recall": 0.494,
+        "mAP50": 0.584
+      },
+      "aluminum_can": {
+        "precision": 0.738,
+        "recall": 0.747,
+        "mAP50": 0.806
+      },
+      "metal_container": {
+        "precision": 0.662,
+        "recall": 0.781,
+        "mAP50": 0.805
+      },
+      "metal_lid": {
+        "precision": 0.432,
+        "recall": 0.344,
+        "mAP50": 0.41
+      },
+      "aerosol": {
+        "precision": 0.59,
+        "recall": 0.8,
+        "mAP50": 0.731
+      },
+      "metal_item": {
+        "precision": 0.722,
+        "recall": 0.483,
+        "mAP50": 0.523
+      },
+      "organic_item": {
+        "precision": 0.811,
+        "recall": 0.599,
+        "mAP50": 0.726
+      },
+      "battery": {
+        "precision": 0.79,
+        "recall": 0.787,
+        "mAP50": 0.872
+      },
+      "blister_pack": {
+        "precision": 0.773,
+        "recall": 0.581,
+        "mAP50": 0.729
+      },
+      "textile": {
+        "precision": 0.558,
+        "recall": 0.933,
+        "mAP50": 0.883
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "precision": 0.7138,
+      "recall": 0.6131,
+      "mAP50": 0.6611,
+      "mAP50_95": 0.4766,
+      "perClass": {
+        "plastic_bottle": {
+          "precision": 0.831,
+          "recall": 0.679,
+          "mAP50": 0.797
+        },
+        "plastic_container": {
+          "precision": 0.82,
+          "recall": 0.743,
+          "mAP50": 0.796
+        },
+        "plastic_bag": {
+          "precision": 0.714,
+          "recall": 0.392,
+          "mAP50": 0.458
+        },
+        "plastic_cup": {
+          "precision": 0.483,
+          "recall": 0.524,
+          "mAP50": 0.432
+        },
+        "plastic_lid": {
+          "precision": 0.707,
+          "recall": 0.545,
+          "mAP50": 0.613
+        },
+        "foam": {
+          "precision": 0.725,
+          "recall": 0.248,
+          "mAP50": 0.282
+        },
+        "plastic_item": {
+          "precision": 0.313,
+          "recall": 0.061,
+          "mAP50": 0.103
+        },
+        "cardboard": {
+          "precision": 0.795,
+          "recall": 0.687,
+          "mAP50": 0.767
+        },
+        "drink_carton": {
+          "precision": 0.735,
+          "recall": 0.577,
+          "mAP50": 0.681
+        },
+        "paper_cup": {
+          "precision": 0.144,
+          "recall": 0.4,
+          "mAP50": 0.165
+        },
+        "newspaper": {
+          "precision": 0.703,
+          "recall": 0.405,
+          "mAP50": 0.55
+        },
+        "paper_item": {
+          "precision": 0.824,
+          "recall": 0.59,
+          "mAP50": 0.73
+        },
+        "glass_bottle": {
+          "precision": 0.858,
+          "recall": 0.815,
+          "mAP50": 0.879
+        },
+        "glass_jar": {
+          "precision": 0.787,
+          "recall": 0.767,
+          "mAP50": 0.814
+        },
+        "glass_item": {
+          "precision": 0.787,
+          "recall": 0.518,
+          "mAP50": 0.708
+        },
+        "aluminum_can": {
+          "precision": 0.851,
+          "recall": 0.815,
+          "mAP50": 0.881
+        },
+        "metal_container": {
+          "precision": 0.67,
+          "recall": 0.904,
+          "mAP50": 0.891
+        },
+        "metal_lid": {
+          "precision": 0.524,
+          "recall": 0.489,
+          "mAP50": 0.434
+        },
+        "aerosol": {
+          "precision": 0.734,
+          "recall": 0.765,
+          "mAP50": 0.775
+        },
+        "metal_item": {
+          "precision": 0.709,
+          "recall": 0.646,
+          "mAP50": 0.717
+        },
+        "organic_item": {
+          "precision": 0.847,
+          "recall": 0.716,
+          "mAP50": 0.805
+        },
+        "battery": {
+          "precision": 0.839,
+          "recall": 0.935,
+          "mAP50": 0.949
+        },
+        "blister_pack": {
+          "precision": 0.93,
+          "recall": 0.689,
+          "mAP50": 0.833
+        },
+        "textile": {
+          "precision": 0.802,
+          "recall": 0.806,
+          "mAP50": 0.805
+        }
+      }
+    },
+    "taco": {
+      "precision": 0.3572,
+      "recall": 0.2106,
+      "mAP50": 0.1721,
+      "mAP50_95": 0.1274,
+      "perClass": {
+        "plastic_bottle": {
+          "precision": 0.34,
+          "recall": 0.483,
+          "mAP50": 0.304
+        },
+        "plastic_container": {
+          "precision": 0.299,
+          "recall": 0.125,
+          "mAP50": 0.148
+        },
+        "plastic_bag": {
+          "precision": 0.334,
+          "recall": 0.242,
+          "mAP50": 0.25
+        },
+        "plastic_cup": {
+          "precision": 0.347,
+          "recall": 0.417,
+          "mAP50": 0.474
+        },
+        "plastic_lid": {
+          "precision": 0.328,
+          "recall": 0.16,
+          "mAP50": 0.178
+        },
+        "foam": {
+          "precision": 0.193,
+          "recall": 0.12,
+          "mAP50": 0.099
+        },
+        "plastic_item": {
+          "precision": 0.221,
+          "recall": 0.146,
+          "mAP50": 0.116
+        },
+        "cardboard": {
+          "precision": 0.463,
+          "recall": 0.281,
+          "mAP50": 0.25
+        },
+        "drink_carton": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "mAP50": 0.071
+        },
+        "paper_cup": {
+          "precision": 0.12,
+          "recall": 0.685,
+          "mAP50": 0.211
+        },
+        "newspaper": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "mAP50": 0.0
+        },
+        "paper_item": {
+          "precision": 0.216,
+          "recall": 0.154,
+          "mAP50": 0.111
+        },
+        "glass_bottle": {
+          "precision": 0.579,
+          "recall": 0.147,
+          "mAP50": 0.284
+        },
+        "glass_item": {
+          "precision": 1.0,
+          "recall": 0.0,
+          "mAP50": 0.0
+        },
+        "aluminum_can": {
+          "precision": 0.698,
+          "recall": 0.463,
+          "mAP50": 0.608
+        },
+        "metal_lid": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "mAP50": 0.004
+        },
+        "aerosol": {
+          "precision": 0.363,
+          "recall": 1.0,
+          "mAP50": 0.5
+        },
+        "metal_item": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "mAP50": 0.005
+        },
+        "battery": {
+          "precision": 1.0,
+          "recall": 0.0,
+          "mAP50": 0.0
+        },
+        "blister_pack": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "mAP50": 0.0
+        },
+        "textile": {
+          "precision": 1.0,
+          "recall": 0.0,
+          "mAP50": 0.0
+        }
+      }
+    },
+    "bd": {
+      "precision": 0.7056,
+      "recall": 0.7848,
+      "mAP50": 0.793,
+      "mAP50_95": 0.617,
+      "perClass": {
+        "plastic_bottle": {
+          "precision": 0.975,
+          "recall": 0.768,
+          "mAP50": 0.948
+        },
+        "plastic_bag": {
+          "precision": 0.401,
+          "recall": 0.833,
+          "mAP50": 0.676
+        },
+        "plastic_cup": {
+          "precision": 0.422,
+          "recall": 0.667,
+          "mAP50": 0.462
+        },
+        "plastic_lid": {
+          "precision": 0.354,
+          "recall": 0.714,
+          "mAP50": 0.648
+        },
+        "foam": {
+          "precision": 0.768,
+          "recall": 0.948,
+          "mAP50": 0.913
+        },
+        "drink_carton": {
+          "precision": 0.9,
+          "recall": 0.695,
+          "mAP50": 0.86
+        },
+        "aluminum_can": {
+          "precision": 0.868,
+          "recall": 0.964,
+          "mAP50": 0.964
+        },
+        "blister_pack": {
+          "precision": 0.957,
+          "recall": 0.69,
+          "mAP50": 0.873
+        }
+      }
+    },
+    "bower": {
+      "precision": 0.5721,
+      "recall": 0.569,
+      "mAP50": 0.5835,
+      "mAP50_95": 0.4467,
+      "perClass": {
+        "plastic_bottle": {
+          "precision": 0.766,
+          "recall": 0.654,
+          "mAP50": 0.752
+        },
+        "plastic_container": {
+          "precision": 0.594,
+          "recall": 0.55,
+          "mAP50": 0.599
+        },
+        "plastic_bag": {
+          "precision": 0.85,
+          "recall": 0.669,
+          "mAP50": 0.787
+        },
+        "plastic_lid": {
+          "precision": 0.671,
+          "recall": 0.677,
+          "mAP50": 0.685
+        },
+        "plastic_item": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "mAP50": 0.067
+        },
+        "cardboard": {
+          "precision": 0.539,
+          "recall": 0.833,
+          "mAP50": 0.723
+        },
+        "drink_carton": {
+          "precision": 0.604,
+          "recall": 0.556,
+          "mAP50": 0.698
+        },
+        "paper_cup": {
+          "precision": 1.0,
+          "recall": 0.0,
+          "mAP50": 0.0
+        },
+        "newspaper": {
+          "precision": 0.326,
+          "recall": 0.326,
+          "mAP50": 0.18
+        },
+        "paper_item": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "mAP50": 0.102
+        },
+        "glass_bottle": {
+          "precision": 0.685,
+          "recall": 0.836,
+          "mAP50": 0.831
+        },
+        "glass_jar": {
+          "precision": 0.64,
+          "recall": 0.875,
+          "mAP50": 0.957
+        },
+        "aluminum_can": {
+          "precision": 0.395,
+          "recall": 1.0,
+          "mAP50": 0.703
+        },
+        "metal_container": {
+          "precision": 0.356,
+          "recall": 0.667,
+          "mAP50": 0.76
+        },
+        "metal_lid": {
+          "precision": 0.614,
+          "recall": 0.5,
+          "mAP50": 0.603
+        },
+        "aerosol": {
+          "precision": 0.48,
+          "recall": 0.667,
+          "mAP50": 0.663
+        },
+        "battery": {
+          "precision": 0.811,
+          "recall": 1.0,
+          "mAP50": 0.978
+        },
+        "blister_pack": {
+          "precision": 0.539,
+          "recall": 1.0,
+          "mAP50": 1.0
+        },
+        "textile": {
+          "precision": 1.0,
+          "recall": 0.0,
+          "mAP50": 0.0
+        }
+      }
+    },
+    "openimages": {
+      "precision": 0.8358,
+      "recall": 0.7316,
+      "mAP50": 0.8167,
+      "mAP50_95": 0.6527,
+      "perClass": {
+        "plastic_bottle": {
+          "precision": 0.814,
+          "recall": 0.617,
+          "mAP50": 0.739
+        },
+        "plastic_bag": {
+          "precision": 0.731,
+          "recall": 0.536,
+          "mAP50": 0.642
+        },
+        "newspaper": {
+          "precision": 0.882,
+          "recall": 0.733,
+          "mAP50": 0.82
+        },
+        "glass_bottle": {
+          "precision": 0.936,
+          "recall": 0.827,
+          "mAP50": 0.908
+        },
+        "aluminum_can": {
+          "precision": 0.848,
+          "recall": 0.768,
+          "mAP50": 0.861
+        },
+        "metal_container": {
+          "precision": 0.804,
+          "recall": 0.909,
+          "mAP50": 0.93
+        }
+      }
+    },
+    "realwaste": {
+      "precision": 0.7932,
+      "recall": 0.8203,
+      "mAP50": 0.8747,
+      "mAP50_95": 0.6091,
+      "perClass": {
+        "plastic_bottle": {
+          "precision": 0.663,
+          "recall": 0.819,
+          "mAP50": 0.845
+        },
+        "plastic_container": {
+          "precision": 0.811,
+          "recall": 0.833,
+          "mAP50": 0.903
+        },
+        "plastic_bag": {
+          "precision": 0.793,
+          "recall": 0.6,
+          "mAP50": 0.733
+        },
+        "plastic_lid": {
+          "precision": 0.619,
+          "recall": 0.75,
+          "mAP50": 0.83
+        },
+        "cardboard": {
+          "precision": 0.846,
+          "recall": 0.763,
+          "mAP50": 0.897
+        },
+        "paper_item": {
+          "precision": 0.868,
+          "recall": 0.936,
+          "mAP50": 0.962
+        },
+        "glass_bottle": {
+          "precision": 0.871,
+          "recall": 0.616,
+          "mAP50": 0.884
+        },
+        "glass_jar": {
+          "precision": 0.943,
+          "recall": 0.6,
+          "mAP50": 0.856
+        },
+        "glass_item": {
+          "precision": 0.95,
+          "recall": 0.913,
+          "mAP50": 0.97
+        },
+        "aluminum_can": {
+          "precision": 0.959,
+          "recall": 0.854,
+          "mAP50": 0.95
+        },
+        "metal_container": {
+          "precision": 0.346,
+          "recall": 1.0,
+          "mAP50": 0.588
+        },
+        "aerosol": {
+          "precision": 0.791,
+          "recall": 0.846,
+          "mAP50": 0.886
+        },
+        "metal_item": {
+          "precision": 0.673,
+          "recall": 1.0,
+          "mAP50": 1.0
+        },
+        "organic_item": {
+          "precision": 0.965,
+          "recall": 0.922,
+          "mAP50": 0.958
+        },
+        "textile": {
+          "precision": 0.799,
+          "recall": 0.853,
+          "mAP50": 0.857
+        }
+      }
+    },
+    "garbage": {
+      "precision": 0.8181,
+      "recall": 0.6842,
+      "mAP50": 0.7778,
+      "mAP50_95": 0.5808,
+      "perClass": {
+        "plastic_bottle": {
+          "precision": 0.884,
+          "recall": 0.897,
+          "mAP50": 0.907
+        },
+        "plastic_container": {
+          "precision": 0.993,
+          "recall": 0.947,
+          "mAP50": 0.971
+        },
+        "plastic_bag": {
+          "precision": 0.772,
+          "recall": 0.412,
+          "mAP50": 0.561
+        },
+        "plastic_lid": {
+          "precision": 0.873,
+          "recall": 0.666,
+          "mAP50": 0.801
+        },
+        "cardboard": {
+          "precision": 0.868,
+          "recall": 0.705,
+          "mAP50": 0.827
+        },
+        "newspaper": {
+          "precision": 1.0,
+          "recall": 0.235,
+          "mAP50": 0.459
+        },
+        "paper_item": {
+          "precision": 0.841,
+          "recall": 0.565,
+          "mAP50": 0.732
+        },
+        "glass_bottle": {
+          "precision": 0.888,
+          "recall": 0.953,
+          "mAP50": 0.954
+        },
+        "glass_jar": {
+          "precision": 0.777,
+          "recall": 0.75,
+          "mAP50": 0.823
+        },
+        "glass_item": {
+          "precision": 0.608,
+          "recall": 0.3,
+          "mAP50": 0.522
+        },
+        "aluminum_can": {
+          "precision": 0.789,
+          "recall": 1.0,
+          "mAP50": 1.0
+        },
+        "metal_container": {
+          "precision": 0.831,
+          "recall": 0.894,
+          "mAP50": 0.948
+        },
+        "metal_lid": {
+          "precision": 0.542,
+          "recall": 0.576,
+          "mAP50": 0.543
+        },
+        "metal_item": {
+          "precision": 0.762,
+          "recall": 0.692,
+          "mAP50": 0.846
+        },
+        "organic_item": {
+          "precision": 0.843,
+          "recall": 0.671,
+          "mAP50": 0.774
+        }
+      }
+    }
+  },
+  "answers": {
+    "taco": {
+      "photos": 150,
+      "answered": 0.827,
+      "item": 0.273,
+      "material": 0.453
+    },
+    "bd": {
+      "photos": 235,
+      "answered": 0.987,
+      "item": 0.821,
+      "material": 0.885
+    },
+    "bower": {
+      "photos": 158,
+      "answered": 0.981,
+      "item": 0.69,
+      "material": 0.835
+    },
+    "openimages": {
+      "photos": 259,
+      "answered": 0.954,
+      "item": 0.788,
+      "material": 0.876
+    },
+    "realwaste": {
+      "photos": 455,
+      "answered": 0.934,
+      "item": 0.758,
+      "material": 0.822
+    },
+    "garbage": {
+      "photos": 691,
+      "answered": 0.991,
+      "item": 0.884,
+      "material": 0.918
+    },
+    "all": {
+      "photos": 1948,
+      "answered": 0.959,
+      "item": 0.772,
+      "material": 0.843
+    },
+    "bySureness": [
+      {
+        "from": 0.25,
+        "answers": 376,
+        "item": 0.181,
+        "material": 0.407
+      },
+      {
+        "from": 0.4,
+        "answers": 215,
+        "item": 0.247,
+        "material": 0.619
+      },
+      {
+        "from": 0.5,
+        "answers": 292,
+        "item": 0.531,
+        "material": 0.637
+      },
+      {
+        "from": 0.6,
+        "answers": 292,
+        "item": 0.692,
+        "material": 0.747
+      },
+      {
+        "from": 0.7,
+        "answers": 381,
+        "item": 0.79,
+        "material": 0.843
+      },
+      {
+        "from": 0.8,
+        "answers": 336,
+        "item": 0.905,
+        "material": 0.923
+      },
+      {
+        "from": 0.85,
+        "answers": 564,
+        "item": 0.963,
+        "material": 0.979
+      },
+      {
+        "from": 0.9,
+        "answers": 541,
+        "item": 0.991,
+        "material": 0.993
+      }
+    ]
+  }
+}

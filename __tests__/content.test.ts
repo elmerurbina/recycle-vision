@@ -12,6 +12,7 @@ import {
   PROJECTS,
   projectsFor,
   REGIONS,
+  SPECIAL_ITEMS,
 } from '../src/content';
 import { OBJECT_ART, PROJECT_ART, STEP_ART } from '../src/content/art';
 import { MATERIALS } from '../src/domain/types';
@@ -24,11 +25,19 @@ describe('bundled content', () => {
     for (const label of modelInfo.labels) {
       const entry = CLASS_MAP[label];
       expect(entry).toBeDefined();
-      expect(findObject(entry.objectClass)?.material).toBe(entry.material);
+      if (entry.material) expect(findObject(entry.objectClass)?.material).toBe(entry.material);
+      else expect(SPECIAL_ITEMS.map((i) => i.id)).toContain(entry.objectClass);
+    }
+  });
+  it('gives advice for special items in both languages', () => {
+    for (const { advice } of SPECIAL_ITEMS) {
+      expect(advice.en.length).toBeGreaterThan(0);
+      expect(advice.es).toHaveLength(advice.en.length);
     }
   });
   it('lets the model reach all five categories', () => {
-    expect(new Set(modelInfo.labels.map((l) => CLASS_MAP[l].material))).toEqual(new Set(MATERIALS));
+    const reached = modelInfo.labels.map((l) => CLASS_MAP[l].material);
+    for (const m of MATERIALS) expect(reached).toContain(m);
   });
   it('has unique ids', () => {
     for (const list of [OBJECTS, GUIDANCE, LESSONS, CHALLENGES, PROJECTS]) unique(list.map((x) => x.id));
@@ -65,8 +74,13 @@ describe('bundled content', () => {
 });
 
 describe('projects and details', () => {
-  it('offers something to make with every object', () => {
-    for (const o of OBJECTS) expect(projectsFor(o.id).exact.length).toBeGreaterThan(0);
+  it('offers something to make with every object, except a spray can', () => {
+    for (const o of OBJECTS) {
+      const { exact, related } = projectsFor(o.id);
+      const ideas = exact.length + related.length;
+      if (o.id === 'aerosol') expect(ideas).toBe(0);
+      else expect(ideas).toBeGreaterThan(0);
+    }
   });
   it('has complete projects in both languages, for known objects', () => {
     for (const p of PROJECTS) {

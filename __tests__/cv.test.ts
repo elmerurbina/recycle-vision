@@ -100,6 +100,18 @@ describe('classification', () => {
       'low',
     ]);
   });
+  it('names the material when the exact item is not clear', () => {
+    const labels = ['plastic_bottle', 'plastic_bag', 'glass_bottle', 'battery'];
+    const one = (classIndex: number, scores: number[]) =>
+      classify([{ ...raw(classIndex, scores[classIndex]), scores }], labels)[0];
+    const torn = one(0, [0.45, 0.45, 0.1, 0]);
+    expect([torn.objectClass, torn.material]).toEqual(['plastic_item', 'PLASTIC']);
+    expect(torn.confidence).toBeCloseTo(0.6975);
+    // A clear item keeps its name, another material adds nothing, and a battery has no general item.
+    expect(one(0, [0.9, 0.5, 0.1, 0]).objectClass).toBe('plastic_bottle');
+    expect(one(2, [0.3, 0.3, 0.4, 0]).objectClass).toBe('glass_bottle');
+    expect(one(3, [0.3, 0.3, 0.1, 0.4]).objectClass).toBe('battery');
+  });
   it('tells identified, unsupported and unknown objects apart', () => {
     const map = {
       can: { objectClass: 'aluminum_can', material: 'METAL' as const },

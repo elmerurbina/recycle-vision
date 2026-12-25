@@ -1,6 +1,6 @@
 """Export to ONNX, check it against PyTorch, measure it, and install it in the app.
 
-    ml/.venv/Scripts/python ml/export_model.py [--name waste-s] [--install]
+    ml/.venv/Scripts/python ml/export_model.py [--name items-s] [--install]
 
 Writes ml/reports/<name>.json. With --install it also puts the model in the app:
 assets/model/waste.onnx, assets/model/model.json and ml/reports/evaluation.json.
@@ -18,13 +18,15 @@ import numpy as np
 import onnxruntime as ort
 import torch
 from ultralytics import YOLO
-from ultralytics.utils.metrics import box_iou
 
-from prepare_data import LABELS
+from evaluate import files_of, raw, score
+from items import LABELS
 
 HERE = Path(__file__).parent.resolve()
-DATA = HERE / "data" / "yolo"
+DATA = HERE / "data" / "items"
 SIZE = 512
+SOURCES = ("taco", "bd", "bower", "openimages", "realwaste", "garbage")
+EXACT_ITEM_FROM = 0.5  # as in src/config/detection.ts
 MODEL_DIR = HERE.parent / "assets" / "model"
 
 
@@ -56,33 +58,24 @@ def measure(model: YOLO, yaml: str, split: str = "test") -> dict:
     }
 
 
-def calibration(model: YOLO) -> list:
-    """How often the app's answer is right in each confidence band of SRS 6.6."""
-    bands = [(0.25, 0.4), (0.4, 0.5), (0.5, 0.6), (0.6, 0.7), (0.7, 0.85), (0.85, 1.01)]
-    hits = {b: [0, 0] for b in bands}
-    for source in ("garbage", "bower"):
-        files = (DATA / f"test_{source}.txt").read_text().split("\n")
-        for file in files:
-            r = model.predict(file, imgsz=SIZE, conf=0.25, iou=0.45, agnostic_nms=True, max_det=20, rect=False, verbose=False)[0]
-            h, w = r.orig_shape
-            text = (DATA / "labels" / "test" / f"{Path(file).stem}.txt").read_text().split("\n")
-            truth = torch.tensor([[float(v) for v in t.split()] for t in text if t]).reshape(-1, 5)
-            xy, wh = truth[:, 1:3] * torch.tensor([w, h]), truth[:, 3:5] * torch.tensor([w, h])
-            gt = torch.cat([xy - wh / 2, xy + wh / 2], 1)
-            for box, conf, cls in zip(r.boxes.xyxy.cpu(), r.boxes.conf.cpu(), r.boxes.cls.cpu()):
-                ok = False
-                if len(gt):
-                    ious = box_iou(box[None].float(), gt.float())[0]
-                    ok = bool(((ious >= 0.5) & (truth[:, 0] == cls)).any())
-                band = next(b for b in bands if b[0] <= conf < b[1])
-                hits[band][0] += ok
-                hits[band][1] += 1
-    return [{"from": a, "to": min(b, 1.0), "detections": n, "correct": round(k / n, 3) if n else None} for (a, b), (k, n) in hits.items()]
+def answers(weights: Path) -> dict:
+    """What a user sees: how often the first answer names the right item, or at least the right material."""
+    found = {s: raw(weights, files_of(s, "test")) for s in SOURCES}
+    out = {}
+    for source, f in [*found.items(), ("all", [x for f in found.values() for x in f])]:
+        c, bands = score(f, LABELS, EXACT_ITEM_FROM)
+        n = c["photos"]
+        out[source] = {"photos": n, "answered": round(c["answers"] / n, 3), "item": round(c["item"] / n, 3), "material": round(c["material"] / n, 3)}
+    out["bySureness"] = [
+        {"from": low, "answers": b["answers"], "item": round(b["item"] / b["answers"], 3), "material": round(b["material"] / b["answers"], 3)}
+        for low, b in sorted(bands.items())
+    ]
+    return out
 
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--name", default="waste")
+    p.add_argument("--name", default="items-n")
     p.add_argument("--install", action="store_true")
     a = p.parse_args()
     weights = HERE / "runs" / a.name / "weights" / "best.pt"
@@ -94,13 +87,16 @@ def main():
     base = Path(torch.load(weights, map_location="cpu", weights_only=False)["train_args"]["model"]).stem
     report = {
         "model": base,
-        "trainedOn": ["keremberke/garbage-object-detection (CC BY 4.0)", "BowerApp/bower-waste-annotations (MIT)"],
+        "trainedOn": [
+            "TACO (CC BY 4.0)", "BD-DecomWaste (CC BY 4.0)", "RealWaste (CC BY 4.0)", "Open Images V7 (annotations CC BY 4.0)",
+            "keremberke/garbage-object-detection (CC BY 4.0)", "BowerApp/bower-waste-annotations (MIT)",
+        ],
         "inputSize": SIZE,
         "sizeMB": round(onnx.stat().st_size / 1e6, 2),
         "onnxMaxDifference": difference,
         "validation": measure(deployed, "data.yaml", "val"),
-        "test": {"all": measure(deployed, "data.yaml"), "garbage": measure(deployed, "garbage.yaml"), "bower": measure(deployed, "bower.yaml")},
-        "calibration": calibration(deployed),
+        "test": {"all": measure(deployed, "data.yaml"), **{s: measure(deployed, f"{s}.yaml") for s in SOURCES}},
+        "answers": answers(weights),
     }
     (HERE / "reports").mkdir(exist_ok=True)
     (HERE / "reports" / f"{a.name}.json").write_text(json.dumps(report, indent=2) + "\n")

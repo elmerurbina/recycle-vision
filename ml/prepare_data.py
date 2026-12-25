@@ -1,176 +1,239 @@
-"""Merge the raw datasets into one YOLO dataset with fresh, leak-resistant splits.
+"""Merge the raw datasets into one YOLO dataset of exact items, with leak-resistant splits.
 
-    python ml/prepare_data.py
+    ml/.venv/Scripts/python ml/prepare_data.py [--teacher]
 
-The published splits of garbage-object-detection are unusable for evaluation
-(33 paper boxes in validation, no glass in test), so everything is pooled and
-split again. Files are named after a class and a running number, and
-neighbouring numbers are often near-duplicates, so whole blocks of numbers go
-to the same split. Each series (metal, glass...) is split separately, so that
-all of them are in train, val and test.
+Three datasets name the exact item (TACO, BD-DecomWaste, Bower). Open Images does
+for all but cans, and two only give the material (RealWaste, garbage). Their items
+come from ml/data/item_labels.json, which pseudo_label.py writes with a model
+trained on the first group (--teacher leaves the undecided photos out).
+
+Neighbouring photos often show the same object, so whole blocks go to one split.
 """
 
+import argparse
 import collections
 import hashlib
-import io
 import json
 import re
 import shutil
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import pyarrow.parquet as pq
-from PIL import Image
+from PIL import Image, ImageOps
 
-ROOT = Path(__file__).parent / "data"
-OUT = ROOT / "yolo"
-LABELS = ["biodegradable", "cardboard", "glass", "metal", "paper", "plastic"]
-BLOCK = 25
-BOWER_REPEAT = 2  # phone photos are closest to real use, but there are few of them
+from items import BD, LABELS, TACO_LABEL, bower_label
 
-
-def split_of(key: str) -> str:
-    """Stable pseudo-random split: 80 % train, 10 % val, 10 % test."""
-    bucket = int(hashlib.sha256(key.encode()).hexdigest(), 16) % 10
-    return {0: "val", 1: "test"}.get(bucket, "train")
-
-
-def balanced_splits(sizes: dict) -> dict:
-    """Split for every (series, block): about 10 % val and 10 % test of the photos of each series."""
-    series = collections.defaultdict(list)
-    for key in sizes:
-        series[key[0]].append(key)
-    result = {}
-    for name, keys in series.items():
-        keys.sort(key=lambda k: hashlib.sha256(f"{k[0]}:{k[1]}".encode()).hexdigest())
-        target = sum(sizes[k] for k in keys) / 10
-        filled = collections.Counter()
-        for k in keys:
-            split = next((s for s in ("val", "test") if filled[s] + sizes[k] / 2 <= target), "train")
-            filled[split] += sizes[k]
-            result[k] = split
-        assert all(filled[s] for s in ("train", "val", "test")), f"series {name!r} is missing from a split: {filled}"
-    return result
+HERE = Path(__file__).parent.resolve()
+ROOT = HERE / "data"
+RAW = ROOT / "raw"
+SIDE = 800
+SPLITS = ("train", "val", "test")
+REPEAT = {"bower": 2}  # phone photos at home are closest to real use, but there are few of them
+# Items with few photos are shown more often.
+RARE = {"paper_cup": 5, "aerosol": 4, "textile": 2, "blister_pack": 2, "battery": 2, "drink_carton": 2, "plastic_cup": 2}
+GARBAGE_MATERIAL = {"biodegradable": "organic_item", "cardboard": "?cardboard", "glass": "?glass", "metal": "?metal", "paper": "?paper", "plastic": "?plastic"}
+REALWASTE_MATERIAL = {
+    "Cardboard": "?cardboard", "Food Organics": "organic_item", "Glass": "?glass", "Metal": "?metal", "Paper": "?paper",
+    "Plastic": "?plastic", "Textile Trash": "textile", "Vegetation": "organic_item", "Miscellaneous Trash": None,
+}
 
 
-def yolo_line(label: int, x: float, y: float, w: float, h: float, width: int, height: int):
-    x1, y1 = max(0.0, x), max(0.0, y)
-    x2, y2 = min(float(width), x + w), min(float(height), y + h)
-    if x2 - x1 < 2 or y2 - y1 < 2:
-        return None
-    return (
-        f"{label} {(x1 + x2) / 2 / width:.6f} {(y1 + y2) / 2 / height:.6f} "
-        f"{(x2 - x1) / width:.6f} {(y2 - y1) / height:.6f}"
-    )
+TACO_UNTURNED = {925, 941}
 
 
-def write(source: str, split: str, name: str, image: bytes, lines: list, stats, repeat: int = 1):
-    for i in range(repeat):
-        stem = f"{source}_{name}" + (f"_r{i}" if i else "")
-        (OUT / "images" / split / f"{stem}.jpg").write_bytes(image)
-        (OUT / "labels" / split / f"{stem}.txt").write_text("\n".join(lines))
-    stats[source, split, "images"] += 1
-    for line in lines:
-        stats[source, split, LABELS[int(line.split()[0])]] += 1
+def digest(text) -> int:
+    return int(hashlib.sha256(str(text).encode()).hexdigest(), 16)
 
 
-def add_garbage(stats):
-    photos = []
+def corners(x, y, w, h, width, height):
+    box = [max(0.0, x / width), max(0.0, y / height), min(1.0, (x + w) / width), min(1.0, (y + h) / height)]
+    return box if box[2] - box[0] > 0.004 and box[3] - box[1] > 0.004 else None
+
+
+# Every reader yields (name, block, file, [[label, x1, y1, x2, y2], ...]).
+# A label starting with "?" is a material whose item is not known yet.
+
+def taco():
+    base = next(p.parent for p in (RAW / "taco" / "x").rglob("annotations.json"))
+    coco = json.loads((base / "annotations.json").read_text(encoding="utf-8"))
+    names = {c["id"]: c["name"] for c in coco["categories"]}
+    boxes = collections.defaultdict(list)
+    for a in coco["annotations"]:
+        boxes[a["image_id"]].append(a)
+    for im in coco["images"]:
+        # The boxes fit the photo as displayed, not as stored. In a few they do not, so those are left out.
+        with Image.open(base / im["file_name"]) as photo:
+            turn = photo.getexif().get(274, 1)
+            size = photo.size[::-1] if turn >= 5 else photo.size
+            if size != (im["width"], im["height"]) or (turn == 3 and im["id"] in TACO_UNTURNED):
+                continue
+        found = []
+        for a in boxes[im["id"]]:
+            label, box = TACO_LABEL.get(names[a["category_id"]]), corners(*a["bbox"], im["width"], im["height"])
+            if label and box:
+                found.append([label, *box])
+        yield str(im["id"]), im["id"] // 10, base / im["file_name"], found
+
+
+def bd():
+    labels = {p.stem: p for p in (RAW / "bd" / "y").rglob("*.txt")}
+    seen = set()
+    for file in sorted((RAW / "bd" / "x").rglob("*.jpg")):
+        name = file.name.split(".rf.")[0]  # the dataset holds three altered copies of each photo
+        if name in seen or file.stem not in labels:
+            continue
+        seen.add(name)
+        found = []
+        for line in labels[file.stem].read_text().splitlines():
+            c, x, y, w, h = line.split()
+            box = corners(float(x) - float(w) / 2, float(y) - float(h) / 2, float(w), float(h), 1, 1)
+            if box:
+                found.append([BD[int(c)], *box])
+        when = re.search(r"(\d{8})_(\d{3})", name)  # photos of the same ten minutes stay together
+        yield name, "_".join(when.groups()) if when else name[:7], file, found
+
+
+def hand_cans():
+    return json.loads((HERE / "labels_cans.json").read_text())
+
+
+def bower():
+    cans, photos = hand_cans(), collections.defaultdict(list)
+    table = pq.read_table(RAW / "bower" / "bower.parquet", columns=["image_id", "material", "object", "x1", "y1", "x2", "y2", "image_width", "image_height"])
+    for r in table.to_pylist():
+        label = bower_label(r["object"], r["material"])
+        box = corners(r["x1"], r["y1"], r["x2"] - r["x1"], r["y2"] - r["y1"], r["image_width"], r["image_height"])
+        if r["object"] == "Can/Tin/Cylinder" and r["material"] == "Metal":
+            label = next(b[0] for b in cans[r["image_id"]] if abs(b[1] - r["x1"] / r["image_width"]) < 1e-3)
+        photos[r["image_id"]] += [[label, *box]] if label and box else []
+    for key, found in photos.items():
+        yield key, key, RAW / "bower" / "images" / f"{key}.jpg", found
+
+
+def openimages():
+    cans = hand_cans()
+    for key, found in json.loads((RAW / "openimages" / "boxes.json").read_text()).items():
+        result = []
+        for label, *box in found:
+            if label == "can":
+                label = next((b[0] or "?can" for b in cans.get(key, []) if max(abs(p - q) for p, q in zip(b[1:], box)) < 1e-3), "?can")
+            result.append([label, *box])
+        yield key.replace("/", "_"), key, RAW / "openimages" / "images" / f"{key.replace('/', '_')}.jpg", result
+
+
+def realwaste():
+    boxes = json.loads((RAW / "realwaste" / "boxes.json").read_text())
+    by_hand = json.loads((HERE / "labels_realwaste.json").read_text())  # null: not clear enough to say
+    for key, box in boxes.items():
+        folder, file = key.split("/")
+        label = REALWASTE_MATERIAL[folder]
+        number = int(re.search(r"(\d+)\.jpg$", file)[1])
+        label = by_hand.get(file[:-4].replace(" ", "_")) or label
+        yield file[:-4].replace(" ", "_"), f"{folder}:{number // 15}", RAW / "realwaste" / "x" / "realwaste-main" / "RealWaste" / folder / file, [[label, *box]] if label else []
+
+
+def garbage():
     for folder in ("train", "valid", "test"):
-        base = ROOT / "raw" / "garbage" / folder
+        base = RAW / "garbage" / folder
         coco = json.loads((base / "_annotations.coco.json").read_text(encoding="utf-8"))
         names = {c["id"]: c["name"].lower() for c in coco["categories"]}
         boxes = collections.defaultdict(list)
         for a in coco["annotations"]:
             boxes[a["image_id"]].append(a)
         for im in coco["images"]:
-            file = base / Path(im["file_name"]).name
-            stem = file.name.split(".rf.")[0]
+            stem = im["file_name"].split(".rf.")[0]
             m = re.match(r"(.*?)(\d+)_(?:jpe?g|png)$", stem, re.I)
-            assert m, f"unexpected file name: {file.name}"
-            key = (m[1].lower(), int(m[2]) // BLOCK)
-            lines = [
-                yolo_line(LABELS.index(names[a["category_id"]]), *a["bbox"], im["width"], im["height"])
-                for a in boxes[im["id"]]
-                if names[a["category_id"]] in LABELS
-            ]
-            lines = sorted({x for x in lines if x})
-            if lines:
-                photos.append((key, file, lines))
-    splits = balanced_splits(collections.Counter(key for key, _, _ in photos))
-    for key, file, lines in photos:
-        write("garbage", splits[key], file.stem.replace(".", "_"), file.read_bytes(), lines, stats)
-        stats["series", splits[key], key[0]] += 1
+            found = []
+            for a in boxes[im["id"]]:
+                label, box = GARBAGE_MATERIAL.get(names[a["category_id"]]), corners(*a["bbox"], im["width"], im["height"])
+                if label and box:
+                    found.append([label, *box])
+            # Piles with dozens of boxes are market stalls and factory stock, not something a user scans.
+            if 0 < len(found) <= 15:
+                yield Path(im["file_name"]).stem.replace(".", "_"), f"{m[1].lower()}:{int(m[2]) // 25}", base / im["file_name"], found
 
 
-def bower_label(material):
-    """None = outside the five categories; the item stays in the picture as background."""
-    m = (material or "").lower()
-    if "plastic" in m:
-        return "plastic"
-    if "cardboard" in m:
-        return "cardboard"
-    if "fiber" in m or "paper" in m:
-        return "paper"
-    return next((x for x in ("glass", "metal") if x in m), "biodegradable" if "organic" in m else None)
+SOURCES = {f.__name__: f for f in (taco, bd, bower, openimages, realwaste, garbage)}
 
 
-def add_bower(stats):
-    materials = collections.Counter()
-    images, lines, skipped = {}, collections.defaultdict(list), collections.Counter()
-    for batch in pq.ParquetFile(ROOT / "raw" / "bower" / "bower.parquet").iter_batches(64):
-        for row in batch.to_pylist():
-            materials[row["material"]] += 1
-            key = row["image_id"]
-            if key not in images:
-                with Image.open(io.BytesIO(row["image"]["bytes"])) as im:
-                    buffer = io.BytesIO()
-                    im.convert("RGB").save(buffer, "JPEG", quality=92)
-                    images[key] = (buffer.getvalue(), im.width, im.height)
-            data, width, height = images[key]
-            label = bower_label(row["material"])
-            if label is None:
-                skipped[key] += 1
-                continue
-            x, y = row["x1"], row["y1"]
-            # Boxes refer to the annotated size, which may differ from the stored file.
-            fx, fy = width / row["image_width"], height / row["image_height"]
-            line = yolo_line(
-                LABELS.index(label), x * fx, y * fy, (row["x2"] - x) * fx, (row["y2"] - y) * fy, width, height
-            )
-            if line:
-                lines[key].append(line)
-    for key, (data, _, _) in images.items():
-        split = split_of(f"bower:{key}")
-        write("bower", split, key, data, lines[key], stats, BOWER_REPEAT if split == "train" else 1)
-    print("bower materials:", dict(materials))
+def records():
+    """All photos as dicts, with their split. Splits do not depend on the labels, so they never change."""
+    for source, read in SOURCES.items():
+        photos = [dict(source=source, name=n, block=b, file=str(f), boxes=x) for n, b, f, x in read()]
+        if source == "bower":  # same split as earlier models, so that they can be compared
+            for p in photos:
+                p["split"] = {0: "val", 1: "test"}.get(digest(f"bower:{p['name']}") % 10, "train")
+        else:
+            sizes = collections.Counter(p["block"] for p in photos)
+            series = collections.defaultdict(list)
+            for block in sizes:
+                series[str(block).split(":")[0] if ":" in str(block) else ""].append(block)
+            where = {}
+            for blocks in series.values():
+                blocks.sort(key=lambda b: digest(f"{source}:{b}"))
+                target, filled = sum(sizes[b] for b in blocks) / 10, collections.Counter()
+                for b in blocks:
+                    split = next((s for s in ("val", "test") if filled[s] + sizes[b] / 2 <= target), "train")
+                    filled[split] += sizes[b]
+                    where[b] = split
+            for p in photos:
+                p["split"] = where[p["block"]]
+        yield from photos
+
+
+def write(job):
+    file, stem, split, out, lines, repeat = job
+    with Image.open(file) as im:
+        im.draft("RGB", (SIDE, SIDE))
+        im = ImageOps.exif_transpose(im).convert("RGB")
+        im.thumbnail((SIDE, SIDE))
+        for i in range(repeat):
+            name = stem + (f"_r{i}" if i else "")
+            im.save(f"{out}/images/{split}/{name}.jpg", quality=90)
+            Path(f"{out}/labels/{split}/{name}.txt").write_text("\n".join(lines))
 
 
 def main():
-    if OUT.exists():
-        shutil.rmtree(OUT)
-    for split in ("train", "val", "test"):
-        (OUT / "images" / split).mkdir(parents=True)
-        (OUT / "labels" / split).mkdir(parents=True)
-    stats = collections.Counter()
-    add_garbage(stats)
-    add_bower(stats)
+    p = argparse.ArgumentParser()
+    p.add_argument("--teacher", action="store_true", help="only photos whose items are known")
+    a = p.parse_args()
+    out = ROOT / ("teacher" if a.teacher else "items")
+    if out.exists():
+        shutil.rmtree(out)
+    for split in SPLITS:
+        for kind in ("images", "labels"):
+            (out / kind / split).mkdir(parents=True)
+    guesses = {} if a.teacher else json.loads((ROOT / "item_labels.json").read_text())
+
+    jobs, stats, dropped = [], collections.Counter(), collections.Counter()
+    for r in records():
+        boxes, stem = r["boxes"], f"{r['source']}_{r['name']}"
+        if stem in guesses:
+            boxes = guesses[stem]
+        if boxes is None or any(b[0].startswith("?") for b in boxes) or (a.teacher and r["source"] == "garbage"):
+            dropped[r["source"]] += 1
+            continue
+        lines = [f"{LABELS.index(l)} {(x1 + x2) / 2:.6f} {(y1 + y2) / 2:.6f} {x2 - x1:.6f} {y2 - y1:.6f}" for l, x1, y1, x2, y2 in boxes]
+        stats[r["source"], r["split"]] += 1
+        stats.update((b[0], r["split"]) for b in boxes)
+        jobs.append((r["file"], stem, r["split"], str(out), sorted(set(lines)), max([REPEAT.get(r["source"], 1)] + [RARE.get(b[0], 1) for b in boxes]) if r["split"] == "train" else 1))
+    with ProcessPoolExecutor(8) as pool:
+        for _ in pool.map(write, jobs, chunksize=32):
+            pass
 
     names = "\n".join(f"  {i}: {n}" for i, n in enumerate(LABELS))
-    head = f"path: {OUT.resolve().as_posix()}\ntrain: images/train\nval: images/val\n"
-    (OUT / "data.yaml").write_text(f"{head}test: images/test\nnames:\n{names}\n")
-    for source in ("garbage", "bower"):  # separate reports per source, see export_model.py
-        files = sorted((OUT / "images" / "test").glob(f"{source}_*.jpg"))
-        (OUT / f"test_{source}.txt").write_text("\n".join(f.resolve().as_posix() for f in files))
-        (OUT / f"{source}.yaml").write_text(f"{head}test: test_{source}.txt\nnames:\n{names}\n")
+    head = f"path: {out.as_posix()}\ntrain: images/train\nval: images/val\n"
+    (out / "data.yaml").write_text(f"{head}test: images/test\nnames:\n{names}\n")
+    for source in SOURCES:
+        files = sorted((out / "images" / "test").glob(f"{source}_*.jpg"))
+        (out / f"test_{source}.txt").write_text("\n".join(f.as_posix() for f in files))
+        (out / f"{source}.yaml").write_text(f"{head}test: test_{source}.txt\nnames:\n{names}\n")
 
-    columns = ["images", *LABELS]
-    print(f"{'':16}" + "".join(f"{c:>15}" for c in columns))
-    for source in ("garbage", "bower"):
-        for split in ("train", "val", "test"):
-            print(f"{source + ' ' + split:16}" + "".join(f"{stats[source, split, c]:>15}" for c in columns))
-    print("\nCatalogue photos per series:")
-    for name in sorted({k[2] for k in stats if k[0] == "series"}):
-        print(f"{name:16}" + "".join(f"{split:>7}{stats['series', split, name]:>6}" for split in ("train", "val", "test")))
+    for title, rows in (("photos", list(SOURCES)), ("boxes", LABELS)):
+        print(f"\n{title:18}" + "".join(f"{s:>8}" for s in SPLITS))
+        for name in rows:
+            print(f"{name:18}" + "".join(f"{stats[name, s]:>8}" for s in SPLITS) + (f"   left out: {dropped[name]}" if dropped[name] else ""))
 
 
 if __name__ == "__main__":

@@ -465,6 +465,110 @@
           "Mejorador de suelos, con bokashi"
         ]
       }
+    },
+    "plastic_cup": {
+      "about": {
+        "en": "Disposable cups are light and thin, so they are worth little to recyclers and easily blow away as litter. A reusable cup avoids the problem.",
+        "es": "Los vasos desechables son ligeros y delgados, así que valen poco para los recicladores y el viento los convierte fácilmente en basura. Un vaso reutilizable evita el problema."
+      },
+      "becomes": {
+        "en": [
+          "Plant trays",
+          "Storage boxes",
+          "Hangers"
+        ],
+        "es": [
+          "Bandejas para plantas",
+          "Cajas de almacenamiento",
+          "Perchas"
+        ]
+      }
+    },
+    "plastic_lid": {
+      "about": {
+        "en": "Caps are usually polypropylene or HDPE, not the same plastic as the bottle. Recyclers separate them in water, because they float and the PET sinks.",
+        "es": "Las tapas suelen ser de polipropileno o HDPE, no del mismo plástico que la botella. Los recicladores las separan en agua, porque ellas flotan y el PET se hunde."
+      },
+      "becomes": {
+        "en": [
+          "Crates and buckets",
+          "Garden furniture",
+          "New caps for non-food products"
+        ],
+        "es": [
+          "Cajones y baldes",
+          "Muebles de jardín",
+          "Tapas nuevas para productos no alimenticios"
+        ]
+      }
+    },
+    "foam": {
+      "about": {
+        "en": "Foam such as food trays and packing blocks is mostly air. Moving it costs more than the plastic is worth, so few programs collect it.",
+        "es": "La espuma, como la de bandejas de comida y embalajes, es casi solo aire. Transportarla cuesta más de lo que vale el plástico, por eso pocos programas la recogen."
+      },
+      "becomes": {
+        "en": [
+          "Insulation boards, where it is collected",
+          "Picture frames, where it is collected"
+        ],
+        "es": [
+          "Planchas aislantes, donde se recoge",
+          "Marcos de cuadros, donde se recoge"
+        ]
+      }
+    },
+    "paper_cup": {
+      "about": {
+        "en": "It looks like paper, but a thin layer of plastic keeps the drink in. Only mills with special equipment can separate the two.",
+        "es": "Parece papel, pero una capa fina de plástico evita que se filtre la bebida. Solo las fábricas con equipo especial pueden separar ambos materiales."
+      },
+      "becomes": {
+        "en": [
+          "Paper towels, where it is accepted",
+          "Cardboard, where it is accepted"
+        ],
+        "es": [
+          "Toallas de papel, donde se acepta",
+          "Cartón, donde se acepta"
+        ]
+      }
+    },
+    "metal_lid": {
+      "about": {
+        "en": "Jar lids and bottle caps are usually steel. Magnets pull steel out of mixed waste, so it is easy to recover.",
+        "es": "Las tapas de frascos y botellas suelen ser de acero. Los imanes sacan el acero de los residuos mezclados, así que es fácil de recuperar."
+      },
+      "becomes": {
+        "en": [
+          "New cans",
+          "Tools",
+          "Steel for buildings"
+        ],
+        "es": [
+          "Latas nuevas",
+          "Herramientas",
+          "Acero para construcción"
+        ]
+      }
+    },
+    "aerosol": {
+      "about": {
+        "en": "A spray can is a steel or aluminum can under pressure. The metal is worth recycling, but gas that stays inside is dangerous.",
+        "es": "Un aerosol es una lata de acero o aluminio a presión. Vale la pena reciclar el metal, pero el gas que queda dentro es peligroso."
+      },
+      "becomes": {
+        "en": [
+          "New cans",
+          "Car parts",
+          "Tools"
+        ],
+        "es": [
+          "Latas nuevas",
+          "Piezas de autos",
+          "Herramientas"
+        ]
+      }
     }
   }
 }

@@ -61,7 +61,9 @@ export function decodeYolo(
     }
     if (!(score >= minScore)) continue;
     const box = toSourceBox(data[i], data[anchors + i], data[2 * anchors + i], data[3 * anchors + i], letterbox);
-    if (box) result.push({ classIndex: best, confidence: Math.min(score, 1), box });
+    if (!box) continue;
+    const scores = Array.from({ length: classes }, (_, c) => data[(4 + c) * anchors + i]);
+    result.push({ classIndex: best, confidence: Math.min(score, 1), box, scores });
   }
   return result;
 }

@@ -6,10 +6,10 @@ RecycleVision recognizes waste in a photo, tells you how to dispose of it and sh
 
 1. Open **Scan** and take a photo, or tap **Choose a photo**. Fill the frame, use good light and keep the background plain.
 2. Tap **Identify**. If there are several items, choose one of the numbers on the photo.
-3. Under **What is it exactly?**, pick the exact item. The app only recognizes the material (plastic, paper, glass, metal or organic), so this gives you better advice and ideas.
+3. Check the item. The app names it, such as "Glass jar" or "Aluminum can". If it can only tell the material, it says so ("Plastic item"): pick the right one under **What is it exactly?** for better advice and ideas. Food waste always needs this step, because the app only sees that it is organic.
 4. If the material is wrong, tap **Correct it**. Then tap **Confirm and save**.
 
-**Model confidence** tells you how sure the app is about what it sees, not whether the item can be recycled. The app makes mistakes, so check the result. You can also skip the photo with **Choose by hand**.
+**Model confidence** tells you how sure the app is about what it sees, not whether the item can be recycled. The app makes mistakes, so check the result. Batteries, pill packs and clothes are recognized too, with advice on where to take them; they do not count as recycling and have no projects. You can also skip the photo with **Choose by hand**.
 
 ## Make something with it
 

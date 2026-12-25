@@ -1,26 +1,98 @@
 {
-  "plastic": {
-    "objectClass": "plastic_item",
+  "plastic_bottle": {
+    "objectClass": "plastic_bottle",
     "material": "PLASTIC"
   },
-  "paper": {
-    "objectClass": "paper_item",
-    "material": "PAPER"
+  "plastic_container": {
+    "objectClass": "plastic_container",
+    "material": "PLASTIC"
+  },
+  "plastic_bag": {
+    "objectClass": "plastic_bag",
+    "material": "PLASTIC"
+  },
+  "plastic_cup": {
+    "objectClass": "plastic_cup",
+    "material": "PLASTIC"
+  },
+  "plastic_lid": {
+    "objectClass": "plastic_lid",
+    "material": "PLASTIC"
+  },
+  "foam": {
+    "objectClass": "foam",
+    "material": "PLASTIC"
+  },
+  "plastic_item": {
+    "objectClass": "plastic_item",
+    "material": "PLASTIC"
   },
   "cardboard": {
     "objectClass": "cardboard",
     "material": "PAPER"
   },
-  "glass": {
+  "drink_carton": {
+    "objectClass": "drink_carton",
+    "material": "PAPER"
+  },
+  "paper_cup": {
+    "objectClass": "paper_cup",
+    "material": "PAPER"
+  },
+  "newspaper": {
+    "objectClass": "newspaper",
+    "material": "PAPER"
+  },
+  "paper_item": {
+    "objectClass": "paper_item",
+    "material": "PAPER"
+  },
+  "glass_bottle": {
+    "objectClass": "glass_bottle",
+    "material": "GLASS"
+  },
+  "glass_jar": {
+    "objectClass": "glass_jar",
+    "material": "GLASS"
+  },
+  "glass_item": {
     "objectClass": "glass_item",
     "material": "GLASS"
   },
-  "metal": {
+  "aluminum_can": {
+    "objectClass": "aluminum_can",
+    "material": "METAL"
+  },
+  "metal_container": {
+    "objectClass": "metal_container",
+    "material": "METAL"
+  },
+  "metal_lid": {
+    "objectClass": "metal_lid",
+    "material": "METAL"
+  },
+  "aerosol": {
+    "objectClass": "aerosol",
+    "material": "METAL"
+  },
+  "metal_item": {
     "objectClass": "metal_item",
     "material": "METAL"
   },
-  "biodegradable": {
+  "organic_item": {
     "objectClass": "organic_item",
     "material": "ORGANIC"
+  },
+  "battery": {
+    "objectClass": "battery",
+    "material": null
+  },
+  "blister_pack": {
+    "objectClass": "blister_pack",
+    "material": null
+  },
+  "textile": {
+    "objectClass": "textile",
+    "material": null
   }
 }

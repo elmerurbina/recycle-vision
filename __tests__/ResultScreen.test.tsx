@@ -100,3 +100,19 @@ it('works without a photo, by hand', async () => {
   await screen.findByTestId('saved');
   expect(await activityRepo.list(db)).toMatchObject([{ objectClass: 'aluminum_can', confidence: null }]);
 });
+
+it('explains where a battery goes, without asking for its material', async () => {
+  await open([detection({ objectClass: 'battery', material: null, mapping: 'unsupported' })]);
+  expect(screen.getByTestId('special')).toHaveTextContent(/collection point/);
+  expect(screen.queryByTestId('confirm')).toBeNull();
+
+  // A wrong answer can still be corrected.
+  await fireEvent.press(screen.getByTestId('correct'));
+  await fireEvent.press(screen.getByTestId('material-METAL'));
+  expect(screen.getByTestId('confirm')).toBeTruthy();
+});
+
+it('never suggests making something from a spray can', async () => {
+  await open([detection({ objectClass: 'aerosol', material: 'METAL' })]);
+  expect(screen.queryByTestId('ideas')).toBeNull();
+});

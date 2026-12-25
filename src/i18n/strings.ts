@@ -180,7 +180,7 @@ const en = {
   version: 'Version {v}',
   modelInfo: 'Model {v}. On test photos: precision {p}%, recall {r}%.',
   credits:
-    'Trained with “Garbage Classification 3” by Material Identification (Roboflow, CC BY 4.0) and “bower-waste-annotations” by Bower (MIT). Detector: Ultralytics YOLO11 (AGPL-3.0).',
+    'Trained with TACO (Proença and Simões), BD-DecomWaste (Hoque), RealWaste (Single, Iranmanesh and Raad) and “Garbage Classification 3” (Material Identification, Roboflow), all CC BY 4.0; Open Images V7 (labels CC BY 4.0, photos CC BY 2.0); and “bower-waste-annotations” by Bower (MIT). Labels were adapted. Detector: Ultralytics YOLO11 (AGPL-3.0). This app is free software under AGPL-3.0. Source: github.com/elmerurbina/recycle-vision',
   // rewards and notifications
   challengeDone: 'Challenge completed: {name} (+{n})',
   achievementEarned: 'Achievement earned: {name}',
@@ -370,7 +370,7 @@ const es: Record<StringKey, string> = {
   version: 'Versión {v}',
   modelInfo: 'Modelo {v}. En fotos de prueba: precisión {p}%, exhaustividad {r}%.',
   credits:
-    'Entrenado con «Garbage Classification 3» de Material Identification (Roboflow, CC BY 4.0) y «bower-waste-annotations» de Bower (MIT). Detector: Ultralytics YOLO11 (AGPL-3.0).',
+    'Entrenado con TACO (Proença y Simões), BD-DecomWaste (Hoque), RealWaste (Single, Iranmanesh y Raad) y «Garbage Classification 3» (Material Identification, Roboflow), todos CC BY 4.0; Open Images V7 (etiquetas CC BY 4.0, fotos CC BY 2.0); y «bower-waste-annotations» de Bower (MIT). Las etiquetas se adaptaron. Detector: Ultralytics YOLO11 (AGPL-3.0). Esta app es software libre bajo AGPL-3.0. Código: github.com/elmerurbina/recycle-vision',
   challengeDone: 'Reto completado: {name} (+{n})',
   achievementEarned: 'Logro obtenido: {name}',
   notifReminderTitle: 'Un minuto por el planeta',

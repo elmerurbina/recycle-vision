@@ -11,11 +11,13 @@ Everything the app explains is in `src/content`, in English and Spanish, and shi
 | `art.ts` | The drawings |
 | `education.json` | Lessons |
 | `challenges.json`, `achievements.json` | Challenges, points and badges |
+| `specialItems.json` | Things that do not go in the home recycling bin (batteries, pill packs, clothes) and where to take them |
 | `classMap.json` | Which object and material each model label means |
 
 ## How ideas are chosen
 
-- If the user picks an exact object, such as "Glass jar", its own projects come first, with the user's photo. Projects for other objects of that material follow, without the photo.
+- If the exact object is known, from the model or from the user, such as "Glass jar", its own projects come first, with the user's photo. Projects for other objects of that material follow, without the photo.
+- Aerosol cans have no projects on purpose: cutting or heating one is dangerous.
 - If only the material is known, such as "Glass item", all its projects are shown with the photo.
 
 The picture on the left is the user's photo, cut to the recognized item. The one on the right is a fixed drawing of the product, not an edited photo. This keeps the app offline, private and free to run.

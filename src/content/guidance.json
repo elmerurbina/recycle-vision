@@ -144,6 +144,120 @@
       "version": "1.0.0"
     },
     {
+      "id": "general:plastic:plastic_cup",
+      "objectClass": "plastic_cup",
+      "material": "PLASTIC",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Put it in the plastics collection only if your program accepts cups.",
+          "If it is not accepted, reuse it or put it in general waste."
+        ],
+        "es": [
+          "Deposítalo en la recolección de plásticos solo si tu programa acepta vasos.",
+          "Si no lo aceptan, reutilízalo o llévalo a la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it and take out the straw.",
+          "Rinse it briefly and let it dry.",
+          "Stack several cups to save space."
+        ],
+        "es": [
+          "Vacíalo y saca la pajilla.",
+          "Enjuágalo brevemente y déjalo secar.",
+          "Apila varios vasos para ahorrar espacio."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Cups are made from several plastics (often 5 or 6). Check the number, because many programs refuse them.",
+          "Do not reuse single-use cups for hot drinks."
+        ],
+        "es": [
+          "Los vasos se hacen con varios plásticos (a menudo 5 o 6). Revisa el número, porque muchos programas no los aceptan.",
+          "No reutilices vasos desechables para bebidas calientes."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:plastic:plastic_lid",
+      "objectClass": "plastic_lid",
+      "material": "PLASTIC",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "If your program accepts caps, screw it back on the empty bottle.",
+          "Otherwise collect caps in a bag and take them to a collection point."
+        ],
+        "es": [
+          "Si tu programa acepta tapas, enróscala en la botella vacía.",
+          "Si no, junta las tapas en una bolsa y llévalas a un punto de acopio."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Rinse it and let it dry."
+        ],
+        "es": [
+          "Enjuágala y déjala secar."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "A loose cap is so small that it can fall out of the sorting line.",
+          "Keep caps away from small children: they can choke on them."
+        ],
+        "es": [
+          "Una tapa suelta es tan pequeña que puede caerse de la línea de clasificación.",
+          "Mantén las tapas lejos de los niños pequeños: pueden atragantarse."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:plastic:foam",
+      "objectClass": "foam",
+      "material": "PLASTIC",
+      "recyclability": "not_accepted",
+      "instructions": {
+        "en": [
+          "Put it in general waste, unless a collection point near you accepts foam.",
+          "Keep clean packing pieces to protect things when you move or send a parcel."
+        ],
+        "es": [
+          "Deposítala en la basura general, salvo que un punto de acopio cercano acepte espuma.",
+          "Guarda las piezas de embalaje limpias para proteger objetos en una mudanza o un envío."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Scrape off the food.",
+          "Do not crumble it: the small beads are very hard to pick up."
+        ],
+        "es": [
+          "Retira los restos de comida.",
+          "No la desmenuces: las bolitas son muy difíciles de recoger."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Never burn it: the smoke is toxic.",
+          "Do not heat food in foam trays."
+        ],
+        "es": [
+          "Nunca la quemes: el humo es tóxico.",
+          "No calientes comida en bandejas de espuma."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
       "id": "general:plastic:plastic_bag",
       "objectClass": "plastic_bag",
       "material": "PLASTIC",
@@ -318,6 +432,42 @@
         ],
         "es": [
           "Combina cartón, plástico y a menudo aluminio, y las capas no se pueden separar en casa."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:paper:paper_cup",
+      "objectClass": "paper_cup",
+      "material": "PAPER",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "Ask whether your program accepts paper cups. Many do not.",
+          "If it is not accepted, put it in general waste."
+        ],
+        "es": [
+          "Pregunta si tu programa acepta vasos de papel. Muchos no los aceptan.",
+          "Si no lo aceptan, deposítalo en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely.",
+          "Take off the plastic lid and sort it separately."
+        ],
+        "es": [
+          "Vacíalo por completo.",
+          "Quita la tapa de plástico y sepárala."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Most paper cups have a thin plastic lining, so do not mix them with clean paper."
+        ],
+        "es": [
+          "La mayoría de los vasos de papel tienen una capa fina de plástico, así que no los mezcles con papel limpio."
         ]
       },
       "region": "general",
@@ -540,6 +690,78 @@
         "es": [
           "Los aerosoles deben estar totalmente vacíos. Nunca los perfores ni los quemes.",
           "Las latas de pintura y químicos son residuos peligrosos."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:metal:metal_lid",
+      "objectClass": "metal_lid",
+      "material": "METAL",
+      "recyclability": "recyclable",
+      "instructions": {
+        "en": [
+          "Put it in the metals collection.",
+          "Collect small caps inside a food can and pinch it shut, so that they do not get lost."
+        ],
+        "es": [
+          "Deposítala en la recolección de metales.",
+          "Junta las tapas pequeñas dentro de una lata y apriétala para cerrarla, así no se pierden."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Wash off the food."
+        ],
+        "es": [
+          "Lava los restos de comida."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Cut edges are sharp: handle lids from opened cans with care."
+        ],
+        "es": [
+          "Los bordes cortados son filosos: maneja con cuidado las tapas de latas abiertas."
+        ]
+      },
+      "region": "general",
+      "version": "1.0.0"
+    },
+    {
+      "id": "general:metal:aerosol",
+      "objectClass": "aerosol",
+      "material": "METAL",
+      "recyclability": "conditional",
+      "instructions": {
+        "en": [
+          "If it is completely empty, ask whether your metals collection accepts spray cans.",
+          "If anything is left inside, take it to a hazardous waste point."
+        ],
+        "es": [
+          "Si está totalmente vacío, pregunta si la recolección de metales acepta aerosoles.",
+          "Si queda algo dentro, llévalo a un punto de residuos peligrosos."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Use it up until nothing comes out.",
+          "Take off the plastic cap and sort it separately."
+        ],
+        "es": [
+          "Úsalo hasta que no salga nada.",
+          "Quita la tapa de plástico y sepárala."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "Never pierce, crush, cut or burn it: it can explode.",
+          "Do not use it for crafts, even when it seems empty."
+        ],
+        "es": [
+          "Nunca lo perfores, aplastes, cortes ni quemes: puede explotar.",
+          "No lo uses para manualidades, aunque parezca vacío."
         ]
       },
       "region": "general",
@@ -826,6 +1048,102 @@
         ],
         "es": [
           "Enjuágalo brevemente y déjalo secar."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "With limited collection this is normally not accepted. Ask local collectors before saving it up."
+        ],
+        "es": [
+          "Con recolección limitada normalmente no se acepta. Consulta a los recolectores locales antes de acumularlo."
+        ]
+      },
+      "region": "limited",
+      "version": "1.0.0"
+    },
+    {
+      "id": "limited:plastic:plastic_cup",
+      "objectClass": "plastic_cup",
+      "material": "PLASTIC",
+      "recyclability": "not_accepted",
+      "instructions": {
+        "en": [
+          "Reuse it for seedlings, then put it in general waste."
+        ],
+        "es": [
+          "Reutilízalo para germinar semillas y luego deposítalo en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Wash it before reusing it."
+        ],
+        "es": [
+          "Lávalo antes de reutilizarlo."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "With limited collection this is normally not accepted. Ask local collectors before saving it up."
+        ],
+        "es": [
+          "Con recolección limitada normalmente no se acepta. Consulta a los recolectores locales antes de acumularlo."
+        ]
+      },
+      "region": "limited",
+      "version": "1.0.0"
+    },
+    {
+      "id": "limited:plastic:foam",
+      "objectClass": "foam",
+      "material": "PLASTIC",
+      "recyclability": "not_accepted",
+      "instructions": {
+        "en": [
+          "Put it in general waste."
+        ],
+        "es": [
+          "Deposítala en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Scrape off the food."
+        ],
+        "es": [
+          "Retira los restos de comida."
+        ]
+      },
+      "warnings": {
+        "en": [
+          "With limited collection this is normally not accepted. Ask local collectors before saving it up."
+        ],
+        "es": [
+          "Con recolección limitada normalmente no se acepta. Consulta a los recolectores locales antes de acumularlo."
+        ]
+      },
+      "region": "limited",
+      "version": "1.0.0"
+    },
+    {
+      "id": "limited:paper:paper_cup",
+      "objectClass": "paper_cup",
+      "material": "PAPER",
+      "recyclability": "not_accepted",
+      "instructions": {
+        "en": [
+          "Put it in general waste."
+        ],
+        "es": [
+          "Deposítalo en la basura general."
+        ]
+      },
+      "preparation": {
+        "en": [
+          "Empty it completely."
+        ],
+        "es": [
+          "Vacíalo por completo."
         ]
       },
       "warnings": {
