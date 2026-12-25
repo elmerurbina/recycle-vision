@@ -37,9 +37,11 @@ On 2026-12-18, the release build on an Android emulator (x86_64) with the networ
 
 On 2026-12-19, version 1.1.0 on the same emulator: updating from 1.0.0 with the history kept, project ideas with the user's photo, two tutorials (one to the end), the fuller guide and dark theme.
 
+On 2026-12-25, version 1.2.0 with the new model, on the same emulator with the network off: six gallery photos the model never trained on (four named correctly; the other two asked the user to confirm or choose), a special item (clothes), saving, and data after a restart.
+
 Version 1.0.0 has been installed on a physical phone, but nothing was measured there. Not tested yet: speed, camera quality and battery on a phone, reminders actually arriving, data export, and the Maestro flow. The ARM build compiles but has not been run. With only ARM 64-bit code the APK would be about 78 MB.
 
-The detector does not reach the SRS accuracy targets yet: see [model](docs/MODEL.md).
+The model names 24 exact items. On 1,948 test photos its first answer was the right item 77 % of the time and the right material 84 %. It does not reach the SRS accuracy targets yet: see [model](docs/MODEL.md).
 
 ## How it is organized
 
